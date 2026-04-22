@@ -1,0 +1,25 @@
+function renderCampaigns() {
+            var cb = document.getElementById('camBodyList');
+            if(!cb) return;
+            
+            cb.innerHTML = camData.map(function(c) {
+                var roas = c.cost > 0 && c.rev > 0 ? (c.rev / c.cost).toFixed(1) + 'x' : '--';
+                
+                var stColor = c.status === 'Hoàn thành' ? '#27ae60' : (c.status === 'Đang diễn ra' ? '#f39c12' : '#888');
+                var stBg = c.status === 'Hoàn thành' ? '#e8f8f5' : (c.status === 'Đang diễn ra' ? '#fef5e7' : '#f9f9f9');
+                var bdg = '<span style="background:'+stBg+';color:'+stColor+';padding:4px 10px;border-radius:12px;font-weight:600;font-size:12px;">' + c.status + '</span>';
+                
+                return '<tr style="border-bottom:1px solid #f1f2f6;">' +
+                       '<td style="padding:15px 10px;"><strong style="color:#2c3e50;font-size:15px;">' + c.name + '</strong><br><span style="color:#888;font-size:11px;">#'+c.id+'</span></td>' +
+                       '<td style="padding:15px 10px;color:#666;">' + c.time + '</td>' +
+                       '<td style="padding:15px 10px;text-align:center;"><span style="background:#e8eff5;color:#2980b9;padding:4px 10px;border-radius:20px;font-weight:bold;">' + c.count + ' KOLs</span></td>' +
+                       '<td style="padding:15px 10px;color:#e74c3c;font-weight:600;">' + c.cost + ' Tr</td>' +
+                       '<td style="padding:15px 10px;color:#27ae60;font-weight:800;font-size:15px;">' + c.rev + ' Tr</td>' +
+                       '<td style="padding:15px 10px;color:#8e44ad;font-weight:700;">' + roas + '</td>' +
+                       '<td style="padding:15px 10px;">' + bdg + '</td>' +
+                       '<td style="padding:15px 10px;text-align:right;">' +
+                       '<button class="btn-sm btn-blue" style="padding:5px 8px;font-size:11px;"><i class="fas fa-edit"></i></button>' +
+                       '<button class="btn-sm btn-warning" style="padding:5px 8px;font-size:11px;margin-left:5px;"><i class="fas fa-chart-line"></i> Report</button>' +
+                       '</td></tr>';
+            }).join('');
+        }

@@ -1,0 +1,922 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khuyến Mãi Đặc Biệt - Ưu Đãi Tốt Nhất | HASU Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', Arial, sans-serif; }
+        body { background-color: #f1f2f6; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        .container { max-width: 1200px; margin: 0 auto; width: 100%; }
+        img { max-width: 100%; display: block; }
+    </style>
+    <link rel="stylesheet" href="assets/css/style.css?v=5.1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ---- DERMAHAIR PAGE ---- */
+        .dh-hero {
+            background: linear-gradient(135deg, #1a5276 0%, #2980b9 50%, #5dade2 100%);
+            padding: 32px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .dh-hero::before {
+            content: '';
+            position: absolute;
+            top: -60%;
+            right: -5%;
+            width: 350px;
+            height: 350px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 50%;
+        }
+        .dh-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -40%;
+            left: 30%;
+            width: 220px;
+            height: 220px;
+            background: rgba(255,255,255,0.04);
+            border-radius: 50%;
+        }
+        .dh-hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+        .dh-hero-left { color: white; }
+        .dh-hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            font-size: 12px;
+            font-weight: 700;
+            padding: 5px 14px;
+            border-radius: 20px;
+            margin-bottom: 14px;
+            letter-spacing: 1px;
+        }
+        .dh-hero-title {
+            font-size: 42px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 12px;
+        }
+        .dh-hero-title span { color: #ffe234; }
+        .dh-hero-subtitle {
+            font-size: 14px;
+            opacity: 0.9;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+        .dh-hero-badges { display: flex; gap: 12px; flex-wrap: wrap; }
+        .dh-hero-badge {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(255,255,255,0.18);
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 9px 18px;
+            border-radius: 25px;
+            border: 1.5px solid rgba(255,255,255,0.3);
+        }
+        .dh-hero-right {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            min-width: 280px;
+        }
+        .dh-stat-box {
+            background: rgba(255,255,255,0.15);
+            border: 1.5px solid rgba(255,255,255,0.3);
+            border-radius: 12px;
+            padding: 14px 20px;
+            color: white;
+            text-align: center;
+        }
+        .dh-stat-num { font-size: 24px; font-weight: 900; color: #ffe234; }
+        .dh-stat-label { font-size: 12px; opacity: 0.85; margin-top: 2px; }
+
+        /* Breadcrumb */
+        .dh-breadcrumb { padding: 10px 0; font-size: 13px; color: #888; }
+        .dh-breadcrumb a { color: #888; }
+        .dh-breadcrumb a:hover { color: #2980b9; }
+        .dh-breadcrumb span { color: #2980b9; font-weight: 600; }
+
+        /* Services section */
+        .dh-services { padding: 30px 0; }
+        .dh-section-title { font-size: 22px; font-weight: 800; color: #1a5276; margin-bottom: 6px; }
+        .dh-section-sub { font-size: 14px; color: #888; margin-bottom: 20px; }
+        .dh-services-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 18px;
+        }
+        .dh-service-card {
+            background: white;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1.5px solid #eee;
+            transition: all 0.22s;
+            cursor: pointer;
+        }
+        .dh-service-card:hover { box-shadow: 0 6px 22px rgba(41,128,185,0.15); transform: translateY(-4px); border-color: #5dade2; }
+        .dh-service-img {
+            height: 160px;
+            background: linear-gradient(135deg, #1a5276, #2980b9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 48px;
+        }
+        .dh-service-body { padding: 16px; }
+        .dh-service-name { font-size: 15px; font-weight: 700; color: #1a5276; margin-bottom: 6px; }
+        .dh-service-desc { font-size: 12px; color: #888; line-height: 1.5; margin-bottom: 10px; }
+        .dh-service-price { font-size: 16px; font-weight: 800; color: #2980b9; }
+        .dh-service-price span { font-size: 12px; text-decoration: line-through; color: #aaa; margin-left: 6px; }
+
+        /* Products section */
+        .dh-products { padding: 10px 0 30px; }
+        .dh-tabs-bar {
+            background: white;
+            border-bottom: 2px solid #f5f5f5;
+            margin-bottom: 20px;
+        }
+        .dh-tabs-inner {
+            display: flex;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+        .dh-tabs-inner::-webkit-scrollbar { display: none; }
+        .dh-tab {
+            padding: 14px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #555;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            white-space: nowrap;
+            transition: all 0.2s;
+        }
+        .dh-tab:hover { color: #2980b9; }
+        .dh-tab.active { color: #2980b9; border-bottom-color: #2980b9; }
+
+        /* Products grid */
+        .dh-products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+        .dh-product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1.5px solid #eee;
+            transition: all 0.22s;
+            position: relative;
+        }
+        .dh-product-card:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.1); transform: translateY(-3px); }
+        .dh-badge { position: absolute; top: 10px; left: 10px; background: #2980b9; color: white; font-size: 10px; font-weight: 800; padding: 3px 9px; border-radius: 10px; z-index: 2; }
+        .dh-badge-sale { position: absolute; top: 10px; right: 10px; background: #e74c3c; color: white; font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 10px; z-index: 2; }
+        .dh-product-img { height: 200px; background: #f8f9fa; display: flex; align-items: center; justify-content: center; padding: 16px; }
+        .dh-product-img img { max-height: 168px; object-fit: contain; margin: 0 auto; transition: transform 0.3s; }
+        .dh-product-card:hover .dh-product-img img { transform: scale(1.05); }
+        .dh-product-body { padding: 12px; }
+        .dh-product-brand { font-size: 11px; color: #2980b9; font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
+        .dh-product-name { font-size: 13px; color: #333; line-height: 1.4; height: 3.6em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin-bottom: 8px; }
+        .dh-product-price { display: flex; align-items: baseline; gap: 7px; margin-bottom: 8px; }
+        .dh-price-current { font-size: 16px; font-weight: 800; color: #e74c3c; }
+        .dh-price-old { font-size: 12px; color: #aaa; text-decoration: line-through; }
+        .dh-price-pct { font-size: 11px; color: white; background: #e74c3c; padding: 2px 6px; border-radius: 4px; font-weight: 700; }
+        .dh-product-stars { font-size: 11px; color: #f39c12; margin-bottom: 8px; }
+        .dh-product-stars span { color: #888; margin-left: 3px; }
+        .dh-add-cart-btn {
+            width: 100%;
+            padding: 9px;
+            background: white;
+            border: 2px solid #2980b9;
+            border-radius: 8px;
+            color: #2980b9;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .dh-add-cart-btn:hover { background: #2980b9; color: white; }
+
+        /* Expert section */
+        .dh-experts { padding: 30px 0; background: white; margin: 20px 0; }
+        .dh-experts-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .dh-expert-card { text-align: center; }
+        .dh-expert-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #1a5276, #2980b9);
+            margin: 0 auto 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            color: white;
+        }
+        .dh-expert-name { font-size: 14px; font-weight: 700; color: #1a5276; margin-bottom: 4px; }
+        .dh-expert-title { font-size: 12px; color: #888; }
+    </style>
+</head>
+<body>
+
+    
+        </div>
+    </div>
+        </div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-box">H</div>
+                <div class="logo-text"><span class="logo-brand">HASU STORE</span><span class="logo-slogan">Chất lượng thật - Giá trị thật!</span></div>
+            </a>
+            <div class="header-search-wrap">
+                <div class="suggested-keywords">
+                    <a href="tim-kiem.html?q=Bánh+kẹo">Bánh kẹo</a>
+                    <a href="tim-kiem.html?q=Nước+ngọt">Nước ngọt</a>
+                    <a href="tim-kiem.html?q=Gia+vị">Gia vị</a>
+                    <a href="tim-kiem.html?q=Sữa+tươi">Sữa tươi</a>
+                    <a href="tim-kiem.html?q=Nước+giặt">Nước giặt</a>
+                </div>
+                <form action="tim-kiem.html" method="get">
+                    <input type="text" name="q" placeholder="Tìm sản phẩm chăm sóc tóc...">
+                    <button type="submit"><i class="fas fa-search" style="font-size:20px;"></i></button>
+                </form>
+            </div>
+            <div class="header-actions">
+                <div class="action-item has-dropdown" style="text-decoration:none;color:inherit; position:relative; cursor:pointer;">
+                    <a href="javascript:void(0)" onclick="toggleAuthDropdown(event)" style="text-decoration:none;color:inherit; display:flex; align-items:center; gap:8px;">
+                        <div class="icon-circle"><i class="far fa-user"></i></div>
+                        <div class="action-text">
+                            <span>Đăng nhập / Đăng ký</span>
+                            <b>Tài khoản <i class="fas fa-caret-down"></i></b>
+                        </div>
+                    </a>
+                    <div class="auth-dropdown">
+                        <div class="auth-dropdown-header">Đăng nhập với</div>
+                        <div class="auth-dropdown-social">
+                            <button class="social-btn facebook-btn-dd"><i class="fab fa-facebook-f"></i> <span>Facebook</span></button>
+                            <button class="social-btn google-btn-dd"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span>Đăng nhập bằng Google</span></button>
+                        </div>
+                        <div class="auth-divider">
+                            <span>Hoặc đăng nhập với HASU Store</span>
+                        </div>
+                        <button class="btn-hasaki-login" onclick="event.preventDefault(); openLoginModal()" style="border:none; cursor:pointer;">Đăng nhập</button>
+                        <div class="auth-dropdown-footer">
+                            Bạn chưa có tài khoản? <a href="#" onclick="event.preventDefault(); openRegisterModal()">ĐĂNG KÝ NGAY</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://hotro.HASU Store/he-thong-cua-hang.html?is_spa=0&is_dermahair=0&district_id=0&province_id=0" target="_blank" class="action-item" style="text-decoration:none;color:inherit;">
+                    <div class="icon-circle"><i class="fas fa-store"></i></div>
+                    <div class="action-text"><span>Hệ thống</span><b>cửa hàng</b></div>
+                </a>
+                <div class="action-item">
+                    <div class="icon-circle"><i class="fas fa-shield-alt"></i></div>
+                    <div class="action-text"><span>Bảo</span><b>hành</b></div>
+                </div>
+                <div class="action-item">
+                    <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                    <div class="action-text"><span>Hỗ trợ</span><b>khách hàng</b></div>
+                </div>
+                <a href="gio-hang.html" class="action-item cart-item" style="text-decoration:none;color:inherit;">
+                    <div class="icon-circle"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+        <!-- NAVIGATION BAR -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <div class="nav-left">
+                <ul class="nav-links">
+                    <li class="mega-menu-trigger">
+                        <div class="all-categories"><i class="fas fa-bars" style="font-size:18px;margin-right:5px;"></i> DANH MỤC</div>
+                        
+
+                        
+
+                        
+
+                        <div class="mega-menu-panel">
+                            <div class="mega-sidebar">
+                                <div class="mega-sidebar-item section-label" style="font-weight: bold; color: #333; padding-bottom: 5px; border-bottom: 2px solid #eee; margin-bottom: 8px; font-size: 14px;">Hệ Thống Bách Hóa</div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('douong')" onclick="window.location.href='do-uong-giai-khat.html'" style="cursor:pointer;">Đồ Uống & Giải Khát <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('banhkeo')" onclick="window.location.href='banh-keo-snack.html'" style="cursor:pointer;">Bánh Kẹo & Snack <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('giavi')" onclick="window.location.href='gia-vi-do-kho.html'" style="cursor:pointer;">Gia Vị & Đồ Khô <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('giadinh')" onclick="window.location.href='cham-soc-gia-dinh.html'" style="cursor:pointer;">Chăm Sóc Gia Đình <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('canhan')" onclick="window.location.href='cham-soc-ca-nhan.html'" style="cursor:pointer;">Chăm Sóc Cá Nhân <i class="fas fa-chevron-right"></i></div>
+                            </div>
+                            <div class="mega-submenu active" id="mega-douong">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Nước Ngọt & Nước Khoáng</div>
+                                    <a href="nuoc-ngot.html">Nước Uống Có Gas</a>
+                                    <a href="nuoc-ngot.html">Nước Tăng Lực / Giải Khát</a>
+                                    <a href="nuoc-ngot.html">Nước Khoáng / Trái Cây</a>
+                                    <a href="sua.html" class="bold-link">Sữa Tươi & Sữa Chua</a>
+                                    <a href="sua.html">Sữa Thanh Trùng</a>
+                                    <a href="sua.html">Sữa Chua Ăn / Uống</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Trà & Cà Phê</div>
+                                    <a href="tra-ca-phe.html">Trà Đóng Chai</a>
+                                    <a href="tra-ca-phe.html">Trà Khô / Trà Gói</a>
+                                    <a href="tra-ca-phe.html">Cà Phê Đen / Sữa</a>
+                                </div>
+                            </div>
+                            <div class="mega-submenu" id="mega-banhkeo">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Bánh & Kẹo</div>
+                                    <a href="banh.html">Bánh Gạo / Bánh Quy</a>
+                                    <a href="banh.html">Bánh Tươi / Bánh Mì</a>
+                                    <a href="keo.html">Kẹo Dẻo / Kẹo Mút</a>
+                                    <a href="keo.html">Kẹo Gum</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Snack & Ăn Vặt</div>
+                                    <a href="snack.html">Snack Khoai Tây / Bắp</a>
+                                    <a href="thach.html">Thạch Dừa / Thạch Trái Cây</a>
+                                </div>
+                            </div>
+                            <div class="mega-submenu" id="mega-giavi">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Thực Phẩm Tích Trữ</div>
+                                    <a href="chat-bot-gao.html">Mì Gói / Phở Đóng Gói</a>
+                                    <a href="chat-bot-gao.html">Gạo / Miến</a>
+                                    <a href="dau-an.html">Dầu Ăn</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Gia Vị Đặc Trưng</div>
+                                    <a href="nuoc-mam.html">Nước Mắm / Nước Tương</a>
+                                    <a href="gia-vi-tam-uop.html">Bột Ngọt / Bột Nêm</a>
+                                    <a href="xot-tuong.html">Xốt Ướp / Tương Chấm</a>
+                                </div>
+                            </div>
+                            <div class="mega-submenu" id="mega-giadinh">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Vệ Sinh Nhà Cửa</div>
+                                    <a href="nuoc-rua-chen.html">Nước Rửa Chén (Sunlight,..)</a>
+                                    <a href="nuoc-giat-xa.html">Nước Giặt / Bột Giặt (Omo,..)</a>
+                                    <a href="nuoc-giat-xa.html">Nước Xả Vải</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Tiện Ích Khác</div>
+                                    <a href="giay-tam-goi.html">Giấy Vệ Sinh / Giấy Khô</a>
+                                    <a href="tay-rua.html">Túi Nilon / Đồ Dùng Bếp</a>
+                                </div>
+                            </div>
+                            <div class="mega-submenu" id="mega-canhan">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Chăm Sóc Cơ Thể</div>
+                                    <a href="sua-tam.html">Sữa Tắm / Xà Phòng</a>
+                                    <a href="dau-goi-xa.html">Dầu Gội / Dầu Xả</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Đồ Dùng Khác</div>
+                                    <a href="sua-rua-mat.html">Thêm Sữa Rửa Mặt</a>
+                                    <a href="tay-trang.html">Tẩy Trang</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-separator">|</li>
+                    <li><a href="hasaki_deals.html">HASU DEALS</a></li>
+                    <li><a href="hot_deals.html">HOT DEALS</a></li>
+                    <li><a href="thuong-hieu.html">THƯƠNG HIỆU</a></li>
+                    <li><a href="hang-moi-ve.html">HÀNG MỚI VỀ</a></li>
+                    <li><a href="ban-chay.html">BÁN CHẠY</a></li>
+                    <li><a href="goc-sieu-thi.html">GÓC SIÊU THỊ</a></li>
+                    <li><a href="khuyen-mai-dac-biet.html" style="color:#f58220;font-weight:800;">KHUYẾN MÃI</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="app-download-link">Tải ứng dụng</a> |
+                <a href="#" class="location-picker"><i class="fas fa-map-marker-alt"></i> Chọn khu vực của bạn</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO BANNER -->
+    <section class="dh-hero">
+        <div class="container dh-hero-inner">
+            <div class="dh-hero-left">
+                <div class="dh-hero-tag"><i class="fas fa-leaf"></i> ƯU ĐÃI HOT - GIÁ SỐC HÔM NAY</div>
+                <h1 class="dh-hero-title"><span>KHUYẾN</span> MÃI</h1>
+                <p class="dh-hero-subtitle">Hàng ngàn ưu đãi hấp dẫn mỗi ngày - Sản phẩm chính hãng 100%<br>Chọn nhanh, mua gọn, giao hỏa tốc trong 2 giờ</p>
+                <div class="dh-hero-badges">
+                    <span class="dh-hero-badge"><i class="fas fa-flask"></i> Hàng chính hãng</span>
+                    <span class="dh-hero-badge"><i class="fas fa-leaf"></i> Giá tốt nhất</span>
+                    <span class="dh-hero-badge"><i class="fas fa-certificate"></i> Chính hãng 100%</span>
+                </div>
+            </div>
+            <div class="dh-hero-right">
+                <div class="dh-stat-box">
+                    <div class="dh-stat-num">200+</div>
+                    <div class="dh-stat-label">Sản phẩm deal</div>
+                </div>
+                <div class="dh-stat-box">
+                    <div class="dh-stat-num">50+</div>
+                    <div class="dh-stat-label">Danh mục lớn</div>
+                </div>
+                <div class="dh-stat-box">
+                    <div class="dh-stat-num">50K+</div>
+                    <div class="dh-stat-label">Đơn thành công</div>
+                </div>
+                <div class="dh-stat-box">
+                    <div class="dh-stat-num">4.9★</div>
+                    <div class="dh-stat-label">Đánh giá TB</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BREADCRUMB -->
+    <div style="background:white; border-bottom: 1px solid #eee;">
+        <div class="container">
+            <div class="dh-breadcrumb">
+                <a href="index.html">Trang chủ</a> &rsaquo; <span>Khuyến Mãi Đặc Biệt</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES -->
+    <div class="container">
+        <div class="dh-services">
+            <div class="dh-section-title">🔥 Danh Mục Hàng Hoá Nổi Bật</div>
+            <div class="dh-section-sub">Chọn mua nhanh theo nhóm mặt hàng yêu thích của bạn</div>
+            <div class="dh-services-grid">
+                <div class="dh-service-card">
+                    <div class="dh-service-img" style="background:white;"><img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?w=400&q=80" style="width:100%;height:100%;object-fit:cover;object-position:center;" alt="Gia vị"></div>
+                    <div class="dh-service-body">
+                        <div class="dh-service-name">🍜 Thực Phẩm Khô & Gia Vị</div>
+                        <div class="dh-service-desc">Mì gói, phở, miến, gạo, dầu ăn, nước mắm, tương ớt...</div>
+                        <div class="dh-service-price">150.000đ <span>200.000đ</span></div>
+                    </div>
+                </div>
+                <div class="dh-service-card">
+                    <div class="dh-service-img" style="background:white;"><img src="https://images.unsplash.com/photo-1622543925917-763c34d1a86e?w=400&q=80" style="width:100%;height:100%;object-fit:cover;object-position:center;" alt="Đồ uống"></div>
+                    <div class="dh-service-body">
+                        <div class="dh-service-name">🧃 Đồ Uống & Giải Khát</div>
+                        <div class="dh-service-desc">Nước ngọt, sữa tươi, trà, cà phê, bia, nước khoáng...</div>
+                        <div class="dh-service-price">280.000đ <span>350.000đ</span></div>
+                    </div>
+                </div>
+                <div class="dh-service-card">
+                    <div class="dh-service-img" style="background:white;"><img src="https://images.unsplash.com/photo-1543329241-11a547b74681?w=400&q=80" style="width:100%;height:100%;object-fit:cover;object-position:center;" alt="Bánh kẹo"></div>
+                    <div class="dh-service-body">
+                        <div class="dh-service-name">🍪 Bánh Kẹo & Snack</div>
+                        <div class="dh-service-desc">Bánh quy, bánh tươi, kẹo dẻo, snack khoai tây, thạch...</div>
+                        <div class="dh-service-price">450.000đ <span>600.000đ</span></div>
+                    </div>
+                </div>
+                <div class="dh-service-card">
+                    <div class="dh-service-img" style="background:white;"><img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&q=80" style="width:100%;height:100%;object-fit:cover;object-position:center;" alt="Chăm sóc"></div>
+                    <div class="dh-service-body">
+                        <div class="dh-service-name">🧴 Chăm Sóc Cá Nhân & Gia Đình</div>
+                        <div class="dh-service-desc">Dầu gội, sữa tắm, nước giặt, nước rửa chén, giấy vệ sinh...</div>
+                        <div class="dh-service-price">220.000đ <span>280.000đ</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- EXPERTS -->
+        <div class="dh-experts">
+            <div class="container">
+                <div class="dh-section-title" style="text-align:center;">✅ Cam Kết Từ Chúng Tôi</div>
+                <div class="dh-section-sub" style="text-align:center; margin-bottom:24px;">4 lý do mua hàng tại HASU Store</div>
+                <div class="dh-experts-grid">
+                    <div class="dh-expert-card">
+                        <div class="dh-expert-avatar">💯</div>
+                        <div class="dh-expert-name">Hàng 100% Chính Hãng</div>
+                        <div class="dh-expert-title">Toàn bộ sản phẩm có tem, hóa đơn VAT đầy đủ</div>
+                    </div>
+                    <div class="dh-expert-card">
+                        <div class="dh-expert-avatar">🚚</div>
+                        <div class="dh-expert-name">Giao Hỏa Tốc 2H</div>
+                        <div class="dh-expert-title">Giao nhanh trong 2 giờ cho đơn từ 90.000đ tại TP.HCM</div>
+                    </div>
+                    <div class="dh-expert-card">
+                        <div class="dh-expert-avatar">🔄</div>
+                        <div class="dh-expert-name">Đổi Trả Miễn Phí 30 Ngày</div>
+                        <div class="dh-expert-title">Hoàn tiền 100% nếu phát hiện hàng giả</div>
+                    </div>
+                    <div class="dh-expert-card">
+                        <div class="dh-expert-avatar">🏷️</div>
+                        <div class="dh-expert-name">Giá Luôn Tốt Nhất</div>
+                        <div class="dh-expert-title">Cam kết giá tốt nhất hoặc hoàn tiền chênh lệch</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PRODUCTS -->
+        <div class="dh-products">
+            <div class="dh-section-title">🛒 Sản Phẩm Khuyến Mãi Đặc Biệt</div>
+            <div class="dh-section-sub">Hàng ngàn sản phẩm đang ưu đãi - Mua nhanh kẻo hết</div>
+            <div class="dh-tabs-bar">
+                <div class="dh-tabs-inner">
+                    <div class="dh-tab active" onclick="switchDHTab(this)">Tất Cả</div>
+                    <div class="dh-tab" onclick="switchDHTab(this)">Đồ Uống</div>
+                    <div class="dh-tab" onclick="switchDHTab(this)">Bánh Kẹo</div>
+                    <div class="dh-tab" onclick="switchDHTab(this)">Gia Vị</div>
+                    <div class="dh-tab" onclick="switchDHTab(this)">Chăm Sóc</div>
+                    <div class="dh-tab" onclick="switchDHTab(this)">Thực Phẩm Khô</div>
+                    <div class="dh-tab" onclick="switchDHTab(this)">Hàng Mới Về</div>
+                </div>
+            </div>
+            <div class="dh-products-grid">
+                <div class="dh-product-card">
+                    <span class="dh-badge">CHÍNH HÃNG</span>
+                    <span class="dh-badge-sale">-15%</span>
+                    <div class="dh-product-img"><img src="https://cdn2-retail-images.kiotviet.vn/2026/02/06/bachhoabn/bad7fb97233a43d799da61c6f6e27732.jpeg" alt="824Knorr Hạt nêm nấm hương Organic 170g/38 gói" style="width:100%;height:168px;object-fit:cover;"></div>
+                    <div class="dh-product-body">
+                        <div class="dh-product-brand">824KNORR</div>
+                        <div class="dh-product-name">824Knorr Hạt nêm nấm hương Organic 170g/38 gói</div>
+                        <div class="dh-product-price"><span class="dh-price-current">17.000đ</span><span class="dh-price-old">22.100đ</span><span class="dh-price-pct">-15%</span></div>
+                        <div class="dh-product-stars">★★★★★ <span>(4.9 - 641)</span></div>
+                        <button class="dh-add-cart-btn" onclick="addCartDH(this)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="dh-product-card">
+                    <span class="dh-badge">CHÍNH HÃNG</span>
+                    <span class="dh-badge-sale">-33%</span>
+                    <div class="dh-product-img"><img src="https://cdn-images.kiotviet.vn/2025/09/12/bachhoabn/3f9fbee262314717996ba40220152cca.jpeg" alt="Mắm cao đạm 650ml" style="width:100%;height:168px;object-fit:cover;"></div>
+                    <div class="dh-product-body">
+                        <div class="dh-product-brand">MẮM</div>
+                        <div class="dh-product-name">Mắm cao đạm 650ml</div>
+                        <div class="dh-product-price"><span class="dh-price-current">45.000đ</span><span class="dh-price-old">58.500đ</span><span class="dh-price-pct">-33%</span></div>
+                        <div class="dh-product-stars">★★★★★ <span>(4.9 - 302)</span></div>
+                        <button class="dh-add-cart-btn" onclick="addCartDH(this)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="dh-product-card">
+                    <span class="dh-badge">CHÍNH HÃNG</span>
+                    <span class="dh-badge-sale">-31%</span>
+                    <div class="dh-product-img"><img src="https://cdn2-retail-images.kiotviet.vn/2025/11/22/bachhoabn/f2b57284c1f5418393340028db66f1c7.jpeg" alt="XỐT CHẤM CHẨM CHÉO 210G" style="width:100%;height:168px;object-fit:cover;"></div>
+                    <div class="dh-product-body">
+                        <div class="dh-product-brand">XỐT</div>
+                        <div class="dh-product-name">XỐT CHẤM CHẨM CHÉO 210G</div>
+                        <div class="dh-product-price"><span class="dh-price-current">35.000đ</span><span class="dh-price-old">45.500đ</span><span class="dh-price-pct">-31%</span></div>
+                        <div class="dh-product-stars">★★★★★ <span>(4.9 - 945)</span></div>
+                        <button class="dh-add-cart-btn" onclick="addCartDH(this)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="dh-product-card">
+                    <span class="dh-badge">CHÍNH HÃNG</span>
+                    <span class="dh-badge-sale">-24%</span>
+                    <div class="dh-product-img"><img src="https://cdn2-retail-images.kiotviet.vn/2025/10/18/bachhoabn/b81600c123c04eeb901d3fb3f55f3289.png" alt="Mít sấy 200g" style="width:100%;height:168px;object-fit:cover;"></div>
+                    <div class="dh-product-body">
+                        <div class="dh-product-brand">MÍT</div>
+                        <div class="dh-product-name">Mít sấy 200g</div>
+                        <div class="dh-product-price"><span class="dh-price-current">50.000đ</span><span class="dh-price-old">65.000đ</span><span class="dh-price-pct">-24%</span></div>
+                        <div class="dh-product-stars">★★★★★ <span>(4.9 - 735)</span></div>
+                        <button class="dh-add-cart-btn" onclick="addCartDH(this)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="dh-product-card">
+                    <span class="dh-badge">CHÍNH HÃNG</span>
+                    <span class="dh-badge-sale">-17%</span>
+                    <div class="dh-product-img"><img src="https://cdn2-retail-images.kiotviet.vn/2025/10/07/bachhoabn/178b970ca69b43919f04631cfc2afb19.jpeg" alt="sáp thơm oải hương 180g" style="width:100%;height:168px;object-fit:cover;"></div>
+                    <div class="dh-product-body">
+                        <div class="dh-product-brand">SÁP</div>
+                        <div class="dh-product-name">sáp thơm oải hương 180g</div>
+                        <div class="dh-product-price"><span class="dh-price-current">43.000đ</span><span class="dh-price-old">55.900đ</span><span class="dh-price-pct">-17%</span></div>
+                        <div class="dh-product-stars">★★★★★ <span>(4.9 - 619)</span></div>
+                        <button class="dh-add-cart-btn" onclick="addCartDH(this)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="dh-product-card">
+                    <span class="dh-badge">CHÍNH HÃNG</span>
+                    <span class="dh-badge-sale">-33%</span>
+                    <div class="dh-product-img"><img src="https://cdn2-retail-images.kiotviet.vn/2025/10/04/bachhoabn/ab4e68db41e7421a9316c14807c053e3.png" alt="Thuốc lá Vinataba" style="width:100%;height:168px;object-fit:cover;"></div>
+                    <div class="dh-product-body">
+                        <div class="dh-product-brand">THUỐC</div>
+                        <div class="dh-product-name">Thuốc lá Vinataba</div>
+                        <div class="dh-product-price"><span class="dh-price-current">21.500đ</span><span class="dh-price-old">27.950đ</span><span class="dh-price-pct">-33%</span></div>
+                        <div class="dh-product-stars">★★★★★ <span>(4.9 - 660)</span></div>
+                        <button class="dh-add-cart-btn" onclick="addCartDH(this)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="dh-product-card">
+                    <span class="dh-badge">CHÍNH HÃNG</span>
+                    <span class="dh-badge-sale">-39%</span>
+                    <div class="dh-product-img"><img src="https://cdn1-retail-images.kiotviet.vn/2026/03/10/bachhoabn/4ea9f75444624b1693f8dc3edeac90bf.jpeg" alt="Khô bò xé sợi fansipan 2" style="width:100%;height:168px;object-fit:cover;"></div>
+                    <div class="dh-product-body">
+                        <div class="dh-product-brand">KHÔ</div>
+                        <div class="dh-product-name">Khô bò xé sợi fansipan 2</div>
+                        <div class="dh-product-price"><span class="dh-price-current">15.000đ</span><span class="dh-price-old">19.500đ</span><span class="dh-price-pct">-39%</span></div>
+                        <div class="dh-product-stars">★★★★★ <span>(4.9 - 359)</span></div>
+                        <button class="dh-add-cart-btn" onclick="addCartDH(this)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+                <div class="dh-product-card">
+                    <span class="dh-badge">CHÍNH HÃNG</span>
+                    <span class="dh-badge-sale">-29%</span>
+                    <div class="dh-product-img"><img src="https://cdn2-retail-images.kiotviet.vn/2025/10/22/bachhoabn/616a655f5c20416ca3cdb8241c938103.jpeg" alt="103COMFORT CSCS HNH Thiên Nhiên Quyến Rũ (10+2)x20ml/30..." style="width:100%;height:168px;object-fit:cover;"></div>
+                    <div class="dh-product-body">
+                        <div class="dh-product-brand">103COMFORT</div>
+                        <div class="dh-product-name">103COMFORT CSCS HNH Thiên Nhiên Quyến Rũ (10+2)x20ml/30...</div>
+                        <div class="dh-product-price"><span class="dh-price-current">20.000đ</span><span class="dh-price-old">26.000đ</span><span class="dh-price-pct">-29%</span></div>
+                        <div class="dh-product-stars">★★★★★ <span>(4.9 - 92)</span></div>
+                        <button class="dh-add-cart-btn" onclick="addCartDH(this)">Thêm vào giỏ</button>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+
+
+
+        <!-- FOOTER -->
+        <footer class="main-footer section-margin">
+            <div class="footer-top">
+                <div class="container footer-features">
+                    <div class="feature-item">
+                        <i class="fas fa-box-open"></i>
+                        <span>Thanh toán khi nhận hàng</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Giao nhanh miễn phí 2H</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>30 ngày đổi trả miễn phí</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="far fa-check-circle"></i>
+                        <span>Danh mục lớn uy tín toàn cầu</span>
+                    </div>
+                    <div class="contact-hotline">
+                        <div>
+                            <i class="fas fa-question-circle"></i> HOTLINE CSKH
+                            <div class="badge">1800 6324</div>
+                        </div>
+                        <div>
+                            <i class="fas fa-map-marker-alt"></i> TÌM CHI NHÁNH
+                            <div class="badge">Hệ thống Hasaki</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="container footer-grid">
+                    <div class="footer-col">
+                        <h4>HỖ TRỢ KHÁCH HÀNG</h4>
+                        <p class="hotline-text">Hotline: <span style="color:#f58220;font-weight:800;">1800 6324</span></p>
+                        <p class="sub-text">(miễn phí , 08-22h kể cả T7, CN)</p>
+                        <ul>
+                            <li><a href="#">Các câu hỏi thường gặp</a></li>
+                            <li><a href="#">Gửi yêu cầu hỗ trợ</a></li>
+                            <li><a href="#">Hướng dẫn đặt hàng</a></li>
+                            <li><a href="#">Phương thức vận chuyển</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>VỀ HASU STORE</h4>
+                        <ul>
+                            <li><a href="#">Giới thiệu HASU Store</a></li>
+                            <li><a href="#">Chính sách bảo mật</a></li>
+                            <li><a href="#">Điều khoản sử dụng</a></li>
+                            <li><a href="cam-nang.html">Hasaki cẩm nang</a></li>
+                            <li><a href="#">Tuyển dụng</a></li>
+                            <li><a href="#">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>HỢP TÁC &amp; LIÊN KẾT</h4>
+                        <ul>
+                            <li><a href="goc-sieu-thi.html">Góc Siêu Thị</a></li>
+                            <li><a href="dermahair.html">DermaHair</a></li>
+                        </ul>
+                        <div style="margin-top:14px;">
+                            <a href="#" style="color:white;"><i class="fab fa-facebook" style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-tiktok" style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-instagram" style="font-size:22px;margin-right:10px;"></i></a>
+                        </div>
+                        <h4 style="margin-top:18px;">THANH TOÁN</h4>
+                        <div style="display:flex;gap:8px;margin-top:8px;align-items:center;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/48px-Mastercard-logo.svg.png" alt="Mastercard" style="height:28px;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/VISA_logo.svg/64px-VISA_logo.svg.png" alt="Visa" style="height:22px;background:#1a1f71;padding:2px 6px;border-radius:4px;">
+                            <span style="background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:4px 8px;border-radius:4px;">ATM</span>
+                        </div>
+                    </div>
+                    <div class="footer-col app-col">
+                        <h4>CẬP NHẬT THÔNG TIN KHUYẾN MÃI</h4>
+                        <div style="display:flex;gap:6px;margin-bottom:14px;">
+                            <input type="email" placeholder="Email của bạn" style="flex:1;padding:9px 12px;border:1px solid #4a7c62;border-radius:6px;background:rgba(255,255,255,0.1);color:white;font-size:13px;">
+                            <button style="padding:9px 16px;background:#f58220;color:white;border:none;border-radius:6px;font-weight:700;cursor:pointer;font-size:13px;">Đăng ký</button>
+                        </div>
+                        <div style="display:flex;gap:12px;align-items:center;">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://HASU Store" alt="QR Code" style="width:70px;height:70px;border-radius:8px;">
+                            <div style="display:flex;flex-direction:column;gap:8px;">
+                                <a href="#" style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-apple" style="font-size:18px;"></i>
+                                    <div><div style="font-size:9px;opacity:0.8;">Download on the</div><div style="font-weight:700;">App Store</div></div>
+                                </a>
+                                <a href="#" style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-google-play" style="font-size:16px;color:#34a853;"></i>
+                                    <div><div style="font-size:9px;opacity:0.8;">Get it on</div><div style="font-weight:700;">Google play</div></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container footer-partners">
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-spa" style="font-size:20px;"></i> HASU MART</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-leaf" style="font-size:20px;"></i> HASU FRESH</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-sync-alt" style="font-size:20px;"></i> HASU EXPRESS</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;"><i class="fas fa-gem" style="font-size:20px;"></i> HASU Plus</span>
+                </div>
+            </div>
+        </footer>
+
+        <section class="seo-footer">
+            <div class="container seo-footer-container">
+                <div class="seo-left">
+                    <h4>HASU STORE - BÁCH HOÁ TIỆN LỢI - GIÁ TRỊ THẬT</h4>
+                    <p><strong>HASU Store</strong> là hệ thống siêu thị bách hoá tiện lợi chuyên cung cấp các sản phẩm tiêu dùng hàng ngày chính hãng với giá cả phải chăng. Chúng tôi phân phối đa dạng các mặt hàng từ thực phẩm, đồ uống, gia vị, bánh kẹo, đến sản phẩm chăm sóc cá nhân và gia đình.</p>
+                    <p>Với phương châm "Chất lượng thật - Giá trị thật", <strong>HASU Store</strong> luôn nỗ lực không ngừng nhằm mang đến cho khách hàng những sản phẩm chất lượng nhất. Toàn bộ sản phẩm tại cửa hàng đều được cam kết 100% chính hãng, đảm bảo nguồn gốc xuất xứ rõ ràng.</p>
+                    <p>Danh mục sản phẩm phong phú bao gồm: Bánh kẹo & Snack, Đồ uống & Giải khát, Dầu ăn & Gia vị, Gạo & Thực phẩm khô, Sữa & Sản phẩm từ sữa, Thực phẩm đông mát, Chăm sóc cá nhân, Chăm sóc nhà cửa, và Nhà cửa & Đời sống.</p>
+                    <p><strong>HASU Store</strong> sở hữu đa dạng các mặt hàng từ cao cấp đến bình dân, đáp ứng mọi nhu cầu mua sắm hàng ngày của gia đình Việt.</p>
+                </div>
+                <div class="seo-right">
+                    <div class="seo-cert box-margin-bottom">
+                        <h4>Được chứng nhận</h4>
+                        <img src="https://placehold.co/150x50/white/blue?text=Da+Thong+Bao+BCT" alt="Bộ Công Thương" style="border:1px solid #ddd;border-radius:4px;">
+                    </div>
+                    <div class="seo-company-info box-margin-bottom">
+                        <p><strong>Bản quyền © 2024 HASU Store</strong><br>Công Ty HASU STORE</p>
+                        <p class="mt-10">Giấy chứng nhận Đăng ký Kinh doanh số 0313612829 do Sở Kế hoạch và Đầu tư Thành phố Hồ Chí Minh cấp ngày 13/01/2016</p>
+                        <p class="mt-10">Trụ sở: 71 Hoàng Hoa Thám, Phường Tân Bình,<br>Thành phố Hồ Chí Minh</p>
+                    </div>
+                    <div class="seo-tags-block">
+                        <h4>TOP TÌM KIẾM</h4>
+                        <div class="tag-cloud">
+                            <a href="#">Kem Chống Nắng</a><a href="#">Nước Tẩy Trang</a>
+                            <a href="#">Kem Dưỡng Ẩm</a><a href="#">Sữa Rửa Mặt</a>
+                            <a href="#">Bông Tẩy Trang</a><a href="#">Mặt Nạ</a>
+                            <a href="#">LOREAL</a><a href="#">LA ROCHE POSAY</a>
+                            <a href="#">Son</a><a href="#">Obagi</a>
+                            <a href="#">VASELINE</a><a href="#">Carslan</a>
+                            <a href="#">cerave</a><a href="#">olay</a><a href="#">toner klairs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="background:#f0f0f0;padding:30px 0;border-top:1px solid #ddd;">
+            <div class="container">
+                <h4 style="font-size:15px;font-weight:800;color:#326e51;margin-bottom:20px;text-transform:uppercase;">DANH MỤC SẢN PHẨM</h4>
+                <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;font-size:13px;color:#555;">
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Bánh, Kẹo & Snack</div><div><a href="banh-keo-snack.html" style="color:#555;">Đồ ăn vặt</a> | <a href="banh-keo-snack.html" style="color:#555;">Bánh tươi</a> | <a href="banh-keo-snack.html" style="color:#555;">Kẹo</a> | <a href="banh-keo-snack.html" style="color:#555;">Snack</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Đồ Uống & Giải Khát</div><div><a href="do-uong-giai-khat.html" style="color:#555;">Nước ngọt</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Nước ép</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Trà & Cà phê</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Bia & Rượu</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Dầu Ăn, Nước Chấm & Gia Vị</div><div><a href="gia-vi-do-kho.html" style="color:#555;">Dầu ăn</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Nước mắm</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Gia vị</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Nước tương</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Gạo, Bột & Thực Phẩm Khô</div><div><a href="gao-bot-thuc-pham.html" style="color:#555;">Gạo các loại</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Mì ăn liền</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Lạp xưởng</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Bún miến</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Sữa & Sản Phẩm Từ Sữa</div><div><a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa tươi</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa chua</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa đặc</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Phô mai</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Thực Phẩm Đông Mát</div><div><a href="thuc-pham-dong-mat.html" style="color:#555;">Kem</a> | <a href="thuc-pham-dong-mat.html" style="color:#555;">Đông lạnh</a> | <a href="thuc-pham-dong-mat.html" style="color:#555;">Thịt nguội</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Cá Nhân</div><div><a href="cham-soc-ca-nhan.html" style="color:#555;">Sữa tắm</a> | <a href="cham-soc-ca-nhan.html" style="color:#555;">Dầu gội</a> | <a href="cham-soc-ca-nhan.html" style="color:#555;">Chăm sóc răng miệng</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Nhà Cửa</div><div><a href="cham-soc-gia-dinh.html" style="color:#555;">Nước giặt</a> | <a href="cham-soc-gia-dinh.html" style="color:#555;">Nước rửa chén</a> | <a href="cham-soc-gia-dinh.html" style="color:#555;">Nước lau sàn</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Nhà Cửa & Đời Sống</div><div><a href="nha-cua-doi-song.html" style="color:#555;">Giấy vệ sinh</a> | <a href="nha-cua-doi-song.html" style="color:#555;">Khăn ướt</a> | <a href="nha-cua-doi-song.html" style="color:#555;">Đồ dùng gia đình</a></div></div>
+                </div>
+            </div>
+        </section>
+
+
+    <script src="assets/js/main.js?v=5.1"></script>
+    <script>
+    function showMegaSubmenu(key) {
+        document.querySelectorAll('.mega-submenu').forEach(el => el.classList.remove('active'));
+        var el = document.getElementById('mega-' + key);
+        if (el) el.classList.add('active');
+    }
+    function switchDHTab(el) {
+        document.querySelectorAll('.dh-tab').forEach(t => t.classList.remove('active'));
+        el.classList.add('active');
+    }
+    function addCartDH(btn) {
+        btn.textContent = '✓ Đã thêm';
+        btn.style.background = '#2980b9';
+        btn.style.color = 'white';
+        setTimeout(() => { btn.textContent = 'Thêm vào giỏ'; btn.style.background = ''; btn.style.color = ''; }, 1500);
+    }
+    </script>
+
+<!-- LOGIN MODAL -->
+<div class="login-modal-overlay" id="loginModal" style="display:none;">
+    <div class="login-modal-content">
+        <span class="login-modal-close" onclick="closeLoginModal()"><i class="fas fa-times"></i></span>
+        <div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng nhập với</div>
+        <div class="auth-dropdown-social" style="flex-direction:row; gap:15px; margin-bottom:25px;">
+            <button class="social-btn facebook-btn-dd" style="flex:1; justify-content:center; padding:12px;"><i class="fab fa-facebook-f"></i> <span style="font-size:16px;">Facebook</span></button>
+            <button class="social-btn google-btn-dd" style="flex:1; justify-content:center; padding:12px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span style="font-size:16px;">Đăng nhập bằng Google</span></button>
+        </div>
+        <div class="auth-divider" style="margin:20px 0;">
+            <span style="font-size:16px;">Hoặc đăng nhập với HASU Store</span>
+        </div>
+        <div class="login-form-inputs">
+            <input type="text" placeholder="Nhập email hoặc số điện thoại" class="login-input">
+            <input type="password" placeholder="Nhập password" class="login-input">
+            <div class="login-options">
+                <label style="display:flex; align-items:center; gap:8px; font-size:16px; color:#333; cursor:pointer;"><input type="checkbox" style="width:18px;height:18px;"> Nhớ mật khẩu</label>
+                <a href="#" style="color:#466c54; text-decoration:none; font-size:16px;">Quên mật khẩu</a>
+            </div>
+            <button class="btn-hasaki-login" style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px; margin-top:20px;">Đăng nhập</button>
+        </div>
+        <div class="auth-dropdown-footer" style="text-align:left; font-size:16px; margin-top:15px;">
+            Bạn chưa có tài khoản? <a href="#" onclick="event.preventDefault(); openRegisterModal()" style="color:#466c54;">ĐĂNG KÝ NGAY</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- REGISTER MODAL -->
+<div class="login-modal-overlay" id="registerModal" style="display:none;">
+    <div class="login-modal-content" style="max-height: 90vh; overflow-y: auto;">
+        <span class="login-modal-close" onclick="closeRegisterModal()"><i class="fas fa-times"></i></span>
+        <div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng ký tài khoản</div>
+        <div class="login-form-inputs">
+            <input type="text" placeholder="Nhập email hoặc số điện thoại" class="login-input">
+            
+            <div style="display:flex; gap:10px; margin-bottom:20px;">
+                <input type="text" placeholder="Nhập mã captcha" class="login-input" style="margin-bottom:0; flex:1;">
+                <div class="captcha-display" onclick="generateNewCaptcha()" style="background:#466c54; color:#fff; font-family:serif; font-size:24px; font-style:italic; letter-spacing:5px; padding:10px 20px; border-radius:4px; display:flex; align-items:center; justify-content:center; cursor:pointer;" title="Nhấn để lấy mã mới">6 6 2 h</div>
+            </div>
+            
+            <div style="display:flex; gap:10px; margin-bottom:10px;">
+                <input type="text" placeholder="Nhập mã xác thực 6 số" class="login-input" style="margin-bottom:0; flex:1;">
+                <button style="background:#ccc; color:#fff; border:none; padding:0 20px; border-radius:25px; font-size:14px; font-weight:bold; cursor:pointer;">lấy mã</button>
+            </div>
+            <div style="text-align:right; margin-bottom:20px;">
+                <a href="#" style="color:#3b5998; text-decoration:underline; font-size:13px;">Xem hướng dẫn nhận OTP</a>
+            </div>
+            
+            <input type="password" placeholder="Nhập mật khẩu từ 6 - 32 ký tự" class="login-input">
+            <input type="text" placeholder="Họ tên" class="login-input">
+            
+            <div style="display:flex; gap:20px; margin-bottom:20px; font-size:15px; color:#333;">
+                <label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input type="radio" name="gender" value="nam" style="width:18px;height:18px;accent-color:#466c54;"> Nam</label>
+                <label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input type="radio" name="gender" value="nu" checked style="width:18px;height:18px;accent-color:#466c54;"> Nữ</label>
+            </div>
+            
+            <div style="margin-bottom:20px;">
+                <div style="font-size:15px; color:#333; margin-bottom:10px;">Ngày sinh:</div>
+                <div style="display:flex; gap:10px;">
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Năm</option></select>
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Tháng</option></select>
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Ngày</option></select>
+                </div>
+            </div>
+            
+            <div style="display:flex; flex-direction:column; gap:15px; margin-bottom:20px;">
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Tôi đã đọc và đồng ý với <a href="#" style="color:#3b5998;">Điều kiện giao dịch chung</a> và <a href="#" style="color:#3b5998;">Chính sách bảo mật thông tin</a> của Hasaki</span>
+                </label>
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Nhận thông tin khuyến mãi qua e-mail</span>
+                </label>
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Tôi đồng ý với <a href="#" style="color:#3b5998;">Chính sách xử lý dữ liệu cá nhân</a> của Hasaki</span>
+                </label>
+            </div>
+            
+            <button class="btn-hasaki-login" style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px;">Đăng ký</button>
+        </div>
+        
+        <div style="margin-top:20px; padding-top:20px; border-top:1px solid #eee;">
+            <div style="font-size:15px; color:#333; margin-bottom:10px;">Bạn đã có tài khoản? <a href="#" onclick="event.preventDefault(); openLoginModal()" style="color:#466c54; font-weight:bold;">ĐĂNG NHẬP</a></div>
+            <div style="font-size:15px; color:#333; margin-bottom:15px;">Hoặc đăng nhập với:</div>
+            
+            <div class="auth-dropdown-social" style="flex-direction:row; gap:15px;">
+                <button class="social-btn facebook-btn-dd" style="flex:1; justify-content:center; padding:10px;"><i class="fab fa-facebook-f"></i> <span style="font-size:15px;">Facebook</span></button>
+                <button class="social-btn google-btn-dd" style="flex:1; justify-content:center; padding:10px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span style="font-size:15px;">Đăng nhập bằng Google</span></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

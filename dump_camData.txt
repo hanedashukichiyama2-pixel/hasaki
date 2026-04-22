@@ -1,0 +1,7 @@
+var camData = [
+            { id:'C01', name: 'Mega Sale 12.12 Cuối Năm', time: '12/12/2025 - 15/12/2025', count: 12, cost: 180, rev: 1450, status: 'Hoàn thành' },
+            { id:'C02', name: 'Tết Nguyên Đán rộn ràng 2026', time: '10/01/2026 - 28/01/2026', count: 15, cost: 350, rev: 2100, status: 'Hoàn thành' },
+            { id:'C03', name: 'Quốc Tế Phụ Nữ 8/3', time: '01/03/2026 - 08/03/2026', count: 9, cost: 125, rev: 450, status: 'Hoàn thành' },
+            { id:'C04', name: 'Bùng Nổ Mùa Hè', time: '01/05/2026 - 31/05/2026', count: 5, cost: 80, rev: 150, status: 'Đang diễn ra' },
+            { id:'C05', name: 'Lễ Hội Sắc Đẹp Back to School', time: '15/08/2026 - 05/09/2026', count: 20, cost: 400, rev: 0, status: 'Sắp tới' }
+        ];

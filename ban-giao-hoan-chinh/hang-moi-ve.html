@@ -1,0 +1,2053 @@
+﻿<!DOCTYPE html>
+
+<html lang="vi">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Hàng Mới Về - Sản Phẩm Mới Nhất | Hasaki.vn</title>
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet"/>
+<style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f1f2f6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+    </style>
+<link href="assets/css/style.css?v=4.2" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+        /* ---- HANG MOI VE PAGE ---- */
+        .hmv-hero {
+            background: linear-gradient(135deg, #6c3483 0%, #9b59b6 50%, #d980fa 100%);
+            padding: 28px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hmv-hero::before {
+            content: '';
+            position: absolute;
+            top: -60%;
+            right: -5%;
+            width: 350px;
+            height: 350px;
+            background: rgba(255, 255, 255, 0.07);
+            border-radius: 50%;
+        }
+
+        .hmv-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -40%;
+            left: 30%;
+            width: 200px;
+            height: 200px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 50%;
+        }
+
+        .hmv-hero-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .hmv-hero-left {
+            color: white;
+        }
+
+        .hmv-hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 5px 14px;
+            border-radius: 20px;
+            letter-spacing: 1.5px;
+            margin-bottom: 12px;
+        }
+
+        .hmv-hero-title {
+            font-size: 38px;
+            font-weight: 900;
+            line-height: 1.1;
+            margin-bottom: 8px;
+        }
+
+        .hmv-hero-title span {
+            color: #ffe234;
+        }
+
+        .hmv-hero-sub {
+            font-size: 15px;
+            opacity: 0.88;
+            margin-bottom: 20px;
+        }
+
+        .hmv-hero-badges {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .hmv-hero-badge {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 20px;
+            padding: 7px 16px;
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .hmv-hero-right {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            width: 300px;
+            flex-shrink: 0;
+        }
+
+        .hmv-hero-card {
+            background: rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+            color: white;
+        }
+
+        .hmv-hero-num {
+            font-size: 26px;
+            font-weight: 900;
+            color: #ffe234;
+        }
+
+        .hmv-hero-label {
+            font-size: 11px;
+            opacity: 0.85;
+            margin-top: 3px;
+        }
+
+        /* Tabs bar */
+        .hmv-tabs-bar {
+            background: white;
+            border-bottom: 2px solid #eee;
+        }
+
+        .hmv-tabs {
+            display: flex;
+            overflow-x: auto;
+            gap: 0;
+        }
+
+        .hmv-tab {
+            padding: 14px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #555;
+            white-space: nowrap;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: all 0.2s;
+        }
+
+        .hmv-tab:hover {
+            color: #9b59b6;
+        }
+
+        .hmv-tab.active {
+            color: #9b59b6;
+            border-bottom-color: #9b59b6;
+        }
+
+        /* Layout */
+        .hmv-layout {
+            display: flex;
+            gap: 20px;
+            padding: 20px 0;
+        }
+
+        .hmv-sidebar {
+            width: 230px;
+            flex-shrink: 0;
+        }
+
+        .hmv-main {
+            flex: 1;
+            min-width: 0;
+        }
+
+        /* Sidebar */
+        .hmv-sidebar-box {
+            background: white;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 14px;
+        }
+
+        .hmv-sidebar-title {
+            font-size: 14px;
+            font-weight: 800;
+            color: #222;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .hmv-sidebar-title i {
+            color: #9b59b6;
+        }
+
+        .hmv-filter-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 0;
+            cursor: pointer;
+            font-size: 13px;
+            color: #444;
+            border-radius: 6px;
+            transition: color 0.2s;
+        }
+
+        .hmv-filter-item:hover {
+            color: #9b59b6;
+        }
+
+        .hmv-filter-item input[type="checkbox"] {
+            accent-color: #9b59b6;
+            width: 15px;
+            height: 15px;
+            cursor: pointer;
+        }
+
+        .hmv-filter-item-count {
+            margin-left: auto;
+            font-size: 11px;
+            color: #aaa;
+        }
+
+        .hmv-price-range {
+            padding: 8px 0;
+        }
+
+        .hmv-price-range input[type="range"] {
+            width: 100%;
+            accent-color: #9b59b6;
+        }
+
+        .hmv-price-inputs {
+            display: flex;
+            gap: 8px;
+            margin-top: 8px;
+        }
+
+        .hmv-price-inputs input {
+            flex: 1;
+            padding: 6px 8px;
+            border: 1.5px solid #eee;
+            border-radius: 6px;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        .hmv-apply-btn {
+            width: 100%;
+            padding: 10px;
+            background: #9b59b6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 12px;
+            transition: background 0.2s;
+        }
+
+        .hmv-apply-btn:hover {
+            background: #7d3c98;
+        }
+
+        /* Sort & Filter bar */
+        .hmv-sort-bar {
+            background: white;
+            border-radius: 10px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .hmv-sort-left {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hmv-sort-label {
+            font-size: 13px;
+            color: #888;
+            white-space: nowrap;
+        }
+
+        .hmv-sort-btn {
+            padding: 7px 14px;
+            border: 1.5px solid #ddd;
+            border-radius: 20px;
+            font-size: 13px;
+            cursor: pointer;
+            background: white;
+            color: #555;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+
+        .hmv-sort-btn:hover,
+        .hmv-sort-btn.active {
+            background: #9b59b6;
+            border-color: #9b59b6;
+            color: white;
+        }
+
+        .hmv-total-count {
+            font-size: 13px;
+            color: #888;
+        }
+
+        /* Product Grid */
+        .hmv-products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+
+        .hmv-product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1.5px solid #eee;
+            transition: all 0.22s;
+            position: relative;
+        }
+
+        .hmv-product-card:hover {
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+            transform: translateY(-3px);
+            border-color: #ddd;
+        }
+
+        .hmv-badge-new {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: #9b59b6;
+            color: white;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 3px 9px;
+            border-radius: 10px;
+            z-index: 2;
+            letter-spacing: 1px;
+        }
+
+        .hmv-badge-sale {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #e74c3c;
+            color: white;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 10px;
+            z-index: 2;
+        }
+
+        .hmv-product-img {
+            height: 200px;
+            background: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .hmv-product-img img {
+            max-height: 168px;
+            object-fit: contain;
+            margin: 0 auto;
+            transition: transform 0.3s;
+        }
+
+        .hmv-product-card:hover .hmv-product-img img {
+            transform: scale(1.05);
+        }
+
+        .hmv-product-body {
+            padding: 12px;
+        }
+
+        .hmv-product-brand {
+            font-size: 11px;
+            color: #9b59b6;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .hmv-product-name {
+            font-size: 13px;
+            color: #333;
+            line-height: 1.4;
+            height: 3.6em;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            margin-bottom: 8px;
+        }
+
+        .hmv-product-price {
+            display: flex;
+            align-items: baseline;
+            gap: 7px;
+            margin-bottom: 8px;
+        }
+
+        .hmv-price-current {
+            font-size: 16px;
+            font-weight: 800;
+            color: #e74c3c;
+        }
+
+        .hmv-price-old {
+            font-size: 12px;
+            color: #aaa;
+            text-decoration: line-through;
+        }
+
+        .hmv-price-pct {
+            font-size: 11px;
+            color: white;
+            background: #e74c3c;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 700;
+        }
+
+        .hmv-product-stars {
+            font-size: 11px;
+            color: #f39c12;
+            margin-bottom: 8px;
+        }
+
+        .hmv-product-stars span {
+            color: #888;
+            margin-left: 3px;
+        }
+
+        .hmv-add-cart-btn {
+            width: 100%;
+            padding: 9px;
+            background: white;
+            border: 2px solid #9b59b6;
+            border-radius: 8px;
+            color: #9b59b6;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .hmv-add-cart-btn:hover {
+            background: #9b59b6;
+            color: white;
+        }
+
+        /* Pagination */
+        .hmv-pagination {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 20px 0 10px;
+        }
+
+        .hmv-page-btn {
+            width: 36px;
+            height: 36px;
+            border: 1.5px solid #ddd;
+            border-radius: 8px;
+            background: white;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            color: #555;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+
+        .hmv-page-btn:hover,
+        .hmv-page-btn.active {
+            background: #9b59b6;
+            border-color: #9b59b6;
+            color: white;
+        }
+
+        /* New Arrivals Banner Strip */
+        .hmv-promo-strip {
+            background: linear-gradient(90deg, #9b59b6 0%, #d980fa 100%);
+            padding: 14px 0;
+            margin-bottom: 20px;
+        }
+
+        .hmv-promo-strip-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .hmv-promo-strip-text {
+            color: white;
+            font-size: 15px;
+            font-weight: 700;
+        }
+
+        .hmv-promo-strip-text span {
+            color: #ffe234;
+        }
+
+        .hmv-promo-strip-btn {
+            background: white;
+            color: #9b59b6;
+            border: none;
+            border-radius: 20px;
+            padding: 8px 22px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+<!-- TOP PROMOTION TIMELINE -->
+<div class="top-promo-timeline">
+<div class="container timeline-container">
+<div class="timeline-left">
+<div class="sale-month-text">
+<i class="fas fa-star" style="font-size:24px;margin-right:5px;"></i>
+<div style="text-align:center;">LỊCH<br/>SĂN SALE</div>
+<div class="month-big">THÁNG 4</div>
+</div>
+<div class="sale-slogan">Ở ĐÂU RẺ<br/>HASAKI RẺ HƠN</div>
+</div>
+<div class="timeline-right">
+<div class="timeline-box">
+<div class="date">1.4</div>
+<div class="desc">GIẢM<br/>ĐẾN 70%</div>
+</div>
+<div class="timeline-box">
+<div class="date">4.4</div>
+<div class="desc">Ở ĐÂU RẺ<br/>HASAKI RẺ HƠN</div>
+</div>
+<div class="timeline-box">
+<div class="date">15.4</div>
+<div class="desc">DEAL ĐỈNH<br/>GIỮA THÁNG</div>
+</div>
+<div class="timeline-box">
+<div class="date">25.4</div>
+<div class="desc">SIÊU DEAL<br/>MỪNG ĐẠI LỄ</div>
+</div>
+</div>
+</div>
+</div>
+<!-- MAIN HEADER -->
+<header class="main-header">
+<div class="container header-container">
+<div class="logo">
+<a href="index.html">
+<h2><i class="fas fa-h-square" style="font-size:28px;margin-right:5px;"></i> HASAKI.VN</h2>
+<span class="logo-slogan">Chất lượng thật - Giá trị thật!</span>
+</a>
+</div>
+<div class="search-box">
+<div class="suggested-keywords">
+<a href="tim-kiem.html?q=Kem+Chống+Nắng">Kem Chống Nắng</a>
+<a href="tim-kiem.html?q=Serum">Serum</a>
+<a href="tim-kiem.html?q=Sữa+Rửa+Mặt">Sữa Rửa Mặt</a>
+<a href="tim-kiem.html?q=Toner">Toner</a>
+<a href="tim-kiem.html?q=Mặt+Nạ">Mặt Nạ</a>
+</div>
+<form action="tim-kiem.html" method="get">
+<input name="q" placeholder="Tìm sản phẩm, thương hiệu bạn mong muốn..." type="text"/>
+<button type="submit"><i class="fas fa-search" style="font-size:20px;"></i></button>
+</form>
+</div>
+<div class="header-actions">
+<div class="action-item has-dropdown" style="text-decoration:none;color:inherit; position:relative; cursor:pointer;">
+<a href="javascript:void(0)" onclick="toggleAuthDropdown(event)" style="text-decoration:none;color:inherit; display:flex; align-items:center; gap:8px;">
+<div class="icon-circle"><i class="far fa-user"></i></div>
+<div class="action-text">
+<span>Đăng nhập / Đăng ký</span>
+<b>Tài khoản <i class="fas fa-caret-down"></i></b>
+</div>
+</a>
+<div class="auth-dropdown">
+<div class="auth-dropdown-header">Đăng nhập với</div>
+<div class="auth-dropdown-social">
+<button class="social-btn facebook-btn-dd"><i class="fab fa-facebook-f"></i>
+<span>Facebook</span></button>
+<button class="social-btn google-btn-dd"><img alt="Google" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"/> <span>Đăng nhập bằng Google</span></button>
+</div>
+<div class="auth-divider">
+<span>Hoặc đăng nhập với Hasaki.vn</span>
+</div>
+<button class="btn-hasaki-login" onclick="event.preventDefault(); openLoginModal()" style="border:none; cursor:pointer;">Đăng nhập</button>
+<div class="auth-dropdown-footer">
+                            Bạn chưa có tài khoản? <a href="#" onclick="event.preventDefault(); openRegisterModal()">ĐĂNG KÝ NGAY</a>
+</div>
+</div>
+</div>
+<a class="action-item" href="https://hotro.hasaki.vn/he-thong-cua-hang.html?is_spa=0&amp;is_dermahair=0&amp;district_id=0&amp;province_id=0" style="text-decoration:none;color:inherit;" target="_blank">
+<div class="icon-circle"><i class="fas fa-store"></i></div>
+<div class="action-text"><span>Hệ thống</span><b>cửa hàng</b></div>
+</a>
+<div class="action-item">
+<div class="icon-circle"><i class="fas fa-shield-alt"></i></div>
+<div class="action-text"><span>Bảo</span><b>hành</b></div>
+</div>
+<div class="action-item">
+<div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+<div class="action-text"><span>Hỗ trợ</span><b>khách hàng</b></div>
+</div>
+<a class="action-item cart-item" href="gio-hang.html" style="text-decoration:none;color:inherit;">
+<div class="icon-circle"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></div>
+</a>
+</div>
+</div>
+</header>
+<!-- NAVIGATION BAR -->
+<nav class="main-nav">
+<div class="container nav-container">
+<div class="nav-left">
+<ul class="nav-links">
+<li class="mega-menu-trigger">
+<div class="all-categories"><i class="fas fa-bars" style="font-size:18px;margin-right:5px;"></i>
+                            DANH MỤC</div>
+<div class="mega-menu-panel">
+<div class="mega-sidebar">
+<div class="mega-sidebar-item section-label">Sức Khỏe - Làm Đẹp</div>
+<div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('csdm')">Chăm Sóc Da Mặt <i class="fas fa-chevron-right"></i></div>
+<div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('td')">Trang Điểm <i class="fas fa-chevron-right"></i></div>
+<div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('cstdd')">Chăm Sóc Tóc Và
+                                    Da Đầu <i class="fas fa-chevron-right"></i></div>
+<div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('csct')">Chăm Sóc Cơ Thể <i class="fas fa-chevron-right"></i></div>
+<div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('cscn')">Chăm Sóc Cá Nhân
+                                    <i class="fas fa-chevron-right"></i>
+</div>
+<div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('nuochoa')">Nước Hoa <i class="fas fa-chevron-right"></i></div>
+<div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('tpcn')">Thực Phẩm Chức
+                                    Năng <i class="fas fa-chevron-right"></i></div>
+<div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('clinic')" style="font-weight:bold;">Hasaki Clinic &amp; Spa <i class="fas fa-chevron-right"></i></div>
+<div class="mega-sidebar-item" style="font-weight:bold;">DermaHair</div>
+</div>
+<div class="mega-submenu active" id="mega-csdm">
+<div class="mega-col">
+<div class="mega-col-title">Làm Sạch Da</div>
+<a href="#">Tẩy Trang Mặt</a><a href="#">Sữa Rửa Mặt</a>
+<a href="#">Tẩy Tế Bào Chết Da Mặt</a><a href="#">Toner / Nước Cân Bằng Da</a>
+<a class="bold-link" href="#">Đặc Trị</a>
+<a href="#">Serum / Tinh Chất</a>
+<a class="bold-link" href="#">Dưỡng Ẩm</a>
+<a href="#">Kem / Gel / Dầu Dưỡng</a>
+</div>
+<div class="mega-col">
+<a class="bold-link" href="#">Chống Nắng Da Mặt</a>
+<a class="bold-link" href="#">Dưỡng Mặt</a>
+<a class="bold-link" href="#">Mặt Nạ</a>
+<a class="bold-link" href="#">Vấn Đề Về Da</a>
+<a href="#">Da Dầu / Lỗ Chân Lông To</a>
+<a href="#">Da Khô / Mất Nước</a>
+<a href="#">Da Lão Hóa</a><a href="#">Da Mụn</a>
+<a class="bold-link" href="#">Dụng Cụ / Phụ Kiện CSDA</a>
+</div>
+<div class="mega-promo-img"><img alt="Promo" src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"/></div>
+</div>
+<div class="mega-submenu" id="mega-td">
+<div class="mega-col">
+<div class="mega-col-title">Trang Điểm Mặt</div>
+<a href="#">Kem Lót</a><a href="#">Kem Nền</a>
+<a href="#">Phấn Nước Cushion</a><a href="#">Má Hồng</a>
+<a class="bold-link" href="#">Trang Điểm Mắt</a>
+<a href="#">Kẻ Mắt</a><a href="#">Mascara</a>
+</div>
+<div class="mega-col">
+<div class="mega-col-title">Trang Điểm Môi</div>
+<a href="#">Son Dưỡng Môi</a><a href="#">Son Kem / Tint</a>
+<a href="#">Son Thỏi</a>
+<a class="bold-link" href="#">Dụng Cụ Trang Điểm</a>
+</div>
+<div class="mega-promo-img"><img alt="Promo" src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"/></div>
+</div>
+<div class="mega-submenu" id="mega-cstdd">
+<div class="mega-col">
+<div class="mega-col-title">Dầu Gội Và Dầu Xả</div>
+<a href="#">Dầu Gội</a><a href="#">Dầu Xả</a>
+<a class="bold-link" href="#">Dưỡng Tóc</a>
+</div>
+<div class="mega-col">
+<div class="mega-col-title">Top Thương Hiệu</div>
+<a href="#">Cocoon</a><a href="#">Tsubaki</a><a href="#">OGX</a>
+</div>
+<div class="mega-promo-img"><img alt="Promo" src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"/></div>
+</div>
+<div class="mega-submenu" id="mega-csct">
+<div class="mega-col">
+<div class="mega-col-title">Sản Phẩm Nổi Bật</div>
+<a class="bold-link" href="#">Sữa Tắm</a>
+<a class="bold-link" href="#">Dưỡng Thể</a>
+<a class="bold-link" href="#">Khử Mùi</a>
+</div>
+<div class="mega-col">
+<div class="mega-col-title">Top Thương Hiệu</div>
+<a href="#">Dove</a><a href="#">Vaseline</a><a href="#">Nivea</a>
+</div>
+<div class="mega-promo-img"><img alt="Promo" src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"/></div>
+</div>
+<div class="mega-submenu" id="mega-cscn">
+<div class="mega-col">
+<div class="mega-col-title">Chăm Sóc Cá Nhân</div>
+<a href="#">Băng Vệ Sinh</a><a href="#">Dung Dịch Vệ Sinh</a>
+<a class="bold-link" href="#">Chăm Sóc Răng Miệng</a>
+</div>
+<div class="mega-col">
+<div class="mega-col-title">Sức Khỏe</div>
+<a href="#">Khẩu Trang</a><a href="#">Nước Rửa Tay</a>
+</div>
+<div class="mega-promo-img"><img alt="Promo" src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"/></div>
+</div>
+<div class="mega-submenu" id="mega-nuochoa">
+<div class="mega-col">
+<div class="mega-col-title">Nước Hoa Hàng Hiệu</div>
+<a href="#">Calvin Klein</a><a href="#">Lancôme</a><a href="#">Versace</a>
+</div>
+<div class="mega-col">
+<div class="mega-col-title">Nước Hoa Giá Mềm</div>
+<a href="#">Armaf</a><a href="#">Tommy</a>
+</div>
+<div class="mega-promo-img"><img alt="Promo" src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"/></div>
+</div>
+<div class="mega-submenu" id="mega-tpcn">
+<div class="mega-col">
+<div class="mega-col-title">Hỗ Trợ Làm Đẹp</div>
+<a href="#">Làm Đẹp Da</a><a href="#">Làm Đẹp Tóc</a>
+</div>
+<div class="mega-col">
+<div class="mega-col-title">Top Thương Hiệu</div>
+<a href="#">DHC</a><a href="#">Rohto</a><a href="#">Blackmores</a>
+</div>
+<div class="mega-promo-img"><img alt="Promo" src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"/></div>
+</div>
+<div class="mega-submenu" id="mega-clinic">
+<div class="mega-col">
+<div class="mega-col-title">Dịch Vụ Phòng Khám</div>
+<a href="#">Điều Trị Mụn</a><a href="#">Trị Nám/Tàn Nhang</a>
+<a href="#">Nâng cơ - Xóa nhăn</a>
+</div>
+<div class="mega-col">
+<div class="mega-col-title">Chăm Sóc &amp; Thư Giãn</div>
+<a href="#">Chăm Sóc Da Mặt</a><a href="#">Thư Giãn Toàn Thân</a>
+</div>
+<div class="mega-promo-img"><img alt="Promo Clinic" src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"/></div>
+</div>
+</div>
+</li>
+<li class="nav-separator">|</li>
+<li><a href="hasaki_deals.html">HASAKI DEALS</a></li>
+<li><a href="hot_deals.html">HOT DEALS</a></li>
+<li><a href="thuong-hieu.html">THƯƠNG HIỆU</a></li>
+<li><a href="hang-moi-ve.html" style="color:#f58220;font-weight:800;">HÀNG MỚI VỀ</a></li>
+<li><a href="ban-chay.html">BÁN CHẠY</a></li>
+<li><a href="clinic-spa.html">CLINIC &amp; SPA</a></li>
+<li><a href="dermahair.html">DERMAHAIR</a></li>
+</ul>
+</div>
+<div class="nav-right">
+<a class="app-download-link" href="#">Tải ứng dụng</a> |
+                <a class="location-picker" href="#"><i class="fas fa-map-marker-alt"></i> Chọn khu vực của bạn</a>
+</div>
+</div>
+</nav>
+<main style="background:#f5f5f5;min-height:70vh;">
+<div class="container" style="padding:16px 0 50px;">
+<!-- BREADCRUMB -->
+<div style="font-size:13px;color:#888;margin-bottom:16px;">
+<a href="index.html" style="color:#888;">Trang chủ</a>
+<i class="fas fa-chevron-right" style="font-size:9px;margin:0 6px;"></i>
+<span style="color:#333;">Hàng Mới Về - Bạt Ngàn Quà Tặng</span>
+</div>
+<div style="display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start;">
+<!-- ═══ SIDEBAR ═══ -->
+<aside class="cat-sidebar">
+<!-- DANH MỤC -->
+<div class="filter-group">
+<div class="filter-group-title">DANH MỤC <i class="fas fa-chevron-up"></i></div>
+<ul class="filter-list">
+<li class="cat-parent"><a class="active" href="javascript:void(0)" onclick="filterByCategory(this,'All')" style="font-weight:800;color:#326e51;">Tất cả sản phẩm(3018)</a></li>
+<li class="cat-parent">
+<a class="cat-toggle" href="javascript:void(0)" onclick="toggleCatMenu(this)">Chăm Sóc Tóc</a>
+<ul class="cat-children" style="display:none;padding-left:14px;list-style:none;margin-top:4px;">
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Dầu Gội')">Dầu gội</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Dầu Xả')">Dầu xả &amp; Kem ủ</a></li>
+</ul>
+</li>
+<li class="cat-parent">
+<a class="cat-toggle" href="javascript:void(0)" onclick="toggleCatMenu(this)">Chăm Sóc Da Mặt</a>
+<ul class="cat-children" style="display:none;padding-left:14px;list-style:none;margin-top:4px;">
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Sữa Rửa Mặt')">Sữa rửa mặt</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Serum')">Serum &amp; Tinh chất</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Kem Dưỡng')">Kem dưỡng da</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Nước Tẩy Trang')">Nước tẩy trang</a></li>
+</ul>
+</li>
+<li class="cat-parent">
+<a class="cat-toggle" href="javascript:void(0)" onclick="toggleCatMenu(this)">Chăm Sóc Cơ Thể</a>
+<ul class="cat-children" style="display:none;padding-left:14px;list-style:none;margin-top:4px;">
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Sữa Tắm')">Sữa tắm</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Xà Bông')">Xà bông</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Sữa Dưỡng Thể')">Sữa dưỡng thể</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Khử Mùi')">Lăn &amp; Xịt khử mùi</a></li>
+</ul>
+</li>
+<li class="cat-parent">
+<a class="cat-toggle" href="javascript:void(0)" onclick="toggleCatMenu(this)">Vệ Sinh Nhà Cửa</a>
+<ul class="cat-children" style="display:none;padding-left:14px;list-style:none;margin-top:4px;">
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Giặt Giũ')">Giặt giũ</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Rửa Chén')">Rửa chén &amp; Lau sàn</a></li>
+<li><a href="javascript:void(0)" onclick="filterByCategory(this,'Tẩy Rửa')">Tẩy rửa đa năng</a></li>
+</ul>
+</li>
+</ul>
+</div>
+<!-- THƯƠNG HIỆU -->
+<div class="filter-group">
+<div class="filter-group-title">THƯƠNG HIỆU <i class="fas fa-chevron-up"></i></div>
+<div class="filter-search-input">
+<input id="brand-search-input" oninput="filterBrandList(this.value)" placeholder="Tìm thương hiệu" type="text"/>
+<i class="fas fa-search"></i>
+</div>
+<div class="filter-check-list" id="brand-check-list">
+<label ><input type="checkbox" value="Unilever"> Unilever(316)</label>
+<label ><input type="checkbox" value="Nước"> Nước(155)</label>
+<label ><input type="checkbox" value="Kẹo"> Kẹo(118)</label>
+<label ><input type="checkbox" value="Bánh"> Bánh(114)</label>
+<label ><input type="checkbox" value="HaSu"> HaSu(59)</label>
+<label ><input type="checkbox" value="Xốt"> Xốt(58)</label>
+<label class="hidden-brand" style="display:none;"><input type="checkbox" value="Dầu"> Dầu(44)</label>
+<label class="hidden-brand" style="display:none;"><input type="checkbox" value="Kem"> Kem(43)</label>
+<label class="hidden-brand" style="display:none;"><input type="checkbox" value="Sữa"> Sữa(40)</label>
+<label class="hidden-brand" style="display:none;"><input type="checkbox" value="Cozy"> Cozy(40)</label>
+<label class="hidden-brand" style="display:none;"><input type="checkbox" value="Vinamilk"> Vinamilk(39)</label>
+<label class="hidden-brand" style="display:none;"><input type="checkbox" value="P&G"> P&G(37)</label>
+</div>
+<div class="filter-show-more">Xem thêm <i class="fas fa-angle-down"></i></div>
+</div>
+<!-- MỨC GIÁ -->
+<div class="filter-group">
+<div class="filter-group-title">MỨC GIÁ <i class="fas fa-chevron-up"></i></div>
+<div class="price-inputs">
+<input id="price-from" oninput="applyPriceFilter()" placeholder="Từ đ" type="text"/>
+<span>—</span>
+<input id="price-to" oninput="applyPriceFilter()" placeholder="Đến đ" type="text"/>
+</div>
+<ul class="price-options">
+<li><a href="javascript:void(0)" onclick="quickPrice(0,50000)">Dưới 50.000đ</a></li>
+<li><a href="javascript:void(0)" onclick="quickPrice(50000,150000)">50.000đ - 150.000đ</a></li>
+<li><a href="javascript:void(0)" onclick="quickPrice(150000,300000)">150.000đ - 300.000đ</a></li>
+<li><a href="javascript:void(0)" onclick="quickPrice(300000,99999999)">Trên 300.000đ</a></li>
+</ul>
+</div>
+<!-- ĐẶC TÍNH SẢN PHẨM -->
+<div class="filter-group">
+<div class="filter-group-title">CÔNG DỤNG NỔI BẬT <i class="fas fa-chevron-up"></i></div>
+<div class="filter-check-list" id="feature-check-list">
+<label><input type="checkbox" value="tri-gau"/> Trị gàu / Ngừa rụng tóc</label>
+<label><input type="checkbox" value="duong-trang"/> Dưỡng trắng / Sáng da</label>
+<label><input type="checkbox" value="diet-khuan"/> Diệt khuẩn / Sạch sâu</label>
+<label><input type="checkbox" value="lao-hoa"/> Ngừa lão hóa</label>
+</div>
+</div>
+<!-- QCÁCH -->
+<div class="filter-group">
+<div class="filter-group-title">DUNG TÍCH / QUY CÁCH <i class="fas fa-chevron-up"></i></div>
+<div class="filter-check-list">
+<label><input type="checkbox" value="chai"/> Dạng chai (Pump/Cap)</label>
+<label><input type="checkbox" value="tui"/> Dạng túi (Refill - Tiết kiệm)</label>
+<label><input type="checkbox" value="tuyp"/> Dạng tuýp / Thỏi</label>
+<label><input type="checkbox" value="combo"/> Combo / Bộ quà tặng</label>
+</div>
+</div>
+</aside>
+<!-- ═══ MAIN PRODUCT AREA ═══ -->
+<div>
+<!-- Title + count -->
+<div style="display:flex;align-items:baseline;gap:12px;margin-bottom:12px;">
+<h1 style="font-size:20px;font-weight:800;color:#333;">Hàng Mới Về - Bạt Ngàn Quà Tặng</h1>
+<span style="font-size:13px;color:#888;">(3010 sản phẩm)</span>
+</div>
+<!-- Sort bar -->
+<div style="background:white;border-radius:8px;padding:10px 16px;display:flex;align-items:center;gap:4px;margin-bottom:16px;flex-wrap:wrap;">
+<button id="hmv-sort-moi" onclick="setHMVSort(this,'moi')" style="padding:7px 16px;border:none;background:transparent;font-size:13px;font-weight:600;color:#e74c3c;border-bottom:2px solid #e74c3c;cursor:pointer;">Mới
+                            nhất</button>
+<button onclick="setHMVSort(this,'ban')" style="padding:7px 16px;border:none;background:transparent;font-size:13px;color:#555;cursor:pointer;">Bán
+                            chạy</button>
+<button onclick="setHMVSort(this,'thap')" style="padding:7px 16px;border:none;background:transparent;font-size:13px;color:#555;cursor:pointer;">Giá
+                            thấp đến cao</button>
+<button onclick="setHMVSort(this,'cao')" style="padding:7px 16px;border:none;background:transparent;font-size:13px;color:#555;cursor:pointer;">Giá
+                            cao đến thấp</button>
+<div style="margin-left:auto;display:flex;align-items:center;gap:6px;font-size:13px;color:#555;">
+                            Hiển thị
+                            <select onchange="this.previousElementSibling.textContent='Hiển thị'" style="padding:4px 8px;border:1px solid #ddd;border-radius:4px;font-size:13px;">
+<option>40</option>
+<option>60</option>
+<option>80</option>
+<option>100</option>
+</select>
+</div>
+</div>
+<!-- Product grid -->
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/851/220/220" alt="Chân gà yiga vị nướng 30g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">9.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">10.620 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà yiga vị nướng 30g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:10%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 30 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/155/220/220" alt="Chân gà yiga đỏ vị cay 32gx30" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-20 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">9.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">10.800 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà yiga đỏ vị cay 32gx30</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:10%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 30 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Kẹo" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/656/220/220" alt="kẹo cao su không đường ( vị việt quất )" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">24.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">28.320 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Kẹo</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">kẹo cao su không đường ( vị việt quất )</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 10 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/528/220/220" alt="Chân gà yiga vị xì dầu 25g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">6.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">6.720 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà yiga vị xì dầu 25g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:9%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 29 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Nước" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/846/220/220" alt="Nước ép vị xoài" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">3.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">3.360 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Nước</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Nước ép vị xoài</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:19%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 59 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/752/220/220" alt="Chân gà yiga vàng ủ xì dầu 32g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">9.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">10.350 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà yiga vàng ủ xì dầu 32g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:10%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 30 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Nước" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/209/220/220" alt="Nước ép vị lê Happy yo 80ml" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-20 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">3.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">3.600 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Nước</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Nước ép vị lê Happy yo 80ml</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:19%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 59 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/705/220/220" alt="Chân gà yiga siêu cay 32g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">9.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">9.900 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà yiga siêu cay 32g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:10%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 30 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Đậu" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/994/220/220" alt="Đậu phộng vị bò sốt 20g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">3.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">3.360 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Đậu</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Đậu phộng vị bò sốt 20g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:32%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 96 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Nước" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/63/220/220" alt="Nước ép vị nho xanh Happy yo 80ml" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">3.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">3.360 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Nước</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Nước ép vị nho xanh Happy yo 80ml</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:19%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 58 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Bánh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/72/220/220" alt="Bánh táo đỏ chua Miền Nam vị nguyên bản" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">39.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">46.020 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Bánh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Bánh táo đỏ chua Miền Nam vị nguyên bản</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 10 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Thanh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/654/220/220" alt="Thanh cua vị thịt nướng 15g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">5.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">5.900 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Thanh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Thanh cua vị thịt nướng 15g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:19%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 59 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Đậu" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/497/220/220" alt="Đậu phộng giòn vị cà chua 30g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">3.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">3.449 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Đậu</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Đậu phộng giòn vị cà chua 30g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:31%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 93 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Thanh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/776/220/220" alt="Thanh cua ăn liền ( nguyên vị )" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">10.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">11.000 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Thanh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Thanh cua ăn liền ( nguyên vị )</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:20%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 60 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Dâu" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/8/220/220" alt="Dâu tây khô" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">19.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">21.850 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Dâu</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Dâu tây khô</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:9%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 28 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Miếng" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/897/220/220" alt="Miếng konjac măng tươi vị cay 17g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">5.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">5.600 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Miếng</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Miếng konjac măng tươi vị cay 17g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:41%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 125 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Măng" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/950/220/220" alt="Măng trúc khoai Nưa 17g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">5.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">5.750 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Măng</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Măng trúc khoai Nưa 17g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:40%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 122 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Thanh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/777/220/220" alt="Thanh cua ăn liền (vị cay )" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">10.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">11.500 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Thanh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Thanh cua ăn liền (vị cay )</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:19%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 58 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Thanh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/777/220/220" alt="Thanh cua ăn liền (vị cay )" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">205.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">241.900 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Thanh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Thanh cua ăn liền (vị cay )</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 2 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/904/220/220" alt="Chân gà ngâm ủ gia vị cay45g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-20 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">11.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">13.200 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà ngâm ủ gia vị cay45g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:10%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 30 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Alishan" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/31/220/220" alt="Alishan chân gà ngâm ủ gia vị cay 40g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">10.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">11.200 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Alishan</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Alishan chân gà ngâm ủ gia vị cay 40g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:10%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 30 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Thanh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/911/220/220" alt="Thanh hương cua (vị truyền thống)" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">5.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">5.600 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Thanh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Thanh hương cua (vị truyền thống)</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:19%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 59 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Thanh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/911/220/220" alt="Thanh hương cua (vị truyền thống)" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">95.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">109.249 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Thanh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Thanh hương cua (vị truyền thống)</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 2 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/140/220/220" alt="Chân gà rút xương sốt Thái Ohayo 60g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">30.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">35.400 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà rút xương sốt Thái Ohayo 60g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:10%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 30 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/930/220/220" alt="Chân gà yiga vị cay 25g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">6.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">6.720 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà yiga vị cay 25g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:10%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 30 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Bánh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/287/220/220" alt="Bánh Mochi vị Matcha TAIWAN-150G" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">43.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">49.449 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Bánh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Bánh Mochi vị Matcha TAIWAN-150G</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 9 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Cá" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/91/220/220" alt="Cá QQ vị chua ngọt" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">6.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">7.080 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Cá</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Cá QQ vị chua ngọt</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:33%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 100 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Cá" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/91/220/220" alt="Cá QQ vị chua ngọt" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">123.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">145.140 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Cá</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Cá QQ vị chua ngọt</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 5 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Bánh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/403/220/220" alt="Bánh Mochi chảy vị mè đen" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">43.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">47.300 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Bánh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Bánh Mochi chảy vị mè đen</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 10 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Tiểu" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/941/220/220" alt="Tiểu mì cay bang 20g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">9.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">10.350 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Tiểu</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Tiểu mì cay bang 20g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 16 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Cá" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/586/220/220" alt="Cá QQ vị cay" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">6.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">7.080 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Cá</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Cá QQ vị cay</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:32%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 96 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Cá" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/586/220/220" alt="Cá QQ vị cay" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">123.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">145.140 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Cá</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Cá QQ vị cay</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 4 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Bánh" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/813/220/220" alt="Bánh táo đỏ chua vị chanh dây" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-20 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">39.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">46.800 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Bánh</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Bánh táo đỏ chua vị chanh dây</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 10 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Hạt" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/311/220/220" alt="Hạt dẻ rang nguyên vị" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">17.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">18.700 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Hạt</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Hạt dẻ rang nguyên vị</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:8%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 24 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Măng" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/699/220/220" alt="Măng vị ớt xanh" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-18 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">5.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">5.900 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Măng</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Măng vị ớt xanh</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:19%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 59 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Măng" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/699/220/220" alt="Măng vị ớt xanh" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-15 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">109.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">125.349 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Măng</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Măng vị ớt xanh</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 2 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Kẹo" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/621/220/220" alt="Kẹo hồ lồ Hương dâu Tây" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">25.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">28.000 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Kẹo</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Kẹo hồ lồ Hương dâu Tây</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 8 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/997/220/220" alt="Chân gà rút xương sốt Thái 26g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-12 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">10.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">11.200 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà rút xương sốt Thái 26g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:18%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 54 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Chân" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/997/220/220" alt="Chân gà rút xương sốt Thái 26g" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">209.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">229.900 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Chân</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Chân gà rút xương sốt Thái 26g</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:5%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 2 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+<a href="san-pham.html" data-category="Khác" data-brand="Sách" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                        <div style="position:relative;">
+                            <img src="https://picsum.photos/seed/421/220/220" alt="Sách bò chay vị tê cay" loading="lazy" style="width:100%;height:200px;object-fit:cover;display:block;" onerror="this.style.background='#f5f5f5';this.src=''">
+                            <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-20 %</div>
+                            <div style="position:absolute;top:8px;right:8px;background:white;border-radius:50%;width:28px;height:28px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,0.15);">
+                                <i class="fas fa-check" style="font-size:10px;color:#326e51;"></i>
+                            </div>
+                        </div>
+                        <div style="padding:10px 12px 12px;">
+                            <div style="font-size:15px;font-weight:800;color:#e74c3c;">5.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">6.000 đ</span></div>
+                            <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Sách</div>
+                            <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Sách bò chay vị tê cay</div>
+                            <div style="margin-top:6px;">
+                                <div style="background:#eee;border-radius:3px;height:4px;overflow:hidden;">
+                                    <div style="background:#e74c3c;width:25%;height:100%;border-radius:3px;"></div>
+                                </div>
+                                <div style="font-size:11px;color:#999;margin-top:2px;">Còn 76 sản phẩm</div>
+                            </div>
+                        </div>
+                    </a>
+</div>
+
+<div style="display:flex;justify-content:center REGISTER MODAL -->
+<div class="login-modal-overlay" id="registerModal" style="display:none;">
+<div class="login-modal-content" style="max-height: 90vh; overflow-y: auto;">
+<span class="login-modal-close" onclick="closeRegisterModal()"><i class="fas fa-times"></i></span>
+<div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng ký tài khoản</div>
+<div class="login-form-inputs">
+<input class="login-input" placeholder="Nhập email hoặc số điện thoại" type="text"/>
+<div style="display:flex; gap:10px; margin-bottom:20px;">
+<input class="login-input" placeholder="Nhập mã captcha" style="margin-bottom:0; flex:1;" type="text"/>
+<div class="captcha-display" onclick="generateNewCaptcha()" style="background:#466c54; color:#fff; font-family:serif; font-size:24px; font-style:italic; letter-spacing:5px; padding:10px 20px; border-radius:4px; display:flex; align-items:center; justify-content:center; cursor:pointer;" title="Nhấn để lấy mã mới">6 6 2 h</div>
+</div>
+<div style="display:flex; gap:10px; margin-bottom:10px;">
+<input class="login-input" placeholder="Nhập mã xác thực 6 số" style="margin-bottom:0; flex:1;" type="text"/>
+<button style="background:#ccc; color:#fff; border:none; padding:0 20px; border-radius:25px; font-size:14px; font-weight:bold; cursor:pointer;">lấy
+                        mã</button>
+</div>
+<div style="text-align:right; margin-bottom:20px;">
+<a href="#" style="color:#3b5998; text-decoration:underline; font-size:13px;">Xem hướng dẫn nhận
+                        OTP</a>
+</div>
+<input class="login-input" placeholder="Nhập mật khẩu từ 6 - 32 ký tự" type="password"/>
+<input class="login-input" placeholder="Họ tên" type="text"/>
+<div style="display:flex; gap:20px; margin-bottom:20px; font-size:15px; color:#333;">
+<label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input name="gender" style="width:18px;height:18px;accent-color:#466c54;" type="radio" value="nam"/> Nam</label>
+<label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input checked="" name="gender" style="width:18px;height:18px;accent-color:#466c54;" type="radio" value="nu"/>
+                        Nữ</label>
+</div>
+<div style="margin-bottom:20px;">
+<div style="font-size:15px; color:#333; margin-bottom:10px;">Ngày sinh:</div>
+<div style="display:flex; gap:10px;">
+<select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;">
+<option>Năm</option>
+</select>
+<select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;">
+<option>Tháng</option>
+</select>
+<select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;">
+<option>Ngày</option>
+</select>
+</div>
+</div>
+<div style="display:flex; flex-direction:column; gap:15px; margin-bottom:20px;">
+<label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+<input checked="" style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;" type="checkbox"/>
+<span>Tôi đã đọc và đồng ý với <a href="#" style="color:#3b5998;">Điều kiện giao dịch chung</a>
+                            và <a href="#" style="color:#3b5998;">Chính sách bảo mật thông tin</a> của Hasaki</span>
+</label>
+<label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+<input checked="" style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;" type="checkbox"/>
+<span>Nhận thông tin khuyến mãi qua e-mail</span>
+</label>
+<label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+<input checked="" style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;" type="checkbox"/>
+<span>Tôi đồng ý với <a href="#" style="color:#3b5998;">Chính sách xử lý dữ liệu cá nhân</a> của
+                            Hasaki</span>
+</label>
+</div>
+<button class="btn-hasaki-login" style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px;">Đăng ký</button>
+</div>
+<div style="margin-top:20px; padding-top:20px; border-top:1px solid #eee;">
+<div style="font-size:15px; color:#333; margin-bottom:10px;">Bạn đã có tài khoản? <a href="#" onclick="event.preventDefault(); openLoginModal()" style="color:#466c54; font-weight:bold;">ĐĂNG
+                        NHẬP</a></div>
+<div style="font-size:15px; color:#333; margin-bottom:15px;">Hoặc đăng nhập với:</div>
+<div class="auth-dropdown-social" style="flex-direction:row; gap:15px;">
+<button class="social-btn facebook-btn-dd" style="flex:1; justify-content:center; padding:10px;"><i class="fab fa-facebook-f"></i> <span style="font-size:15px;">Facebook</span></button>
+<button class="social-btn google-btn-dd" style="flex:1; justify-content:center; padding:10px;"><img alt="Google" src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"/> <span style="font-size:15px;">Đăng nhập bằng Google</span></button>
+</div>
+</div>
+</div>
+</div>
+
+<script id="sidebar-filter-v2">
+(function() {
+    // ── accordion for parent categories ──
+    document.addEventListener('DOMContentLoaded', function() {
+        document.querySelectorAll('.cat-toggle').forEach(function(btn) {
+            btn.addEventListener('click', function(e) {
+                e.stopPropagation();
+                let text = btn.textContent.trim().replace(/^[^a-zA-ZÀ-ỹ]+/, '').trim();
+                let sub = btn.nextElementSibling;
+                if (sub) {
+                    let open = sub.style.display !== 'none';
+                    sub.style.display = open ? 'none' : 'block';
+                    btn.querySelector('.cat-arrow').style.transform = open ? '' : 'rotate(90deg)';
+                }
+            });
+        });
+
+        // Brand search
+        window.filterBrandList = function(val) {
+            document.querySelectorAll('#brand-check-list label').forEach(function(lbl) {
+                lbl.style.display = lbl.textContent.toLowerCase().includes(val.toLowerCase()) ? '' : 'none';
+            });
+        };
+
+        // Quick price select
+        window.quickPrice = function(min, max) {
+            document.getElementById('price-from').value = min > 0 ? min.toLocaleString('vi-VN') : '';
+            document.getElementById('price-to').value = max < 99999998 ? max.toLocaleString('vi-VN') : '';
+            document.querySelectorAll('.price-options a').forEach(a => a.style.color = '#555');
+            event.target.style.color = '#326e51';
+            event.target.style.fontWeight = '800';
+            applyAllFilters();
+        };
+
+        window.applyPriceFilter = function() { applyAllFilters(); };
+
+        // ── Main combined filter ──
+        window.filterByCategory = function(btn, cat) {
+            document.querySelectorAll('.filter-list a').forEach(a => {
+                a.classList.remove('active');
+                a.style.color = '';
+                a.style.fontWeight = '';
+            });
+            btn.classList.add('active');
+            btn.style.color = '#326e51';
+            btn.style.fontWeight = '800';
+            applyAllFilters();
+        };
+
+        function parsePrice(el) {
+            let priceEl = el.querySelector('div[style*="font-weight:800;color:#e74c3c"], .hmv-price-current, div[style*="font-size:16px;font-weight:800;color:#e74c3c"]');
+            if (!priceEl) return 0;
+            let raw = priceEl.textContent.replace(/[^\d]/g, '');
+            return parseInt(raw) || 0;
+        }
+
+        window.applyAllFilters = function() {
+            let products = document.querySelectorAll('div[style*="grid-template-columns"] > a[href="san-pham.html"]');
+
+            // Active category
+            let activeCat = document.querySelector('.filter-list a.active');
+            let catVal = activeCat ? (activeCat.getAttribute('onclick') || '').match(/'([^']+)'/)?.[1] : 'All';
+
+            // Active brands
+            let activeBrands = Array.from(document.querySelectorAll('#brand-check-list input:checked')).map(i => i.value.toLowerCase());
+
+            // Price range
+            let fromRaw = (document.getElementById('price-from')?.value || '').replace(/[^\d]/g, '');
+            let toRaw = (document.getElementById('price-to')?.value || '').replace(/[^\d]/g, '');
+            let priceFrom = fromRaw ? parseInt(fromRaw) : 0;
+            let priceTo = toRaw ? parseInt(toRaw) : 99999999;
+
+            let visible = 0;
+            let brands = new Set();
+
+            products.forEach(function(p) {
+                let pCat = p.getAttribute('data-category') || 'Khác';
+                let bEl = p.querySelector('div[style*="color:#326e51"]') || p.querySelector('.hmv-product-brand');
+                let bText = bEl ? bEl.textContent.trim().toLowerCase() : '';
+                let price = parsePrice(p);
+
+                let catOk = catVal === 'All' || pCat === catVal;
+                let brandOk = activeBrands.length === 0 || activeBrands.some(b => bText.includes(b) || b.includes(bText));
+                let priceOk = (price === 0) || (price >= priceFrom && price <= priceTo);
+
+                if (catOk && brandOk && priceOk) {
+                    p.style.display = '';
+                    visible++;
+                    if (bEl) brands.add(bEl.textContent.trim());
+                } else {
+                    p.style.display = 'none';
+                }
+            });
+
+            let countSpan = document.querySelector('h1 + span, h1 ~ span');
+            if (countSpan) countSpan.textContent = '(' + visible + ' sản phẩm)';
+        };
+    });
+})();
+</script>
+
+
+<script id="cat-toggle-js">
+function toggleCatMenu(btn) {
+    var sub = btn.nextElementSibling;
+    if (!sub) return;
+    var open = sub.style.display !== 'none' && sub.style.display !== '';
+    sub.style.display = open ? 'none' : 'block';
+    var arrow = btn.querySelector('.cat-arrow');
+    if (arrow) arrow.style.transform = open ? '' : 'rotate(90deg)';
+}
+</script>
+
+
+<footer class="main-footer section-margin">
+            <div class="footer-top">
+                <div class="container footer-features">
+                    <div class="feature-item">
+                        <i class="fas fa-box-open"></i>
+                        <span>Thanh toán khi nhận hàng</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Giao nhanh miễn phí 2H</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>30 ngày đổi trả miễn phí</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="far fa-check-circle"></i>
+                        <span>Thương hiệu uy tín toàn cầu</span>
+                    </div>
+                    <div class="contact-hotline">
+                        <div>
+                            <i class="fas fa-question-circle"></i> HOTLINE CSKH
+                            <div class="badge">1800 6324</div>
+                        </div>
+                        <div>
+                            <i class="fas fa-map-marker-alt"></i> TÌM CHI NHÁNH
+                            <div class="badge">Hệ thống Hasaki</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="container footer-grid">
+                    <div class="footer-col">
+                        <h4>HỖ TRỢ KHÁCH HÀNG</h4>
+                        <p class="hotline-text">Hotline: <span style="color:#f58220;font-weight:800;">1800 6324</span></p>
+                        <p class="sub-text">(miễn phí , 08-22h kể cả T7, CN)</p>
+                        <ul>
+                            <li><a href="#">Các câu hỏi thường gặp</a></li>
+                            <li><a href="#">Gửi yêu cầu hỗ trợ</a></li>
+                            <li><a href="#">Hướng dẫn đặt hàng</a></li>
+                            <li><a href="#">Phương thức vận chuyển</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>VỀ HASAKI.VN</h4>
+                        <ul>
+                            <li><a href="#">Giới thiệu Hasaki.vn</a></li>
+                            <li><a href="#">Chính sách bảo mật</a></li>
+                            <li><a href="#">Điều khoản sử dụng</a></li>
+                            <li><a href="cam-nang.html">Hasaki cẩm nang</a></li>
+                            <li><a href="#">Tuyển dụng</a></li>
+                            <li><a href="#">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>HỢP TÁC &amp; LIÊN KẾT</h4>
+                        <ul>
+                            <li><a href="clinic-spa.html">Hasaki Clinic</a></li>
+                            <li><a href="dermahair.html">DermaHair</a></li>
+                        </ul>
+                        <div style="margin-top:14px;">
+                            <a href="#" style="color:white;"><i class="fab fa-facebook" style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-tiktok" style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-instagram" style="font-size:22px;margin-right:10px;"></i></a>
+                        </div>
+                        <h4 style="margin-top:18px;">THANH TOÁN</h4>
+                        <div style="display:flex;gap:8px;margin-top:8px;align-items:center;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/48px-Mastercard-logo.svg.png" alt="Mastercard" style="height:28px;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/VISA_logo.svg/64px-VISA_logo.svg.png" alt="Visa" style="height:22px;background:#1a1f71;padding:2px 6px;border-radius:4px;">
+                            <span style="background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:4px 8px;border-radius:4px;">ATM</span>
+                        </div>
+                    </div>
+                    <div class="footer-col app-col">
+                        <h4>CẬP NHẬT THÔNG TIN KHUYẾN MÃI</h4>
+                        <div style="display:flex;gap:6px;margin-bottom:14px;">
+                            <input type="email" placeholder="Email của bạn" style="flex:1;padding:9px 12px;border:1px solid #4a7c62;border-radius:6px;background:rgba(255,255,255,0.1);color:white;font-size:13px;">
+                            <button style="padding:9px 16px;background:#f58220;color:white;border:none;border-radius:6px;font-weight:700;cursor:pointer;font-size:13px;">Đăng ký</button>
+                        </div>
+                        <div style="display:flex;gap:12px;align-items:center;">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://hasaki.vn" alt="QR Code" style="width:70px;height:70px;border-radius:8px;">
+                            <div style="display:flex;flex-direction:column;gap:8px;">
+                                <a href="#" style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-apple" style="font-size:18px;"></i>
+                                    <div><div style="font-size:9px;opacity:0.8;">Download on the</div><div style="font-weight:700;">App Store</div></div>
+                                </a>
+                                <a href="#" style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-google-play" style="font-size:16px;color:#34a853;"></i>
+                                    <div><div style="font-size:9px;opacity:0.8;">Get it on</div><div style="font-weight:700;">Google play</div></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container footer-partners">
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-spa" style="font-size:20px;"></i> HASAKI CLINIC</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-leaf" style="font-size:20px;"></i> DermaHair CENTER</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-sync-alt" style="font-size:20px;"></i> SYNCTIVES</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;"><i class="fas fa-gem" style="font-size:20px;"></i> Mastige</span>
+                </div>
+            </div>
+        </footer>
+</body>
+</html>

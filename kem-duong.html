@@ -1,0 +1,1461 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kem Dưỡng | HASU Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', Arial, sans-serif; }
+        body { background-color: #f1f2f6; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        .container { max-width: 1200px; margin: 0 auto; width: 100%; }
+        img { max-width: 100%; display: block; }
+    </style>
+    <link rel="stylesheet" href="assets/css/style.css?v=5.1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ---- HANG MOI VE PAGE ---- */
+        .hmv-hero {
+            background: linear-gradient(135deg, #6c3483 0%, #9b59b6 50%, #d980fa 100%);
+            padding: 28px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .hmv-hero::before {
+            content: '';
+            position: absolute;
+            top: -60%;
+            right: -5%;
+            width: 350px;
+            height: 350px;
+            background: rgba(255,255,255,0.07);
+            border-radius: 50%;
+        }
+        .hmv-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -40%;
+            left: 30%;
+            width: 200px;
+            height: 200px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 50%;
+        }
+        .hmv-hero-inner { display: flex; align-items: center; justify-content: space-between; gap: 30px; }
+        .hmv-hero-left { color: white; }
+        .hmv-hero-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255,255,255,0.2);
+            color: #fff;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 5px 14px;
+            border-radius: 20px;
+            letter-spacing: 1.5px;
+            margin-bottom: 12px;
+        }
+        .hmv-hero-title { font-size: 38px; font-weight: 900; line-height: 1.1; margin-bottom: 8px; }
+        .hmv-hero-title span { color: #ffe234; }
+        .hmv-hero-sub { font-size: 15px; opacity: 0.88; margin-bottom: 20px; }
+        .hmv-hero-badges { display: flex; gap: 12px; flex-wrap: wrap; }
+        .hmv-hero-badge {
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(4px);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 20px;
+            padding: 7px 16px;
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        .hmv-hero-right { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 300px; flex-shrink: 0; }
+        .hmv-hero-card {
+            background: rgba(255,255,255,0.18);
+            border: 1px solid rgba(255,255,255,0.3);
+            border-radius: 12px;
+            padding: 14px;
+            text-align: center;
+            color: white;
+        }
+        .hmv-hero-num { font-size: 26px; font-weight: 900; color: #ffe234; }
+        .hmv-hero-label { font-size: 11px; opacity: 0.85; margin-top: 3px; }
+
+        /* Tabs bar */
+        .hmv-tabs-bar { background: white; border-bottom: 2px solid #eee; }
+        .hmv-tabs { display: flex; overflow-x: auto; gap: 0; }
+        .hmv-tab {
+            padding: 14px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #555;
+            white-space: nowrap;
+            cursor: pointer;
+            border-bottom: 3px solid transparent;
+            transition: all 0.2s;
+        }
+        .hmv-tab:hover { color: #9b59b6; }
+        .hmv-tab.active { color: #9b59b6; border-bottom-color: #9b59b6; }
+
+        /* Layout */
+        .hmv-layout { display: flex; gap: 20px; padding: 20px 0; }
+        .hmv-sidebar { width: 230px; flex-shrink: 0; }
+        .hmv-main { flex: 1; min-width: 0; }
+
+        /* Sidebar */
+        .hmv-sidebar-box {
+            background: white;
+            border-radius: 10px;
+            padding: 16px;
+            margin-bottom: 14px;
+        }
+        .hmv-sidebar-title {
+            font-size: 14px;
+            font-weight: 800;
+            color: #222;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .hmv-sidebar-title i { color: #9b59b6; }
+        .hmv-filter-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 7px 0;
+            cursor: pointer;
+            font-size: 13px;
+            color: #444;
+            border-radius: 6px;
+            transition: color 0.2s;
+        }
+        .hmv-filter-item:hover { color: #9b59b6; }
+        .hmv-filter-item input[type="checkbox"] { accent-color: #9b59b6; width: 15px; height: 15px; cursor: pointer; }
+        .hmv-filter-item-count { margin-left: auto; font-size: 11px; color: #aaa; }
+        .hmv-price-range { padding: 8px 0; }
+        .hmv-price-range input[type="range"] { width: 100%; accent-color: #9b59b6; }
+        .hmv-price-inputs { display: flex; gap: 8px; margin-top: 8px; }
+        .hmv-price-inputs input {
+            flex: 1;
+            padding: 6px 8px;
+            border: 1.5px solid #eee;
+            border-radius: 6px;
+            font-size: 12px;
+            text-align: center;
+        }
+        .hmv-apply-btn {
+            width: 100%;
+            padding: 10px;
+            background: #9b59b6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 12px;
+            transition: background 0.2s;
+        }
+        .hmv-apply-btn:hover { background: #7d3c98; }
+
+        /* Sort & Filter bar */
+        .hmv-sort-bar {
+            background: white;
+            border-radius: 10px;
+            padding: 12px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .hmv-sort-left { display: flex; align-items: center; gap: 8px; }
+        .hmv-sort-label { font-size: 13px; color: #888; white-space: nowrap; }
+        .hmv-sort-btn {
+            padding: 7px 14px;
+            border: 1.5px solid #ddd;
+            border-radius: 20px;
+            font-size: 13px;
+            cursor: pointer;
+            background: white;
+            color: #555;
+            transition: all 0.2s;
+            white-space: nowrap;
+        }
+        .hmv-sort-btn:hover, .hmv-sort-btn.active {
+            background: #9b59b6;
+            border-color: #9b59b6;
+            color: white;
+        }
+        .hmv-total-count { font-size: 13px; color: #888; }
+
+        /* Product Grid */
+        .hmv-products-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 14px;
+        }
+        .hmv-product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1.5px solid #eee;
+            transition: all 0.22s;
+            position: relative;
+        }
+        .hmv-product-card:hover { box-shadow: 0 4px 18px rgba(0,0,0,0.1); transform: translateY(-3px); border-color: #ddd; }
+        .hmv-badge-new {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: #9b59b6;
+            color: white;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 3px 9px;
+            border-radius: 10px;
+            z-index: 2;
+            letter-spacing: 1px;
+        }
+        .hmv-badge-sale {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #e74c3c;
+            color: white;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 3px 8px;
+            border-radius: 10px;
+            z-index: 2;
+        }
+        .hmv-product-img {
+            height: 200px;
+            background: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+        .hmv-product-img img { max-height: 168px; object-fit: contain; margin: 0 auto; transition: transform 0.3s; }
+        .hmv-product-card:hover .hmv-product-img img { transform: scale(1.05); }
+        .hmv-product-body { padding: 12px; }
+        .hmv-product-brand { font-size: 11px; color: #9b59b6; font-weight: 700; text-transform: uppercase; margin-bottom: 4px; }
+        .hmv-product-name { font-size: 13px; color: #333; line-height: 1.4; height: 3.6em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; margin-bottom: 8px; }
+        .hmv-product-price { display: flex; align-items: baseline; gap: 7px; margin-bottom: 8px; }
+        .hmv-price-current { font-size: 16px; font-weight: 800; color: #e74c3c; }
+        .hmv-price-old { font-size: 12px; color: #aaa; text-decoration: line-through; }
+        .hmv-price-pct { font-size: 11px; color: white; background: #e74c3c; padding: 2px 6px; border-radius: 4px; font-weight: 700; }
+        .hmv-product-stars { font-size: 11px; color: #f39c12; margin-bottom: 8px; }
+        .hmv-product-stars span { color: #888; margin-left: 3px; }
+        .hmv-add-cart-btn {
+            width: 100%;
+            padding: 9px;
+            background: white;
+            border: 2px solid #9b59b6;
+            border-radius: 8px;
+            color: #9b59b6;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .hmv-add-cart-btn:hover { background: #9b59b6; color: white; }
+
+        /* Pagination */
+        .hmv-pagination { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 20px 0 10px; }
+        .hmv-page-btn {
+            width: 36px;
+            height: 36px;
+            border: 1.5px solid #ddd;
+            border-radius: 8px;
+            background: white;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            color: #555;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s;
+        }
+        .hmv-page-btn:hover, .hmv-page-btn.active { background: #9b59b6; border-color: #9b59b6; color: white; }
+
+        /* New Arrivals Banner Strip */
+        .hmv-promo-strip {
+            background: linear-gradient(90deg, #9b59b6 0%, #d980fa 100%);
+            padding: 14px 0;
+            margin-bottom: 20px;
+        }
+        .hmv-promo-strip-inner { display: flex; align-items: center; justify-content: space-between; }
+        .hmv-promo-strip-text { color: white; font-size: 15px; font-weight: 700; }
+        .hmv-promo-strip-text span { color: #ffe234; }
+        .hmv-promo-strip-btn {
+            background: white;
+            color: #9b59b6;
+            border: none;
+            border-radius: 20px;
+            padding: 8px 22px;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    
+        </div>
+    </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <h2><i class="fas fa-h-square" style="font-size:28px;margin-right:5px;"></i> HASU STORE</h2>
+                    <span class="logo-slogan">Chất lượng thật - Giá trị thật!</span>
+                </a>
+            </div>
+            <div class="search-box">
+                <div class="suggested-keywords">
+                    <a href="tim-kiem.html?q=Bánh+kẹo">Bánh kẹo</a>
+                    <a href="tim-kiem.html?q=Nước+ngọt">Nước ngọt</a>
+                    <a href="tim-kiem.html?q=Gia+vị">Gia vị</a>
+                    <a href="tim-kiem.html?q=Sữa+tươi">Sữa tươi</a>
+                    <a href="tim-kiem.html?q=Nước+giặt">Nước giặt</a>
+                </div>
+                <form action="tim-kiem.html" method="get">
+                    <input type="text" name="q" placeholder="Tìm sản phẩm, thương hiệu bạn mong muốn...">
+                    <button type="submit"><i class="fas fa-search" style="font-size:20px;"></i></button>
+                </form>
+            </div>
+            <div class="header-actions">
+                <div class="action-item has-dropdown" style="text-decoration:none;color:inherit; position:relative; cursor:pointer;">
+                    <a href="javascript:void(0)" onclick="toggleAuthDropdown(event)" style="text-decoration:none;color:inherit; display:flex; align-items:center; gap:8px;">
+                        <div class="icon-circle"><i class="far fa-user"></i></div>
+                        <div class="action-text">
+                            <span>Đăng nhập / Đăng ký</span>
+                            <b>Tài khoản <i class="fas fa-caret-down"></i></b>
+                        </div>
+                    </a>
+                    <div class="auth-dropdown">
+                        <div class="auth-dropdown-header">Đăng nhập với</div>
+                        <div class="auth-dropdown-social">
+                            <button class="social-btn facebook-btn-dd"><i class="fab fa-facebook-f"></i> <span>Facebook</span></button>
+                            <button class="social-btn google-btn-dd"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span>Đăng nhập bằng Google</span></button>
+                        </div>
+                        <div class="auth-divider">
+                            <span>Hoặc đăng nhập với HASU Store</span>
+                        </div>
+                        <button class="btn-hasaki-login" onclick="event.preventDefault(); openLoginModal()" style="border:none; cursor:pointer;">Đăng nhập</button>
+                        <div class="auth-dropdown-footer">
+                            Bạn chưa có tài khoản? <a href="#" onclick="event.preventDefault(); openRegisterModal()">ĐĂNG KÝ NGAY</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://hotro.HASU Store/he-thong-cua-hang.html?is_spa=0&is_dermahair=0&district_id=0&province_id=0" target="_blank" class="action-item" style="text-decoration:none;color:inherit;">
+                    <div class="icon-circle"><i class="fas fa-store"></i></div>
+                    <div class="action-text"><span>Hệ thống</span><b>cửa hàng</b></div>
+                </a>
+                <div class="action-item">
+                    <div class="icon-circle"><i class="fas fa-shield-alt"></i></div>
+                    <div class="action-text"><span>Bảo</span><b>hành</b></div>
+                </div>
+                <div class="action-item">
+                    <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                    <div class="action-text"><span>Hỗ trợ</span><b>khách hàng</b></div>
+                </div>
+                <a href="gio-hang.html" class="action-item cart-item" style="text-decoration:none;color:inherit;">
+                    <div class="icon-circle"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+        <!-- NAVIGATION BAR -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <div class="nav-left">
+                <ul class="nav-links">
+                    <li class="mega-menu-trigger">
+                        <div class="all-categories"><i class="fas fa-bars" style="font-size:18px;margin-right:5px;"></i> DANH MỤC</div>
+                        
+
+                        
+
+                        
+
+                        <div class="mega-menu-panel">
+                            <div class="mega-sidebar">
+                                <div class="mega-sidebar-item section-label" style="font-weight: bold; color: #333; padding-bottom: 5px; border-bottom: 2px solid #eee; margin-bottom: 8px; font-size: 14px;">Hệ Thống Bách Hóa</div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('douong')" onclick="window.location.href='do-uong-giai-khat.html'" style="cursor:pointer;">Đồ Uống & Giải Khát <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('banhkeo')" onclick="window.location.href='banh-keo-snack.html'" style="cursor:pointer;">Bánh Kẹo & Snack <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('giavi')" onclick="window.location.href='gia-vi-do-kho.html'" style="cursor:pointer;">Gia Vị & Đồ Khô <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('giadinh')" onclick="window.location.href='cham-soc-gia-dinh.html'" style="cursor:pointer;">Chăm Sóc Gia Đình <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('canhan')" onclick="window.location.href='cham-soc-ca-nhan.html'" style="cursor:pointer;">Chăm Sóc Cá Nhân <i class="fas fa-chevron-right"></i></div>
+                            </div>
+                            <div class="mega-submenu active" id="mega-douong">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Nước Ngọt & Nước Khoáng</div>
+                                    <a href="nuoc-ngot.html">Nước Uống Có Gas</a>
+                                    <a href="nuoc-ngot.html">Nước Tăng Lực / Giải Khát</a>
+                                    <a href="nuoc-ngot.html">Nước Khoáng / Trái Cây</a>
+                                    <a href="sua.html" class="bold-link">Sữa Tươi & Sữa Chua</a>
+                                    <a href="sua.html">Sữa Thanh Trùng</a>
+                                    <a href="sua.html">Sữa Chua Ăn / Uống</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Trà & Cà Phê</div>
+                                    <a href="tra-ca-phe.html">Trà Đóng Chai</a>
+                                    <a href="tra-ca-phe.html">Trà Khô / Trà Gói</a>
+                                    <a href="tra-ca-phe.html">Cà Phê Đen / Sữa</a>
+                                </div>
+                            </div>
+                            <div class="mega-submenu" id="mega-banhkeo">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Bánh & Kẹo</div>
+                                    <a href="banh.html">Bánh Gạo / Bánh Quy</a>
+                                    <a href="banh.html">Bánh Tươi / Bánh Mì</a>
+                                    <a href="keo.html">Kẹo Dẻo / Kẹo Mút</a>
+                                    <a href="keo.html">Kẹo Gum</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Snack & Ăn Vặt</div>
+                                    <a href="snack.html">Snack Khoai Tây / Bắp</a>
+                                    <a href="thach.html">Thạch Dừa / Thạch Trái Cây</a>
+                                </div>
+                            </div>
+                            <div class="mega-submenu" id="mega-giavi">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Thực Phẩm Tích Trữ</div>
+                                    <a href="chat-bot-gao.html">Mì Gói / Phở Đóng Gói</a>
+                                    <a href="chat-bot-gao.html">Gạo / Miến</a>
+                                    <a href="dau-an.html">Dầu Ăn</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Gia Vị Đặc Trưng</div>
+                                    <a href="nuoc-mam.html">Nước Mắm / Nước Tương</a>
+                                    <a href="gia-vi-tam-uop.html">Bột Ngọt / Bột Nêm</a>
+                                    <a href="xot-tuong.html">Xốt Ướp / Tương Chấm</a>
+                                </div>
+                            </div>
+                            <div class="mega-submenu" id="mega-giadinh">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Vệ Sinh Nhà Cửa</div>
+                                    <a href="nuoc-rua-chen.html">Nước Rửa Chén (Sunlight,..)</a>
+                                    <a href="nuoc-giat-xa.html">Nước Giặt / Bột Giặt (Omo,..)</a>
+                                    <a href="nuoc-giat-xa.html">Nước Xả Vải</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Tiện Ích Khác</div>
+                                    <a href="giay-tam-goi.html">Giấy Vệ Sinh / Giấy Khô</a>
+                                    <a href="tay-rua.html">Túi Nilon / Đồ Dùng Bếp</a>
+                                </div>
+                            </div>
+                            <div class="mega-submenu" id="mega-canhan">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Chăm Sóc Cơ Thể</div>
+                                    <a href="sua-tam.html">Sữa Tắm / Xà Phòng</a>
+                                    <a href="dau-goi-xa.html">Dầu Gội / Dầu Xả</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Đồ Dùng Khác</div>
+                                    <a href="sua-rua-mat.html">Thêm Sữa Rửa Mặt</a>
+                                    <a href="tay-trang.html">Tẩy Trang</a>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-separator">|</li>
+                    <li><a href="hasaki_deals.html">HASU DEALS</a></li>
+                    <li><a href="hot_deals.html">HOT DEALS</a></li>
+                    <li><a href="thuong-hieu.html">THƯƠNG HIỆU</a></li>
+                    <li><a href="hang-moi-ve.html" style="color:#f58220;font-weight:800;">HÀNG MỚI VỀ</a></li>
+                    <li><a href="ban-chay.html">BÁN CHẠY</a></li>
+                    <li><a href="goc-sieu-thi.html">GÓC SIÊU THỊ</a></li>
+                    <li><a href="khuyen-mai-dac-biet.html">KHUYẾN MÃI</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="app-download-link">Tải ứng dụng</a> |
+                <a href="#" class="location-picker"><i class="fas fa-map-marker-alt"></i> Chọn khu vực của bạn</a>
+            </div>
+        </div>
+    </nav>
+
+    <main style="background:#f5f5f5;min-height:70vh;">
+        <div class="container" style="padding:16px 0 50px;">
+
+            <!-- BREADCRUMB -->
+            <div style="font-size:13px;color:#888;margin-bottom:16px;">
+                <a href="index.html" style="color:#888;">Trang chủ</a>
+                <i class="fas fa-chevron-right" style="font-size:9px;margin:0 6px;"></i>
+                <span style="color:#333;">Chăm Sóc Cá Nhân > Kem Dưỡng - Kem Dưỡng</span>
+            </div>
+
+            <div style="display:grid;grid-template-columns:240px 1fr;gap:20px;align-items:start;">
+
+                <!-- ═══ SIDEBAR ═══ -->
+                <aside class="cat-sidebar">
+                    <div class="filter-group">
+                        <div class="filter-group-title">Danh Mục <i class="fas fa-chevron-up"></i></div>
+                        <ul class="filter-list">
+                            <li><a href="cham-soc-ca-nhan.html">Chăm Sóc Cá Nhân</a></li>
+                            <li><a href="sua-rua-mat.html">Sữa Rửa Mặt</a></li>
+                            <li><a href="kem-chong-nang.html">Kem Chống Nắng</a></li>
+                            <li><a href="son-moi.html">Son Môi</a></li>
+                            <li><a href="serum.html">Serum</a></li>
+                            <li><a href="sua-tam.html">Sữa Tắm</a></li>
+                            <li><a href="tay-trang.html">Tẩy Trang</a></li>
+                            <li><a href="kem-duong.html" class="active" style="font-weight: 800; color: #326e51;">Kem Dưỡng</a></li>
+                            <li><a href="mat-na.html">Mặt Nạ</a></li>
+                            <li><a href="dau-goi-xa.html">Dầu Gội & Xả</a></li>
+                            <li><a href="nuoc-hoa.html">Nước Hoa</a></li>
+                        
+                    </ul>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <div class="filter-group-title">Thương Hiệu <i class="fas fa-chevron-up"></i></div>
+                        <div class="filter-search-input">
+                            <input type="text" placeholder="Tìm thương hiệu">
+                            <i class="fas fa-search"></i>
+                        </div>
+                        <div class="filter-check-list">
+                            <label><input type="checkbox"> Mì Dinh</label>
+                            <label><input type="checkbox"> Vaseline</label>
+                            <label><input type="checkbox"> 107Lfb</label>
+                            <label><input type="checkbox"> Ngũ</label>
+                            <label><input type="checkbox"> Pond'S</label>
+                            <label><input type="checkbox"> Dầu Gội</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> 111Ssk</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> 108Dove</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> Bánh Hạt</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> Thức</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> Dove</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> Ponds</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> Simple</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> Comfort</label>
+                            <label style="display:none;" class="hidden-brand"><input type="checkbox"> Lifebuoy</label>
+                        </div>
+                        <div class="filter-show-more">Xem thêm <i class="fas fa-angle-down"></i></div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <div class="filter-group-title">Mức Giá <i class="fas fa-chevron-up"></i></div>
+                        <div class="price-inputs">
+                            <input type="text" placeholder="TỪ">
+                            <span>-</span>
+                            <input type="text" placeholder="ĐẾN">
+                        </div>
+                        <ul class="price-options">
+                            <li><a href="#">Dưới 100.000đ</a></li>
+                            <li><a href="#">100.000đ - 300.000đ</a></li>
+                            <li><a href="#">300.000đ - 500.000đ</a></li>
+                            <li><a href="#">Trên 500.000đ</a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- ═══ MAIN PRODUCT AREA ═══ -->
+                <div>
+                    <!-- Title + count -->
+                    <div style="display:flex;align-items:baseline;gap:12px;margin-bottom:12px;">
+                        <h1 style="font-size:20px;font-weight:800;color:#333;">Chăm Sóc Cá Nhân > Kem Dưỡng - Kem Dưỡng</h1>
+                        <span style="font-size:13px;color:#888;">(135 sản phẩm)</span>
+                    </div>
+
+                    <!-- Sort bar -->
+                    <div style="background:white;border-radius:8px;padding:10px 16px;display:flex;align-items:center;gap:4px;margin-bottom:16px;flex-wrap:wrap;">
+                        <button onclick="setHMVSort(this,'moi')" id="hmv-sort-moi" style="padding:7px 16px;border:none;background:transparent;font-size:13px;font-weight:600;color:#e74c3c;border-bottom:2px solid #e74c3c;cursor:pointer;">Mới nhất</button>
+                        <button onclick="setHMVSort(this,'ban')" style="padding:7px 16px;border:none;background:transparent;font-size:13px;color:#555;cursor:pointer;">Bán chạy</button>
+                        <button onclick="setHMVSort(this,'thap')" style="padding:7px 16px;border:none;background:transparent;font-size:13px;color:#555;cursor:pointer;">Giá thấp đến cao</button>
+                        <button onclick="setHMVSort(this,'cao')" style="padding:7px 16px;border:none;background:transparent;font-size:13px;color:#555;cursor:pointer;">Giá cao đến thấp</button>
+                        <div style="margin-left:auto;display:flex;align-items:center;gap:6px;font-size:13px;color:#555;">
+                            Hiển thị
+                            <select style="padding:4px 8px;border:1px solid #ddd;border-radius:4px;font-size:13px;" onchange="this.previousElementSibling.textContent='Hiển thị'">
+                                <option>40</option><option>60</option><option>80</option><option>100</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Product grid -->
+                    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+                                                            <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2026/02/06/bachhoabn/167a2bc1fcc8415781cb052f9fad724e.jpeg" alt="108DOVE Kem xả Phục hồi hư tổn 1 phút siêu dưỡng 320g/12 Tuýp" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">90.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">99.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">108Dove</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">108DOVE Kem xả Phục hồi hư tổn 1 phút siêu dưỡng 320g/12 Tuýp</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn1-retail-images.kiotviet.vn/2026/01/19/bachhoabn/f17e6981939d4958a30d448e04cb4d0d.jpeg" alt="Ngũ cốc dinh dưỡng B'fast Bịch 500g" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">60.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">66.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Ngũ</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Ngũ cốc dinh dưỡng B'fast Bịch 500g</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/12/27/bachhoabn/4141fd61668f4d54b6fe624b840e6503.jpeg" alt="Mì dinh dưỡng khoai tây Omachi xốt Bò hầm 24ly x 69gr" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">12.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">13.200 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Mì Dinh</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Mì dinh dưỡng khoai tây Omachi xốt Bò hầm 24ly x 69gr</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/12/27/bachhoabn/97604c21242e4571a7805b6e50ce4544.jpeg" alt="Mì dinh dưỡng khoai tây Omachi Sườn hầm ngũ quả 24ly x 70gr" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">12.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">13.200 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Mì Dinh</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Mì dinh dưỡng khoai tây Omachi Sườn hầm ngũ quả 24ly x 70gr</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn1-retail-images.kiotviet.vn/2026/03/10/bachhoabn/cfd72af5ae734475801824b02e944bf4.jpeg" alt="Mì dinh dưỡng khoai tây Omachi trộn hương vị thịt xiên nướng 30gói x 90gr" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">9.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">9.900 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Mì Dinh</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Mì dinh dưỡng khoai tây Omachi trộn hương vị thịt xiên nướng 30gói x 90gr</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/11/14/bachhoabn/6c21a20233b3450c9fe6a2b20cc22162.png" alt="Bánh hạt dinh dưỡng mix vị 206g" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">95.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">104.500 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Bánh Hạt</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Bánh hạt dinh dưỡng mix vị 206g</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/11/15/bachhoabn/51eb149da7e34c35bd99d4e4c7e1b3b2.jpeg" alt="Thức Uống Dinh Dưỡng Sữa Lúa Mạch Hương Sôcôla Có Thạch Metis 170ml" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">9.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">9.900 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Thức</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Thức Uống Dinh Dưỡng Sữa Lúa Mạch Hương Sôcôla Có Thạch Metis 170ml</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/09/bachhoabn/202041df178246e3a1cfb82643e47f1c.jpeg" alt="POND'S Kem Dưỡng Sáng Da Ban Đêm 45g/12 Hũ" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">240.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">264.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Pond'S</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">POND'S Kem Dưỡng Sáng Da Ban Đêm 45g/12 Hũ</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/03/bachhoabn/fb32900611da478bb842ca04bd8fe653.png" alt="Dầu gội DL Nguyên xuân dưỡng tóc 470g Km 50g (520g)" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">170.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">187.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Dầu Gội</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Dầu gội DL Nguyên xuân dưỡng tóc 470g Km 50g (520g)</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/04/bachhoabn/eb158bfbe4c1415bae1e35dc6bdbdc73.jpeg" alt="Mì dinh dưỡng khoai tây Omachi Sườn hầm ngũ quả 18tô x 96gr" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">13.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">14.300 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Mì Dinh</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Mì dinh dưỡng khoai tây Omachi Sườn hầm ngũ quả 18tô x 96gr</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/11/17/bachhoabn/9d84ec06a2854f81a5de4a0175b7797c.jpeg" alt="VASELINE tinh chất dưỡng thể sáng khoẻ da SPF50 300ml/12 tuýp" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">123.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">135.300 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Vaseline</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">VASELINE tinh chất dưỡng thể sáng khoẻ da SPF50 300ml/12 tuýp</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/03/bachhoabn/bfbf50b96ff94a21b5121473b20bc31e.png" alt="Dầu gội DL Nguyên xuân dưỡng tóc 260g" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">95.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">104.500 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Dầu Gội</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Dầu gội DL Nguyên xuân dưỡng tóc 260g</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://placehold.co/160x160/e0f7fa/006064?text=M%C3%AC%2BDinh" alt="Mì dinh dưỡng khoai tây Omachi hương vị lẩu tôm càng 30gói x 80gr" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">7.500 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">8.250 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Mì Dinh</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Mì dinh dưỡng khoai tây Omachi hương vị lẩu tôm càng 30gói x 80gr</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/12/03/bachhoabn/d2553ff42fd74ca590893a015f8cd868.png" alt="VASELINE Sữa Dưỡng Thể Sun+Pollution Pro 350ml/12 Chai" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">105.700 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">116.270 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Vaseline</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">VASELINE Sữa Dưỡng Thể Sun+Pollution Pro 350ml/12 Chai</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/11/17/bachhoabn/4964583e56224a458ce8aace8f3efcdc.jpeg" alt="VASELINE Sữa Dưỡng Thể Sun+Pollution Pro 200ml/24" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">69.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">75.900 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Vaseline</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">VASELINE Sữa Dưỡng Thể Sun+Pollution Pro 200ml/24</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://placehold.co/160x160/e0f7fa/006064?text=Vaseline" alt="Vaseline son dưỡng xanh thỏi 4.8" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">41.400 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">45.540 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Vaseline</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Vaseline son dưỡng xanh thỏi 4.8</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://placehold.co/160x160/e0f7fa/006064?text=Vaseline" alt="Vaseline son dưỡng hạnh nhân 7g" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">65.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">71.500 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Vaseline</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Vaseline son dưỡng hạnh nhân 7g</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://placehold.co/160x160/e0f7fa/006064?text=Dove" alt="DOVE dầu gội dưỡng tóc bồng bềnh 640g/8-Chai" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">130.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">143.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Dove</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">DOVE dầu gội dưỡng tóc bồng bềnh 640g/8-Chai</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn-images.kiotviet.vn/2025/09/12/bachhoabn/bef7fc6c2051488b8a495fd47064f8a2.jpeg" alt="PONDS nước hoa hồng dưỡng sáng da 150ml/ 24 chai" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">65.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">71.500 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Ponds</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">PONDS nước hoa hồng dưỡng sáng da 150ml/ 24 chai</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn1-retail-images.kiotviet.vn/2026/03/10/bachhoabn/cf1933a7e7ac4def839d5015885cd0d2.jpeg" alt="SIMPLE SRM Dưỡng ẩm k chứa xà phòng 6X150ml ( da khô)" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">98.400 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">108.240 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Simple</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">SIMPLE SRM Dưỡng ẩm k chứa xà phòng 6X150ml ( da khô)</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/11/17/bachhoabn/d271bd4edf4741dfb5e9e9aae2bba3cb.jpeg" alt="POND'S Kem Dưỡng Sáng Da Ban Ngày 45g/12 Hũ" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">93.900 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">103.290 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Pond'S</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">POND'S Kem Dưỡng Sáng Da Ban Ngày 45g/12 Hũ</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/07/bachhoabn/52fb28c7f9ea4535a173b94c90567729.jpeg" alt="Comfort NG dưỡng vải thời thượng túi 3.6kg/4" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">155.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">170.500 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Comfort</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Comfort NG dưỡng vải thời thượng túi 3.6kg/4</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/07/bachhoabn/ef902245424740c49d50351b5ebd9f79.png" alt="Mì dinh dưỡng khoai tây Omachi xốt Bò hầm 30gói x 81gr" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">8.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">8.800 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Mì Dinh</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Mì dinh dưỡng khoai tây Omachi xốt Bò hầm 30gói x 81gr</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/07/bachhoabn/97853db60e8143e792660c4c0fe49430.png" alt="Mì dinh dưỡng khoai tây Omachi Sườn hầm ngũ quả 30gói x 80gr" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">8.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">8.800 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Mì Dinh</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Mì dinh dưỡng khoai tây Omachi Sườn hầm ngũ quả 30gói x 80gr</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/07/bachhoabn/ba8592d2dbb44cfdb168707d7e72c097.png" alt="Mì dinh dưỡng khoai tây Omachi mì trộn xốt Spaghetti 30gói x 90gr" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">8.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">8.800 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Mì Dinh</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Mì dinh dưỡng khoai tây Omachi mì trộn xốt Spaghetti 30gói x 90gr</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn1-retail-images.kiotviet.vn/2026/03/10/bachhoabn/7d8bcdc2a3a04ea8bca2459574d03821.png" alt="Ngũ cốc dinh dưỡng 500gr (18 túi/ thùng)" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">57.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">62.700 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Ngũ</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Ngũ cốc dinh dưỡng 500gr (18 túi/ thùng)</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/07/bachhoabn/b84fd2d1a9134b9787205d55d8cc00b8.jpeg" alt="107LFB NRT Sữa Dưỡng Ẩm 450g/12-Chai" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">70.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">77.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">107Lfb</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">107LFB NRT Sữa Dưỡng Ẩm 450g/12-Chai</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/07/bachhoabn/2c14f6d36e7c45f68bbef43e777d95b0.jpeg" alt="107LFB nước rửa tay sữa dưỡng ẩm 180g/36-Chai" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">30.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">33.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">107Lfb</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">107LFB nước rửa tay sữa dưỡng ẩm 180g/36-Chai</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/07/bachhoabn/f088bf958fee43fda4a4d88fa0b83f92.jpeg" alt="LIFEBUOY XB Sữa Dưỡng Ẩm 125g/72 bánh" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">15.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">16.500 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">Lifebuoy</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">LIFEBUOY XB Sữa Dưỡng Ẩm 125g/72 bánh</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/03/bachhoabn/860f065da7f94d12b56186b1d068264a.png" alt="111SSK SUNSILK Dầu Xả Dưỡng Phục Hồi (Nâu) 330ml/12 Tuýp" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">90.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">99.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">111Ssk</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">111SSK SUNSILK Dầu Xả Dưỡng Phục Hồi (Nâu) 330ml/12 Tuýp</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/03/bachhoabn/b601b7c8af964bebb7870872bca77f09.png" alt="107LFB Dầu gội dưỡng tóc óng ả 640g/8-Chai" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">95.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">104.500 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">107Lfb</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">107LFB Dầu gội dưỡng tóc óng ả 640g/8-Chai</div>
+                            </div>
+                        </a>
+                    <a href="san-pham.html" style="display:block;text-decoration:none;background:white;border:1px solid #eee;border-radius:10px;overflow:hidden;transition:box-shadow .2s;" onmouseover="this.style.boxShadow='0 4px 16px rgba(0,0,0,0.12)'" onmouseout="this.style.boxShadow='none'">
+                            <div style="position:relative;">
+                                <img src="https://cdn2-retail-images.kiotviet.vn/2025/10/03/bachhoabn/deb271462bb6485f83de8325c9958257.png" alt="111SSK SUNSILK Dầu Gội Dưỡng Phục Hồi (Nâu) 380ml/12 Chai" style="width:100%;height:200px;object-fit:cover;display:block;">
+                                <div style="position:absolute;top:8px;left:8px;background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:3px 8px;border-radius:4px;">-10 %</div>
+                            </div>
+                            <div style="padding:10px 12px 12px;">
+                                <div style="font-size:16px;font-weight:800;color:#e74c3c;">90.000 <u>đ</u> <span style="font-size:12px;font-weight:400;color:#aaa;text-decoration:line-through;">99.000 đ</span></div>
+                                <div style="font-size:12px;font-weight:700;color:#326e51;margin-top:3px;">111Ssk</div>
+                                <div style="font-size:13px;color:#333;margin-top:3px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">111SSK SUNSILK Dầu Gội Dưỡng Phục Hồi (Nâu) 380ml/12 Chai</div>
+                            </div>
+                        </a>
+
+                    </div>
+
+                    <!-- Pagination -->
+                    <div style="display:flex;justify-content:center;gap:6px;margin-top:28px;">
+                        <button style="width:36px;height:36px;border:1px solid #326e51;background:#326e51;color:white;border-radius:6px;font-size:13px;cursor:pointer;">1</button>
+                        <button style="width:36px;height:36px;border:1px solid #ddd;background:white;color:#555;border-radius:6px;font-size:13px;cursor:pointer;">2</button>
+                        <button style="width:36px;height:36px;border:1px solid #ddd;background:white;color:#555;border-radius:6px;font-size:13px;cursor:pointer;">3</button>
+                        <button style="width:36px;height:36px;border:1px solid #ddd;background:white;color:#555;border-radius:6px;font-size:13px;cursor:pointer;">4</button>
+                        <button style="padding:0 12px;height:36px;border:1px solid #ddd;background:white;color:#555;border-radius:6px;font-size:13px;cursor:pointer;">›</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    
+
+    <!-- MAIN FOOTER -->
+
+        <!-- FOOTER -->
+        <footer class="main-footer section-margin">
+            <div class="footer-top">
+                <div class="container footer-features">
+                    <div class="feature-item">
+                        <i class="fas fa-box-open"></i>
+                        <span>Thanh toán khi nhận hàng</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Giao nhanh miễn phí 2H</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>30 ngày đổi trả miễn phí</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="far fa-check-circle"></i>
+                        <span>Thương hiệu uy tín toàn cầu</span>
+                    </div>
+                    <div class="contact-hotline">
+                        <div>
+                            <i class="fas fa-question-circle"></i> HOTLINE CSKH
+                            <div class="badge">1800 6324</div>
+                        </div>
+                        <div>
+                            <i class="fas fa-map-marker-alt"></i> TÌM CHI NHÁNH
+                            <div class="badge">Hệ thống Hasaki</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="container footer-grid">
+                    <div class="footer-col">
+                        <h4>HỖ TRỢ KHÁCH HÀNG</h4>
+                        <p class="hotline-text">Hotline: <span style="color:#f58220;font-weight:800;">1800 6324</span></p>
+                        <p class="sub-text">(miễn phí , 08-22h kể cả T7, CN)</p>
+                        <ul>
+                            <li><a href="#">Các câu hỏi thường gặp</a></li>
+                            <li><a href="#">Gửi yêu cầu hỗ trợ</a></li>
+                            <li><a href="#">Hướng dẫn đặt hàng</a></li>
+                            <li><a href="#">Phương thức vận chuyển</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>VỀ HASU STORE</h4>
+                        <ul>
+                            <li><a href="#">Giới thiệu HASU Store</a></li>
+                            <li><a href="#">Chính sách bảo mật</a></li>
+                            <li><a href="#">Điều khoản sử dụng</a></li>
+                            <li><a href="cam-nang.html">Hasaki cẩm nang</a></li>
+                            <li><a href="#">Tuyển dụng</a></li>
+                            <li><a href="#">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>HỢP TÁC &amp; LIÊN KẾT</h4>
+                        <ul>
+                            <li><a href="goc-sieu-thi.html">Góc Siêu Thị</a></li>
+                            <li><a href="khuyen-mai-dac-biet.html">DermaHair</a></li>
+                        </ul>
+                        <div style="margin-top:14px;">
+                            <a href="#" style="color:white;"><i class="fab fa-facebook" style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-tiktok" style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-instagram" style="font-size:22px;margin-right:10px;"></i></a>
+                        </div>
+                        <h4 style="margin-top:18px;">THANH TOÁN</h4>
+                        <div style="display:flex;gap:8px;margin-top:8px;align-items:center;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/48px-Mastercard-logo.svg.png" alt="Mastercard" style="height:28px;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/VISA_logo.svg/64px-VISA_logo.svg.png" alt="Visa" style="height:22px;background:#1a1f71;padding:2px 6px;border-radius:4px;">
+                            <span style="background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:4px 8px;border-radius:4px;">ATM</span>
+                        </div>
+                    </div>
+                    <div class="footer-col app-col">
+                        <h4>CẬP NHẬT THÔNG TIN KHUYẾN MÃI</h4>
+                        <div style="display:flex;gap:6px;margin-bottom:14px;">
+                            <input type="email" placeholder="Email của bạn" style="flex:1;padding:9px 12px;border:1px solid #4a7c62;border-radius:6px;background:rgba(255,255,255,0.1);color:white;font-size:13px;">
+                            <button style="padding:9px 16px;background:#f58220;color:white;border:none;border-radius:6px;font-weight:700;cursor:pointer;font-size:13px;">Đăng ký</button>
+                        </div>
+                        <div style="display:flex;gap:12px;align-items:center;">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://HASU Store" alt="QR Code" style="width:70px;height:70px;border-radius:8px;">
+                            <div style="display:flex;flex-direction:column;gap:8px;">
+                                <a href="#" style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-apple" style="font-size:18px;"></i>
+                                    <div><div style="font-size:9px;opacity:0.8;">Download on the</div><div style="font-weight:700;">App Store</div></div>
+                                </a>
+                                <a href="#" style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-google-play" style="font-size:16px;color:#34a853;"></i>
+                                    <div><div style="font-size:9px;opacity:0.8;">Get it on</div><div style="font-weight:700;">Google play</div></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container footer-partners">
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-spa" style="font-size:20px;"></i> HASU MART</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-leaf" style="font-size:20px;"></i> HASU FRESH</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-sync-alt" style="font-size:20px;"></i> HASU EXPRESS</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;"><i class="fas fa-gem" style="font-size:20px;"></i> HASU Plus</span>
+                </div>
+            </div>
+        </footer>
+
+        <section class="seo-footer">
+            <div class="container seo-footer-container">
+                <div class="seo-left">
+                    <h4>HASU STORE - BÁCH HOÁ TIỆN LỢI - GIÁ TRỊ THẬT</h4>
+                    <p><strong>HASU Store</strong> là hệ thống siêu thị bách hoá tiện lợi chuyên cung cấp các sản phẩm tiêu dùng hàng ngày chính hãng với giá cả phải chăng. Chúng tôi phân phối đa dạng các mặt hàng từ thực phẩm, đồ uống, gia vị, bánh kẹo, đến sản phẩm chăm sóc cá nhân và gia đình.</p>
+                    <p>Với phương châm "Chất lượng thật - Giá trị thật", <strong>HASU Store</strong> luôn nỗ lực không ngừng nhằm mang đến cho khách hàng những sản phẩm chất lượng nhất. Toàn bộ sản phẩm tại cửa hàng đều được cam kết 100% chính hãng, đảm bảo nguồn gốc xuất xứ rõ ràng.</p>
+                    <p>Danh mục sản phẩm phong phú bao gồm: Bánh kẹo & Snack, Đồ uống & Giải khát, Dầu ăn & Gia vị, Gạo & Thực phẩm khô, Sữa & Sản phẩm từ sữa, Thực phẩm đông mát, Chăm sóc cá nhân, Chăm sóc nhà cửa, và Nhà cửa & Đời sống.</p>
+                    <p><strong>HASU Store</strong> sở hữu đa dạng các mặt hàng từ cao cấp đến bình dân, đáp ứng mọi nhu cầu mua sắm hàng ngày của gia đình Việt.</p>
+                </div>
+                <div class="seo-right">
+                    <div class="seo-cert box-margin-bottom">
+                        <h4>Được chứng nhận</h4>
+                        <img src="https://placehold.co/150x50/white/blue?text=Da+Thong+Bao+BCT" alt="Bộ Công Thương" style="border:1px solid #ddd;border-radius:4px;">
+                    </div>
+                    <div class="seo-company-info box-margin-bottom">
+                        <p><strong>Bản quyền © 2024 HASU Store</strong><br>Công Ty HASU STORE</p>
+                        <p class="mt-10">Giấy chứng nhận Đăng ký Kinh doanh số 0313612829 do Sở Kế hoạch và Đầu tư Thành phố Hồ Chí Minh cấp ngày 13/01/2016</p>
+                        <p class="mt-10">Trụ sở: 71 Hoàng Hoa Thám, Phường Tân Bình,<br>Thành phố Hồ Chí Minh</p>
+                    </div>
+                    <div class="seo-tags-block">
+                        <h4>TOP TÌM KIẾM</h4>
+                        <div class="tag-cloud">
+                            <a href="#">Kem Chống Nắng</a><a href="#">Nước Tẩy Trang</a>
+                            <a href="#">Kem Dưỡng Ẩm</a><a href="#">Sữa Rửa Mặt</a>
+                            <a href="#">Bông Tẩy Trang</a><a href="#">Mặt Nạ</a>
+                            <a href="#">LOREAL</a><a href="#">LA ROCHE POSAY</a>
+                            <a href="#">Son</a><a href="#">Obagi</a>
+                            <a href="#">VASELINE</a><a href="#">Carslan</a>
+                            <a href="#">cerave</a><a href="#">olay</a><a href="#">toner klairs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="background:#f0f0f0;padding:30px 0;border-top:1px solid #ddd;">
+            <div class="container">
+                <h4 style="font-size:15px;font-weight:800;color:#326e51;margin-bottom:20px;text-transform:uppercase;">DANH MỤC SẢN PHẨM</h4>
+                <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;font-size:13px;color:#555;">
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Bánh, Kẹo & Snack</div><div><a href="banh-keo-snack.html" style="color:#555;">Đồ ăn vặt</a> | <a href="banh-keo-snack.html" style="color:#555;">Bánh tươi</a> | <a href="banh-keo-snack.html" style="color:#555;">Kẹo</a> | <a href="banh-keo-snack.html" style="color:#555;">Snack</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Đồ Uống & Giải Khát</div><div><a href="do-uong-giai-khat.html" style="color:#555;">Nước ngọt</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Nước ép</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Trà & Cà phê</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Bia & Rượu</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Dầu Ăn, Nước Chấm & Gia Vị</div><div><a href="gia-vi-do-kho.html" style="color:#555;">Dầu ăn</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Nước mắm</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Gia vị</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Nước tương</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Gạo, Bột & Thực Phẩm Khô</div><div><a href="gao-bot-thuc-pham.html" style="color:#555;">Gạo các loại</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Mì ăn liền</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Lạp xưởng</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Bún miến</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Sữa & Sản Phẩm Từ Sữa</div><div><a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa tươi</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa chua</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa đặc</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Phô mai</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Thực Phẩm Đông Mát</div><div><a href="thuc-pham-dong-mat.html" style="color:#555;">Kem</a> | <a href="thuc-pham-dong-mat.html" style="color:#555;">Đông lạnh</a> | <a href="thuc-pham-dong-mat.html" style="color:#555;">Thịt nguội</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Cá Nhân</div><div><a href="cham-soc-ca-nhan.html" style="color:#555;">Sữa tắm</a> | <a href="cham-soc-ca-nhan.html" style="color:#555;">Dầu gội</a> | <a href="cham-soc-ca-nhan.html" style="color:#555;">Chăm sóc răng miệng</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Nhà Cửa</div><div><a href="cham-soc-gia-dinh.html" style="color:#555;">Nước giặt</a> | <a href="cham-soc-gia-dinh.html" style="color:#555;">Nước rửa chén</a> | <a href="cham-soc-gia-dinh.html" style="color:#555;">Nước lau sàn</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Nhà Cửa & Đời Sống</div><div><a href="nha-cua-doi-song.html" style="color:#555;">Giấy vệ sinh</a> | <a href="nha-cua-doi-song.html" style="color:#555;">Khăn ướt</a> | <a href="nha-cua-doi-song.html" style="color:#555;">Đồ dùng gia đình</a></div></div>
+                </div>
+            </div>
+        </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js?v=5.1"></script>
+
+
+
+
+<!-- CUSTOM FILTER LOGIC -->
+<script id="filter-logic">
+document.addEventListener('DOMContentLoaded', function() {
+    // ----------------------------------------------------
+    // DATA AND DOM ELEMENTS
+    // ----------------------------------------------------
+    const checkboxes = document.querySelectorAll('.cat-sidebar input[type="checkbox"], aside input[type="checkbox"]');
+    const categoryLinks = document.querySelectorAll('aside ul li a, .filter-list a');
+    const priceLinks = document.querySelectorAll('.price-options a');
+    const sortBtns = document.querySelectorAll('.sort-btn, button[onclick*="setHMVSort"], div[style*="sort-bar"] button');
+    
+    // Find the master grid container for appending sorted elements
+    let productsGrid = document.querySelector('.products-grid');
+    if (!productsGrid) {
+        const allGrids = Array.from(document.querySelectorAll('div[style*="grid-template-columns:repeat"]')).filter(g => {
+            return g.querySelector('a[href="san-pham.html"]'); // Must contain actual product cards
+        });
+        if (allGrids.length > 0) {
+            productsGrid = allGrids[0]; 
+        }
+    }
+
+    // STATE VARIABLES
+    let currentCategory = ''; // Layer 1
+    let currentMinPrice = 0;  // Layer 2
+    let currentMaxPrice = Infinity; // Layer 2
+    let currentSort = ''; // Layer 2
+
+    // DOM RETRIEVAL AND METADATA INJECTION
+    function getProducts() {
+        if (productsGrid) {
+            let prods1 = productsGrid.querySelectorAll('.product-card');
+            let prods2 = productsGrid.querySelectorAll(':scope > a[href="san-pham.html"], :scope > a');
+            let prods3 = productsGrid.querySelectorAll(':scope > div.product-card'); 
+            let combined = Array.from(prods1).concat(Array.from(prods2)).concat(Array.from(prods3));
+            return [...new Set(combined)];
+        } else {
+            let prods1 = document.querySelectorAll('.product-card');
+            let prods2 = document.querySelectorAll('div[style*="grid-template-columns:repeat"] > a[href="san-pham.html"]');
+            return Array.from(prods1).concat(Array.from(prods2));
+        }
+    }
+    
+    // Capturing original default order for resetting the list cleanly later
+    let initialProducts = getProducts();
+    initialProducts.forEach((p, index) => {
+        if (!p.hasAttribute('data-original-index')) {
+            p.setAttribute('data-original-index', index);
+        }
+    });
+
+    function parsePrice(text) {
+        const match = text.match(/[\d\.]+/);
+        if (!match) return 0;
+        return parseInt(match[0].replace(/\./g, ''));
+    }
+
+    // ----------------------------------------------------
+    // THE CORE FILTERING ENGINE
+    // ----------------------------------------------------
+    function runFilters() {
+        const products = getProducts();
+        if (products.length === 0) return; 
+        
+        // Multi-condition bounds
+        const activeBrands = Array.from(checkboxes).filter(cb => cb.checked).map(cb => cb.parentElement.textContent.trim().toLowerCase());
+        let visibleProducts = [];
+
+        products.forEach(p => {
+            const text = p.textContent.trim().toLowerCase();
+            const priceEl = p.querySelector('.price-current, div[style*="color:#e74c3c"]');
+            const priceText = priceEl ? priceEl.textContent : '';
+            const price = parsePrice(priceText);
+            
+            let show = true;
+
+            // 1. LAYER 2 - BRANDS (Multi-Filter Context)
+            if (activeBrands.length > 0) {
+                const matchesBrand = activeBrands.some(b => text.includes(b));
+                if (!matchesBrand) show = false;
+            }
+
+            // 2. LAYER 1 - CATEGORY (Hierarchical context)
+            if (show && currentCategory) {
+                const c_match = currentCategory.toLowerCase();
+                if (!text.includes(c_match)) show = false;
+            }
+
+            // 3. LAYER 2 - PRICE
+            if (show) {
+                if (price < currentMinPrice || price > currentMaxPrice) show = false;
+            }
+
+            // Execution
+            if (show) {
+                p.style.display = '';
+                visibleProducts.push({ el: p, price: price });
+            } else {
+                p.style.display = 'none';
+            }
+        });
+
+        // 4. LAYER 2 - SORTING OVERLAY
+        if (productsGrid) {
+            if (currentSort === 'asc') {
+                visibleProducts.sort((a, b) => a.price - b.price);
+            } else if (currentSort === 'desc') {
+                visibleProducts.sort((a, b) => b.price - a.price);
+            } else {
+                // Restoration mapping for "Bán chạy / Mới nhất"
+                visibleProducts.sort((a, b) => {
+                    let idxA = parseInt(a.el.getAttribute('data-original-index')) || 0;
+                    let idxB = parseInt(b.el.getAttribute('data-original-index')) || 0;
+                    return idxA - idxB;
+                });
+            }
+            
+            visibleProducts.forEach(vp => productsGrid.appendChild(vp.el));
+        }
+    }
+
+    // ----------------------------------------------------
+    // INTERACTIVITY BINDINGS (Layer architectural separation)
+    // ----------------------------------------------------
+
+    // LAYER 1: Category. Navigating scope. Clears all other Layer 2 variants to narrow focus.
+    categoryLinks.forEach(a => {
+        if(a.href.includes('.html') && !a.href.endsWith('#')) return; // Avoid real linking hijack
+        a.addEventListener('click', e => {
+            e.preventDefault();
+            // Clear Layer 2 
+            checkboxes.forEach(cb => cb.checked = false);
+            priceLinks.forEach(l => { l.style.fontWeight = 'normal'; l.style.color = '#333'; });
+            currentMinPrice = 0; currentMaxPrice = Infinity;
+            sortBtns.forEach(b => {
+                b.classList.remove('active');
+                b.style.color = '#555';
+                b.style.borderBottom = 'none';
+                b.style.fontWeight = 'normal';
+            });
+            currentSort = '';
+
+            // Assign Layer 1 Context
+            categoryLinks.forEach(l => { l.classList.remove('active'); l.style.fontWeight = 'normal'; l.style.color = '#333'; });
+            a.classList.add('active');
+            a.style.fontWeight = '800';
+            a.style.color = '#326e51';
+            let cat = a.textContent.trim();
+            currentCategory = cat.toLowerCase().includes('tất cả') ? '' : cat;
+            
+            runFilters();
+        });
+    });
+
+    // LAYER 2: Price. Excludes other prices, COMBINES with Brands & Categories.
+    priceLinks.forEach(a => {
+        if(a.href.includes('.html') && !a.href.endsWith('#')) return;
+        a.addEventListener('click', e => {
+            e.preventDefault();
+            priceLinks.forEach(l => { l.style.fontWeight = 'normal'; l.style.color = '#333'; });
+            a.style.fontWeight = 'bold';
+            a.style.color = '#e74c3c';
+            let txt = a.textContent.trim().toLowerCase();
+            currentMinPrice = 0; currentMaxPrice = Infinity;
+            if (txt.includes('dưới 100')) currentMaxPrice = 100000;
+            else if (txt.includes('100') && txt.includes('300')) { currentMinPrice = 100000; currentMaxPrice = 300000; }
+            else if (txt.includes('300') && txt.includes('500')) { currentMinPrice = 300000; currentMaxPrice = 500000; }
+            else if (txt.includes('trên 500')) currentMinPrice = 500000;
+            
+            runFilters();
+        });
+    });
+
+    // LAYER 2: Sorting. Excludes other sorts, COMBINES with Brands & Categories.
+    sortBtns.forEach(btn => {
+        if(btn.hasAttribute('onclick')) btn.removeAttribute('onclick');
+        btn.addEventListener('click', e => {
+            e.preventDefault();
+            sortBtns.forEach(b => {
+                b.classList.remove('active');
+                b.style.color = '#555';
+                b.style.borderBottom = 'none';
+                b.style.fontWeight = 'normal';
+            });
+            btn.classList.add('active');
+            if(btn.style.color !== undefined) {
+                btn.style.color = '#e74c3c';
+                btn.style.borderBottom = '2px solid #e74c3c';
+                btn.style.fontWeight = '600';
+            }
+            let txt = btn.textContent.trim().toLowerCase();
+            if (txt.includes('tăng dần') || txt.includes('thấp đến cao')) currentSort = 'asc';
+            else if (txt.includes('giảm dần') || txt.includes('cao đến thấp')) currentSort = 'desc';
+            else currentSort = '';
+            
+            runFilters();
+        });
+    });
+
+    // LAYER 2: Checkboxes. Combines with OTHER Checkboxes! (Multi-filter)
+    checkboxes.forEach(cb => {
+        cb.addEventListener('change', function() {
+            runFilters();
+        });
+    });
+});
+</script>
+
+
+
+
+
+<script>
+document.querySelectorAll('.filter-show-more').forEach(btn => {
+    btn.addEventListener('click', function() {
+        const list = this.previousElementSibling;
+        const hiddens = list.querySelectorAll('.hidden-brand');
+        const isExpanding = this.innerHTML.includes('Xem thêm');
+        
+        hiddens.forEach(el => {
+            el.style.display = isExpanding ? 'block' : 'none';
+        });
+        
+        if (isExpanding) {
+            this.innerHTML = 'Thu gọn <i class="fas fa-angle-up"></i>';
+        } else {
+            this.innerHTML = 'Xem thêm <i class="fas fa-angle-down"></i>';
+        }
+    });
+});
+</script>
+
+
+<!-- LOGIN MODAL -->
+<div class="login-modal-overlay" id="loginModal" style="display:none;">
+    <div class="login-modal-content">
+        <span class="login-modal-close" onclick="closeLoginModal()"><i class="fas fa-times"></i></span>
+        <div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng nhập với</div>
+        <div class="auth-dropdown-social" style="flex-direction:row; gap:15px; margin-bottom:25px;">
+            <button class="social-btn facebook-btn-dd" style="flex:1; justify-content:center; padding:12px;"><i class="fab fa-facebook-f"></i> <span style="font-size:16px;">Facebook</span></button>
+            <button class="social-btn google-btn-dd" style="flex:1; justify-content:center; padding:12px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span style="font-size:16px;">Đăng nhập bằng Google</span></button>
+        </div>
+        <div class="auth-divider" style="margin:20px 0;">
+            <span style="font-size:16px;">Hoặc đăng nhập với HASU Store</span>
+        </div>
+        <div class="login-form-inputs">
+            <input type="text" placeholder="Nhập email hoặc số điện thoại" class="login-input">
+            <input type="password" placeholder="Nhập password" class="login-input">
+            <div class="login-options">
+                <label style="display:flex; align-items:center; gap:8px; font-size:16px; color:#333; cursor:pointer;"><input type="checkbox" style="width:18px;height:18px;"> Nhớ mật khẩu</label>
+                <a href="#" style="color:#466c54; text-decoration:none; font-size:16px;">Quên mật khẩu</a>
+            </div>
+            <button class="btn-hasaki-login" style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px; margin-top:20px;">Đăng nhập</button>
+        </div>
+        <div class="auth-dropdown-footer" style="text-align:left; font-size:16px; margin-top:15px;">
+            Bạn chưa có tài khoản? <a href="#" onclick="event.preventDefault(); openRegisterModal()" style="color:#466c54;">ĐĂNG KÝ NGAY</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- REGISTER MODAL -->
+<div class="login-modal-overlay" id="registerModal" style="display:none;">
+    <div class="login-modal-content" style="max-height: 90vh; overflow-y: auto;">
+        <span class="login-modal-close" onclick="closeRegisterModal()"><i class="fas fa-times"></i></span>
+        <div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng ký tài khoản</div>
+        <div class="login-form-inputs">
+            <input type="text" placeholder="Nhập email hoặc số điện thoại" class="login-input">
+            
+            <div style="display:flex; gap:10px; margin-bottom:20px;">
+                <input type="text" placeholder="Nhập mã captcha" class="login-input" style="margin-bottom:0; flex:1;">
+                <div class="captcha-display" onclick="generateNewCaptcha()" style="background:#466c54; color:#fff; font-family:serif; font-size:24px; font-style:italic; letter-spacing:5px; padding:10px 20px; border-radius:4px; display:flex; align-items:center; justify-content:center; cursor:pointer;" title="Nhấn để lấy mã mới">6 6 2 h</div>
+            </div>
+            
+            <div style="display:flex; gap:10px; margin-bottom:10px;">
+                <input type="text" placeholder="Nhập mã xác thực 6 số" class="login-input" style="margin-bottom:0; flex:1;">
+                <button style="background:#ccc; color:#fff; border:none; padding:0 20px; border-radius:25px; font-size:14px; font-weight:bold; cursor:pointer;">lấy mã</button>
+            </div>
+            <div style="text-align:right; margin-bottom:20px;">
+                <a href="#" style="color:#3b5998; text-decoration:underline; font-size:13px;">Xem hướng dẫn nhận OTP</a>
+            </div>
+            
+            <input type="password" placeholder="Nhập mật khẩu từ 6 - 32 ký tự" class="login-input">
+            <input type="text" placeholder="Họ tên" class="login-input">
+            
+            <div style="display:flex; gap:20px; margin-bottom:20px; font-size:15px; color:#333;">
+                <label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input type="radio" name="gender" value="nam" style="width:18px;height:18px;accent-color:#466c54;"> Nam</label>
+                <label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input type="radio" name="gender" value="nu" checked style="width:18px;height:18px;accent-color:#466c54;"> Nữ</label>
+            </div>
+            
+            <div style="margin-bottom:20px;">
+                <div style="font-size:15px; color:#333; margin-bottom:10px;">Ngày sinh:</div>
+                <div style="display:flex; gap:10px;">
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Năm</option></select>
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Tháng</option></select>
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Ngày</option></select>
+                </div>
+            </div>
+            
+            <div style="display:flex; flex-direction:column; gap:15px; margin-bottom:20px;">
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Tôi đã đọc và đồng ý với <a href="#" style="color:#3b5998;">Điều kiện giao dịch chung</a> và <a href="#" style="color:#3b5998;">Chính sách bảo mật thông tin</a> của Hasaki</span>
+                </label>
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Nhận thông tin khuyến mãi qua e-mail</span>
+                </label>
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Tôi đồng ý với <a href="#" style="color:#3b5998;">Chính sách xử lý dữ liệu cá nhân</a> của Hasaki</span>
+                </label>
+            </div>
+            
+            <button class="btn-hasaki-login" style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px;">Đăng ký</button>
+        </div>
+        
+        <div style="margin-top:20px; padding-top:20px; border-top:1px solid #eee;">
+            <div style="font-size:15px; color:#333; margin-bottom:10px;">Bạn đã có tài khoản? <a href="#" onclick="event.preventDefault(); openLoginModal()" style="color:#466c54; font-weight:bold;">ĐĂNG NHẬP</a></div>
+            <div style="font-size:15px; color:#333; margin-bottom:15px;">Hoặc đăng nhập với:</div>
+            
+            <div class="auth-dropdown-social" style="flex-direction:row; gap:15px;">
+                <button class="social-btn facebook-btn-dd" style="flex:1; justify-content:center; padding:10px;"><i class="fab fa-facebook-f"></i> <span style="font-size:15px;">Facebook</span></button>
+                <button class="social-btn google-btn-dd" style="flex:1; justify-content:center; padding:10px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span style="font-size:15px;">Đăng nhập bằng Google</span></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

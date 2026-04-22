@@ -1,0 +1,45 @@
+function renderKols() {
+            var kl = document.getElementById('kolBodyList');
+            if (!kl) return;
+
+            var fs = (document.getElementById('kFilterSearch') && document.getElementById('kFilterSearch').value.toLowerCase()) || '';
+            var ft = (document.getElementById('kFilterType') && document.getElementById('kFilterType').value) || '';
+            var fp = (document.getElementById('kFilterPlat') && document.getElementById('kFilterPlat').value) || '';
+            var ff = (document.getElementById('kFilterFollower') && document.getElementById('kFilterFollower').value) || '';
+            var ftag = (document.getElementById('kFilterTag') && document.getElementById('kFilterTag').value) || '';
+            var fstat = (document.getElementById('kFilterStatus') && document.getElementById('kFilterStatus').value) || '';
+
+            var filtered = kolData.map(function(k, i) { return {k:k, idx:i}; }).filter(function(item) {
+                var k = item.k;
+                var matchSearch = !fs || (k.name && k.name.toLowerCase().includes(fs)) || (k.id && k.id.toLowerCase().includes(fs));
+                var matchType = !ft || k.type === ft;
+                var matchPlat = !fp || k.platform === fp;
+                var matchTag = !ftag || (k.tags && k.tags.includes(ftag));
+                var matchStat = !fstat || k.status === fstat;
+                
+                var matchFol = true;
+                if (ff) {
+                    var folCount = parseFollowers(k.followers);
+                    if(ff === 'micro') matchFol = folCount < 100000;
+                    else if(ff === 'macro') matchFol = (folCount >= 100000 && folCount <= 1000000);
+                    else if(ff === 'mega') matchFol = folCount > 1000000;
+                }
+                
+                return matchSearch && matchType && matchPlat && matchTag && matchStat && matchFol;
+            });
+
+            if (currentKolSort === 'desc') {
+                filtered.sort(function(a,b) { return (b.k.revenue || 0) - (a.k.revenue || 0); });
+            } else if (currentKolSort === 'asc') {
+                filtered.sort(function(a,b) { return (a.k.revenue || 0) - (b.k.revenue || 0); });
+            }
+
+            kl.innerHTML = filtered.map(function (item) {
+                var k = item.k;
+                var idx = item.idx;
+                var ic = k.platform === 'TikTok' ? 'fab fa-tiktok' : k.platform === 'YouTube' ? 'fab fa-youtube' : k.platform === 'Instagram' ? 'fab fa-instagram' : 'fab fa-facebook';
+                
+                var rb = window.kolRanks || {'Basic':5, 'Silver':8, 'Gold':12, 'Diamond':20};
+                var bg = k.rank==='Diamond'?'#9b59b6':k.rank==='Gold'?'#f1c40f':k.rank==='Silver'?'#bdc3c7':'#95a5a6';
+                var rankBadge = '<span style="background:' + bg + ';color:white;font-size:10px;padding:2px 6px;border-radius:10px;display:inline-block;margin-top:4px;">' + (k.rank||'Basic') + '</span>';
+                var col1 = '<td style="padd

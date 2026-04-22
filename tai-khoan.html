@@ -1,0 +1,1009 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tài Khoản Của Tôi - HASU Store</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', Arial, sans-serif; }
+        body { background-color: #f1f2f6; }
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        .container { max-width: 1200px; margin: 0 auto; width: 100%; }
+        img { max-width: 100%; display: block; }
+    </style>
+    <link rel="stylesheet" href="assets/css/style.css?v=5.1">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    
+        </div>
+    </div>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <h2><i class="fas fa-h-square" style="font-size: 28px; margin-right: 5px;"></i> HASU STORE</h2>
+                    <span class="logo-slogan">Chất lượng thật - Giá trị thật!</span>
+                </a>
+            </div>
+            <div class="search-box">
+                <div class="suggested-keywords">
+                    <a href="tim-kiem.html?q=Bánh+kẹo">Bánh kẹo</a>
+                    <a href="tim-kiem.html?q=Nước+ngọt">Nước ngọt</a>
+                    <a href="tim-kiem.html?q=Gia+vị">Gia vị</a>
+                    <a href="tim-kiem.html?q=Sữa+tươi">Sữa tươi</a>
+                    <a href="tim-kiem.html?q=Nước+giặt">Nước giặt</a>
+                </div>
+                <form action="tim-kiem.html">
+                    <input type="text" placeholder="Tìm sản phẩm, thương hiệu bạn mong muốn...">
+                    <button type="submit"><i class="fas fa-search" style="font-size: 20px;"></i></button>
+                </form>
+            </div>
+                        <div class="header-actions">
+                <div class="action-item has-dropdown" style="text-decoration:none;color:inherit; position:relative; cursor:pointer;">
+                    <a href="javascript:void(0)" onclick="toggleAuthDropdown(event)" style="text-decoration:none;color:inherit; display:flex; align-items:center; gap:8px;">
+                        <div class="icon-circle"><i class="far fa-user"></i></div>
+                        <div class="action-text">
+                            <span>Đăng nhập / Đăng ký</span>
+                            <b>Tài khoản <i class="fas fa-caret-down"></i></b>
+                        </div>
+                    </a>
+                    <div class="auth-dropdown">
+                        <div class="auth-dropdown-header">Đăng nhập với</div>
+                        <div class="auth-dropdown-social">
+                            <button class="social-btn facebook-btn-dd"><i class="fab fa-facebook-f"></i> <span>Facebook</span></button>
+                            <button class="social-btn google-btn-dd"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span>Đăng nhập bằng Google</span></button>
+                        </div>
+                        <div class="auth-divider">
+                            <span>Hoặc đăng nhập với HASU Store</span>
+                        </div>
+                        <button class="btn-hasaki-login" onclick="event.preventDefault(); openLoginModal()" style="border:none; cursor:pointer;">Đăng nhập</button>
+                        <div class="auth-dropdown-footer">
+                            Bạn chưa có tài khoản? <a href="#" onclick="event.preventDefault(); openRegisterModal()">ĐĂNG KÝ NGAY</a>
+                        </div>
+                    </div>
+                </div>
+                <a href="https://hotro.HASU Store/he-thong-cua-hang.html?is_spa=0&is_dermahair=0&district_id=0&province_id=0" target="_blank" class="action-item" style="text-decoration:none;color:inherit;">
+                    <div class="icon-circle"><i class="fas fa-store"></i></div>
+                    <div class="action-text"><span>Hệ thống</span><b>cửa hàng</b></div>
+                </a>
+                <div class="action-item">
+                    <div class="icon-circle"><i class="fas fa-shield-alt"></i></div>
+                    <div class="action-text"><span>Bảo</span><b>hành</b></div>
+                </div>
+                <div class="action-item">
+                    <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                    <div class="action-text"><span>Hỗ trợ</span><b>khách hàng</b></div>
+                </div>
+                <a href="gio-hang.html" class="action-item cart-item" style="text-decoration:none;color:inherit;">
+                    <div class="icon-circle"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></div>
+                </a>
+            </div>
+        </div>
+    </header>
+
+            <!-- NAVIGATION BAR -->
+    <nav class="main-nav">
+        <div class="container nav-container">
+            <div class="nav-left">
+                <ul class="nav-links">
+                    <li class="mega-menu-trigger">
+                        <div class="all-categories"><i class="fas fa-bars" style="font-size:18px;margin-right:5px;"></i> DANH MỤC</div>
+                        <div class="mega-menu-panel">
+                            <div class="mega-sidebar">
+                                <div class="mega-sidebar-item section-label">Sức Khỏe - Làm Đẹp</div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('csdm')">Chăm Sóc Da Mặt <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('td')">Trang Điểm <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('cstdd')">Chăm Sóc Tóc Và Da Đầu <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('csct')">Chăm Sóc Cơ Thể <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('cscn')">Chăm Sóc Cá Nhân <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('nuochoa')">Nước Hoa <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('tpcn')">Thực Phẩm Chức Năng <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('clinic')" style="font-weight:bold;">Hasaki Clinic &amp; Spa <i class="fas fa-chevron-right"></i></div>
+                                <div class="mega-sidebar-item" style="font-weight:bold;">DermaHair</div>
+                            </div>
+                            <div class="mega-submenu active" id="mega-csdm">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Làm Sạch Da</div>
+                                    <a href="#">Tẩy Trang Mặt</a><a href="#">Sữa Rửa Mặt</a>
+                                    <a href="#">Tẩy Tế Bào Chết Da Mặt</a><a href="#">Toner / Nước Cân Bằng Da</a>
+                                    <a href="#" class="bold-link">Đặc Trị</a>
+                                    <a href="#">Serum / Tinh Chất</a>
+                                    <a href="#" class="bold-link">Dưỡng Ẩm</a>
+                                    <a href="#">Kem / Gel / Dầu Dưỡng</a>
+                                </div>
+                                <div class="mega-col">
+                                    <a href="#" class="bold-link">Chống Nắng Da Mặt</a>
+                                    <a href="#" class="bold-link">Dưỡng Mặt</a>
+                                    <a href="#" class="bold-link">Mặt Nạ</a>
+                                    <a href="#" class="bold-link">Vấn Đề Về Da</a>
+                                    <a href="#">Da Dầu / Lỗ Chân Lông To</a>
+                                    <a href="#">Da Khô / Mất Nước</a>
+                                    <a href="#">Da Lão Hóa</a><a href="#">Da Mụn</a>
+                                    <a href="#" class="bold-link">Dụng Cụ / Phụ Kiện CSDA</a>
+                                </div>
+                                <div class="mega-promo-img"><img src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg" alt="Promo"></div>
+                            </div>
+                            <div class="mega-submenu" id="mega-td">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Trang Điểm Mặt</div>
+                                    <a href="#">Kem Lót</a><a href="#">Kem Nền</a>
+                                    <a href="#">Phấn Nước Cushion</a><a href="#">Má Hồng</a>
+                                    <a href="#" class="bold-link">Trang Điểm Mắt</a>
+                                    <a href="#">Kẻ Mắt</a><a href="#">Mascara</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Trang Điểm Môi</div>
+                                    <a href="#">Son Dưỡng Môi</a><a href="#">Son Kem / Tint</a>
+                                    <a href="#">Son Thỏi</a>
+                                    <a href="#" class="bold-link">Dụng Cụ Trang Điểm</a>
+                                </div>
+                                <div class="mega-promo-img"><img src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg" alt="Promo"></div>
+                            </div>
+                            <div class="mega-submenu" id="mega-cstdd">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Dầu Gội Và Dầu Xả</div>
+                                    <a href="#">Dầu Gội</a><a href="#">Dầu Xả</a>
+                                    <a href="#" class="bold-link">Dưỡng Tóc</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Top Thương Hiệu</div>
+                                    <a href="#">Cocoon</a><a href="#">Tsubaki</a><a href="#">OGX</a>
+                                </div>
+                                <div class="mega-promo-img"><img src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg" alt="Promo"></div>
+                            </div>
+                            <div class="mega-submenu" id="mega-csct">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Sản Phẩm Nổi Bật</div>
+                                    <a href="#" class="bold-link">Sữa Tắm</a>
+                                    <a href="#" class="bold-link">Dưỡng Thể</a>
+                                    <a href="#" class="bold-link">Khử Mùi</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Top Thương Hiệu</div>
+                                    <a href="#">Dove</a><a href="#">Vaseline</a><a href="#">Nivea</a>
+                                </div>
+                                <div class="mega-promo-img"><img src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg" alt="Promo"></div>
+                            </div>
+                            <div class="mega-submenu" id="mega-cscn">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Chăm Sóc Cá Nhân</div>
+                                    <a href="#">Băng Vệ Sinh</a><a href="#">Dung Dịch Vệ Sinh</a>
+                                    <a href="#" class="bold-link">Chăm Sóc Răng Miệng</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Sức Khỏe</div>
+                                    <a href="#">Khẩu Trang</a><a href="#">Nước Rửa Tay</a>
+                                </div>
+                                <div class="mega-promo-img"><img src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg" alt="Promo"></div>
+                            </div>
+                            <div class="mega-submenu" id="mega-nuochoa">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Nước Hoa Hàng Hiệu</div>
+                                    <a href="#">Calvin Klein</a><a href="#">Lancôme</a><a href="#">Versace</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Nước Hoa Giá Mềm</div>
+                                    <a href="#">Armaf</a><a href="#">Tommy</a>
+                                </div>
+                                <div class="mega-promo-img"><img src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg" alt="Promo"></div>
+                            </div>
+                            <div class="mega-submenu" id="mega-tpcn">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Hỗ Trợ Làm Đẹp</div>
+                                    <a href="#">Làm Đẹp Da</a><a href="#">Làm Đẹp Tóc</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Top Thương Hiệu</div>
+                                    <a href="#">DHC</a><a href="#">Rohto</a><a href="#">Blackmores</a>
+                                </div>
+                                <div class="mega-promo-img"><img src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg" alt="Promo"></div>
+                            </div>
+                            <div class="mega-submenu" id="mega-clinic">
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Dịch Vụ Phòng Khám</div>
+                                    <a href="#">Điều Trị Mụn</a><a href="#">Trị Nám/Tàn Nhang</a>
+                                    <a href="#">Nâng cơ - Xóa nhăn</a>
+                                </div>
+                                <div class="mega-col">
+                                    <div class="mega-col-title">Chăm Sóc & Thư Giãn</div>
+                                    <a href="#">Chăm Sóc Da Mặt</a><a href="#">Thư Giãn Toàn Thân</a>
+                                </div>
+                                <div class="mega-promo-img"><img src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg" alt="Promo Clinic"></div>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="nav-separator">|</li>
+                    <li><a href="hasaki_deals.html">HASU DEALS</a></li>
+                    <li><a href="hot_deals.html">HOT DEALS</a></li>
+                    <li><a href="thuong-hieu.html">THƯƠNG HIỆU</a></li>
+                    <li><a href="hang-moi-ve.html">HÀNG MỚI VỀ</a></li>
+                    <li><a href="ban-chay.html">BÁN CHẠY</a></li>
+                    <li><a href="clinic-spa.html">CLINIC &amp; SPA</a></li>
+                    <li><a href="dermahair.html">DERMAHAIR</a></li>
+                </ul>
+            </div>
+            <div class="nav-right">
+                <a href="#" class="app-download-link">Tải ứng dụng</a> |
+                <a href="#" class="location-picker"><i class="fas fa-map-marker-alt"></i> Chọn khu vực của bạn</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ACCOUNT PAGE MAIN CONTENT -->
+    <main class="account-page">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Trang chủ</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Tài Khoản Của Tôi</span>
+            </div>
+
+            <div class="account-layout">
+                <!-- Left Sidebar -->
+                <aside class="account-sidebar">
+                    <div class="account-user-info">
+                        <div class="account-avatar">
+                            <img src="https://placehold.co/80x80/326e51/white?text=NTA" alt="Avatar">
+                            <button class="avatar-edit"><i class="fas fa-camera"></i></button>
+                        </div>
+                        <div class="account-user-name">Nguyễn Thị A</div>
+                        <div class="account-user-phone">0901 234 567</div>
+                        <div class="account-membership">
+                            <span class="membership-badge gold"><i class="fas fa-crown"></i> Thành Viên Gold</span>
+                            <div class="membership-points"><b>12.450</b> HSK Points</div>
+                        </div>
+                    </div>
+
+                    <nav class="account-nav">
+                        <a href="#" class="account-nav-item active" onclick="switchAccountTab('orders', this)">
+                            <i class="fas fa-clipboard-list"></i> Đơn Hàng Của Tôi
+                        </a>
+                        <a href="#" class="account-nav-item" onclick="switchAccountTab('wishlist', this)">
+                            <i class="fas fa-heart"></i> Sản Phẩm Yêu Thích
+                        </a>
+                        <a href="#" class="account-nav-item" onclick="switchAccountTab('points', this)">
+                            <i class="fas fa-star"></i> Điểm Thưởng
+                        </a>
+                        <a href="#" class="account-nav-item" onclick="switchAccountTab('vouchers', this)">
+                            <i class="fas fa-tags"></i> Voucher / Mã Giảm Giá
+                        </a>
+                        <a href="#" class="account-nav-item" onclick="switchAccountTab('addresses', this)">
+                            <i class="fas fa-map-marker-alt"></i> Địa Chỉ Giao Hàng
+                        </a>
+                        <a href="#" class="account-nav-item" onclick="switchAccountTab('profile', this)">
+                            <i class="fas fa-user-edit"></i> Thông Tin Tài Khoản
+                        </a>
+                        <a href="#" class="account-nav-item" onclick="switchAccountTab('reviews', this)">
+                            <i class="fas fa-star-half-alt"></i> Đánh Giá Của Tôi
+                        </a>
+                        <a href="#" class="account-nav-item" onclick="switchAccountTab('clinic', this)">
+                            <i class="fas fa-spa"></i> Lịch Hẹn Clinic
+                        </a>
+                        <a href="dang-nhap.html" class="account-nav-item logout">
+                            <i class="fas fa-sign-out-alt"></i> Đăng Xuất
+                        </a>
+                    </nav>
+                </aside>
+
+                <!-- Right Content -->
+                <div class="account-content">
+                    <!-- ORDERS TAB -->
+                    <div class="account-tab active" id="tab-orders">
+                        <h2 class="account-tab-title">Đơn Hàng Của Tôi</h2>
+                        <div class="order-filter-tabs">
+                            <button class="order-filter-tab active">Tất cả</button>
+                            <button class="order-filter-tab">Chờ xác nhận</button>
+                            <button class="order-filter-tab">Đang giao</button>
+                            <button class="order-filter-tab">Đã giao</button>
+                            <button class="order-filter-tab">Đã hủy</button>
+                        </div>
+
+                        <!-- Order Item 1 -->
+                        <div class="order-card">
+                            <div class="order-card-header">
+                                <div class="order-id">#HSK2026040700001</div>
+                                <div class="order-status delivered">Đã giao hàng</div>
+                            </div>
+                            <div class="order-card-items">
+                                <div class="order-product-item">
+                                    <img src="https://media.hcdn.vn/catalog/product/s/e/serum-chong-lao-hoa-va-duong-sang-da-obagi-clinical-vitamin-c-serum-_1_.jpg" alt="Obagi">
+                                    <div class="order-product-info">
+                                        <div class="order-product-name">Serum Chống Lão Hóa Obagi Clinical Vitamin C Serum 20% 30ml</div>
+                                        <div class="order-product-qty">x1 - 765.000 đ</div>
+                                    </div>
+                                </div>
+                                <div class="order-product-item">
+                                    <img src="https://media.hcdn.vn/catalog/product/n/u/nuoc-tay-trang-bioderma-sensibio-h2o-diu-nhe-cho-da-nhay-cam-500ml.jpg" alt="Bioderma">
+                                    <div class="order-product-info">
+                                        <div class="order-product-name">Nước Tẩy Trang Bioderma Sensibio H2O 500ml</div>
+                                        <div class="order-product-qty">x2 - 672.000 đ</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="order-card-footer">
+                                <div class="order-date"><i class="fas fa-calendar"></i> 07/04/2026</div>
+                                <div class="order-total">Tổng: <b>1.562.000 đ</b></div>
+                                <div class="order-actions">
+                                    <button class="order-btn-secondary">Xem chi tiết</button>
+                                    <button class="order-btn-primary">Mua lại</button>
+                                    <button class="order-btn-review">Đánh giá</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Order Item 2 -->
+                        <div class="order-card">
+                            <div class="order-card-header">
+                                <div class="order-id">#HSK2026033100002</div>
+                                <div class="order-status delivered">Đã giao hàng</div>
+                            </div>
+                            <div class="order-card-items">
+                                <div class="order-product-item">
+                                    <img src="https://media.hcdn.vn/catalog/product/s/u/sua-rua-mat-cerave-hydrating-facial-cleanser-cho-da-thuong-va-da-kho-88ml.jpg" alt="CeraVe">
+                                    <div class="order-product-info">
+                                        <div class="order-product-name">Sữa Rửa Mặt CeraVe Hydrating Facial Cleanser 88ml</div>
+                                        <div class="order-product-qty">x1 - 125.000 đ</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="order-card-footer">
+                                <div class="order-date"><i class="fas fa-calendar"></i> 31/03/2026</div>
+                                <div class="order-total">Tổng: <b>125.000 đ</b></div>
+                                <div class="order-actions">
+                                    <button class="order-btn-secondary">Xem chi tiết</button>
+                                    <button class="order-btn-primary">Mua lại</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Order Item 3 -->
+                        <div class="order-card">
+                            <div class="order-card-header">
+                                <div class="order-id">#HSK2026032500003</div>
+                                <div class="order-status shipping">Đang giao hàng</div>
+                            </div>
+                            <div class="order-card-items">
+                                <div class="order-product-item">
+                                    <img src="https://media.hcdn.vn/catalog/product/k/e/kem-chong-nang-la-roche-posay-anthelios-xl-spf-50-ket-hop-duong-am-50ml.jpg" alt="LRP">
+                                    <div class="order-product-info">
+                                        <div class="order-product-name">Kem Chống Nắng La Roche-Posay Anthelios XL SPF 50+ 50ml</div>
+                                        <div class="order-product-qty">x1 - 345.000 đ</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="order-card-footer">
+                                <div class="order-date"><i class="fas fa-calendar"></i> 25/03/2026</div>
+                                <div class="order-total">Tổng: <b>345.000 đ</b></div>
+                                <div class="order-actions">
+                                    <button class="order-btn-secondary">Theo dõi đơn hàng</button>
+                                    <button class="order-btn-cancel">Hủy đơn</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- WISHLIST TAB -->
+                    <div class="account-tab" id="tab-wishlist">
+                        <h2 class="account-tab-title">Sản Phẩm Yêu Thích</h2>
+                        <div class="products-grid">
+                            <a href="san-pham.html" class="product-card-link">
+                                <div class="product-card">
+                                    <div class="product-card-img">
+                                        <img src="https://media.hcdn.vn/catalog/product/s/e/serum-chong-lao-hoa-va-duong-sang-da-obagi-clinical-vitamin-c-serum-_1_.jpg" alt="Obagi">
+                                        <span class="product-badge-discount">-35%</span>
+                                        <button class="product-quick-add" style="position:absolute;bottom:8px;right:8px;background:#326e51;color:white;border:none;border-radius:50%;width:32px;height:32px;cursor:pointer;"><i class="fas fa-cart-plus"></i></button>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-card-brand">Obagi</div>
+                                        <div class="product-card-name">Serum Obagi Clinical Vitamin C 20% 30ml</div>
+                                        <div class="product-card-price"><span class="price-current">765.000 đ</span><span class="price-old">1.175.000 đ</span></div>
+                                    </div>
+                                </div>
+                            </a>
+                            <a href="san-pham.html" class="product-card-link">
+                                <div class="product-card">
+                                    <div class="product-card-img">
+                                        <img src="https://media.hcdn.vn/catalog/product/s/u/sua-chong-nang-anessa-perfect-uv-sunscreen-skincare-milk-spf50-pa-60g.jpg" alt="Anessa">
+                                        <span class="product-badge-discount">-41%</span>
+                                    </div>
+                                    <div class="product-card-body">
+                                        <div class="product-card-brand">Anessa</div>
+                                        <div class="product-card-name">Sữa Chống Nắng Anessa Perfect UV SPF50 PA++++ 60g</div>
+                                        <div class="product-card-price"><span class="price-current">417.000 đ</span><span class="price-old">702.000 đ</span></div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- POINTS TAB -->
+                    <div class="account-tab" id="tab-points">
+                        <h2 class="account-tab-title">Điểm Thưởng HSK Points</h2>
+                        <div class="points-overview">
+                            <div class="points-card">
+                                <div class="points-big"><i class="fas fa-star" style="color:#f58220;"></i> 12.450</div>
+                                <div class="points-label">HSK Points hiện có</div>
+                            </div>
+                            <div class="points-card">
+                                <div class="points-big" style="color:#326e51;">3.200</div>
+                                <div class="points-label">Points đã dùng</div>
+                            </div>
+                            <div class="points-card">
+                                <div class="points-big" style="color:#f58220;">15.650</div>
+                                <div class="points-label">Tổng points đã tích lũy</div>
+                            </div>
+                        </div>
+                        <div class="membership-progress">
+                            <div class="membership-title">Hạng Thành Viên: <span class="membership-badge gold"><i class="fas fa-crown"></i> Gold</span></div>
+                            <div style="margin:10px 0;font-size:13px;color:#666;">Còn <b>7.550 points</b> để đạt hạng Platinum</div>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar-fill" style="width:62%;"></div>
+                            </div>
+                            <div style="display:flex;justify-content:space-between;font-size:12px;color:#666;margin-top:5px;">
+                                <span>Gold (10.000 pts)</span>
+                                <span>Platinum (20.000 pts)</span>
+                            </div>
+                        </div>
+                        <h3 style="margin:20px 0 10px;font-size:15px;">Lịch Sử Điểm Thưởng</h3>
+                        <table class="points-history-table">
+                            <thead><tr><th>Ngày</th><th>Nội dung</th><th>Điểm</th><th>Số dư</th></tr></thead>
+                            <tbody>
+                                <tr><td>07/04/2026</td><td>Đơn hàng #HSK2026040700001</td><td class="pts-earn">+1.562</td><td>12.450</td></tr>
+                                <tr><td>31/03/2026</td><td>Đơn hàng #HSK2026033100002</td><td class="pts-earn">+125</td><td>10.888</td></tr>
+                                <tr><td>25/03/2026</td><td>Sử dụng điểm giảm giá</td><td class="pts-use">-500</td><td>10.763</td></tr>
+                                <tr><td>20/03/2026</td><td>Đơn hàng #HSK2026032000001</td><td class="pts-earn">+845</td><td>11.263</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <!-- VOUCHERS TAB -->
+                    <div class="account-tab" id="tab-vouchers">
+                        <h2 class="account-tab-title">Voucher & Mã Giảm Giá</h2>
+                        <div class="voucher-list">
+                            <div class="voucher-card">
+                                <div class="voucher-left">
+                                    <div class="voucher-brand">HASAKI</div>
+                                    <div class="voucher-discount">Giảm 10%</div>
+                                    <div class="voucher-min">Đơn tối thiểu 500.000đ</div>
+                                </div>
+                                <div class="voucher-right">
+                                    <div class="voucher-code">HASAKIAPP</div>
+                                    <div class="voucher-expire">HSD: 30/04/2026</div>
+                                    <button class="voucher-use-btn">Dùng ngay</button>
+                                </div>
+                            </div>
+                            <div class="voucher-card">
+                                <div class="voucher-left">
+                                    <div class="voucher-brand">FREESHIP</div>
+                                    <div class="voucher-discount">Miễn phí giao hàng</div>
+                                    <div class="voucher-min">Mọi đơn hàng</div>
+                                </div>
+                                <div class="voucher-right">
+                                    <div class="voucher-code">FREESHIP</div>
+                                    <div class="voucher-expire">HSD: 15/04/2026</div>
+                                    <button class="voucher-use-btn">Dùng ngay</button>
+                                </div>
+                            </div>
+                            <div class="voucher-card">
+                                <div class="voucher-left">
+                                    <div class="voucher-brand">GIỮA THÁNG</div>
+                                    <div class="voucher-discount">Giảm 50.000đ</div>
+                                    <div class="voucher-min">Đơn tối thiểu 300.000đ</div>
+                                </div>
+                                <div class="voucher-right">
+                                    <div class="voucher-code">SALE4</div>
+                                    <div class="voucher-expire">HSD: 20/04/2026</div>
+                                    <button class="voucher-use-btn">Dùng ngay</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ADDRESSES TAB -->
+                    <div class="account-tab" id="tab-addresses">
+                        <h2 class="account-tab-title">Địa Chỉ Giao Hàng</h2>
+                        <button class="add-address-btn"><i class="fas fa-plus"></i> Thêm địa chỉ mới</button>
+                        <div class="address-list">
+                            <div class="address-card default">
+                                <div class="address-badge">Mặc định</div>
+                                <div class="address-name"><b>Nguyễn Thị A</b> | 0901 234 567</div>
+                                <div class="address-detail">123 Nguyễn Văn Bảo, Phường 4, Quận Gò Vấp, TP. Hồ Chí Minh</div>
+                                <div class="address-actions">
+                                    <button class="address-btn-edit">Sửa</button>
+                                    <button class="address-btn-delete">Xóa</button>
+                                </div>
+                            </div>
+                            <div class="address-card">
+                                <div class="address-name"><b>Nguyễn Thị A</b> | 0901 234 567</div>
+                                <div class="address-detail">456 Lê Văn Việt, Phường Hiệp Phú, TP. Thủ Đức, TP. Hồ Chí Minh</div>
+                                <div class="address-actions">
+                                    <button class="address-btn-edit">Sửa</button>
+                                    <button class="address-btn-delete">Xóa</button>
+                                    <button class="address-btn-default">Đặt làm mặc định</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- PROFILE TAB -->
+                    <div class="account-tab" id="tab-profile">
+                        <h2 class="account-tab-title">Thông Tin Tài Khoản</h2>
+                        <form class="profile-form">
+                            <div class="profile-avatar-section">
+                                <img src="https://placehold.co/100x100/326e51/white?text=NTA" alt="Avatar" style="border-radius:50%;width:100px;height:100px;">
+                                <button type="button" class="avatar-upload-btn"><i class="fas fa-camera"></i> Thay ảnh</button>
+                            </div>
+                            <div class="form-row-2">
+                                <div class="form-group">
+                                    <label>Họ và tên</label>
+                                    <input type="text" value="Nguyễn Thị A">
+                                </div>
+                                <div class="form-group">
+                                    <label>Số điện thoại</label>
+                                    <input type="tel" value="0901 234 567" readonly>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Email</label>
+                                <input type="email" value="nguyenthia@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label>Giới tính</label>
+                                <div class="form-gender">
+                                    <label class="gender-option"><input type="radio" name="gender" value="female" checked> Nữ</label>
+                                    <label class="gender-option"><input type="radio" name="gender" value="male"> Nam</label>
+                                    <label class="gender-option"><input type="radio" name="gender" value="other"> Không xác định</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Ngày sinh</label>
+                                <div class="form-dob">
+                                    <select><option>15</option></select>
+                                    <select><option>3</option></select>
+                                    <select><option>1995</option></select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label>Đổi mật khẩu</label>
+                                <input type="password" placeholder="Mật khẩu hiện tại">
+                                <input type="password" placeholder="Mật khẩu mới" style="margin-top:8px;">
+                                <input type="password" placeholder="Xác nhận mật khẩu mới" style="margin-top:8px;">
+                            </div>
+                            <button type="submit" class="auth-submit-btn" style="max-width:200px;">Lưu thay đổi</button>
+                        </form>
+                    </div>
+
+                    <!-- REVIEWS TAB -->
+                    <div class="account-tab" id="tab-reviews">
+                        <h2 class="account-tab-title">Đánh Giá Của Tôi</h2>
+                        <div class="my-reviews">
+                            <div class="my-review-item">
+                                <img src="https://media.hcdn.vn/catalog/product/s/e/serum-chong-lao-hoa-va-duong-sang-da-obagi-clinical-vitamin-c-serum-_1_.jpg" alt="Obagi">
+                                <div class="my-review-content">
+                                    <div class="my-review-product">Serum Obagi Clinical Vitamin C 20%</div>
+                                    <div class="my-review-stars">★★★★★</div>
+                                    <p class="my-review-text">Serum rất tốt, dùng được 3 tuần thấy da sáng hơn hẳn. Hàng chính hãng mua tại Hasaki!</p>
+                                    <div class="my-review-date">07/04/2026</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- CLINIC TAB -->
+                    <div class="account-tab" id="tab-clinic">
+                        <h2 class="account-tab-title">Lịch Hẹn Clinic & SPA</h2>
+                        <a href="clinic-spa.html" class="book-clinic-btn"><i class="fas fa-plus"></i> Đặt lịch hẹn mới</a>
+                        <div class="clinic-appointments">
+                            <div class="clinic-appt-card upcoming">
+                                <div class="clinic-appt-status upcoming">Sắp tới</div>
+                                <div class="clinic-appt-info">
+                                    <div class="clinic-appt-service"><b>Điều Trị Mụn Bằng IPL (Cơ Bản)</b></div>
+                                    <div class="clinic-appt-detail"><i class="fas fa-calendar"></i> 15/04/2026 lúc 14:00</div>
+                                    <div class="clinic-appt-detail"><i class="fas fa-map-marker-alt"></i> Hasaki Clinic - 71 Hoàng Hoa Thám, Tân Bình</div>
+                                    <div class="clinic-appt-detail"><i class="fas fa-clock"></i> 40 phút</div>
+                                </div>
+                                <div class="clinic-appt-actions">
+                                    <button class="order-btn-secondary">Xem chi tiết</button>
+                                    <button class="order-btn-cancel">Hủy lịch</button>
+                                </div>
+                            </div>
+                            <div class="clinic-appt-card done">
+                                <div class="clinic-appt-status done">Đã hoàn thành</div>
+                                <div class="clinic-appt-info">
+                                    <div class="clinic-appt-service"><b>Combo Lấy Mụn + Mặt Nạ Kháng Khuẩn</b></div>
+                                    <div class="clinic-appt-detail"><i class="fas fa-calendar"></i> 20/03/2026 lúc 10:30</div>
+                                    <div class="clinic-appt-detail"><i class="fas fa-map-marker-alt"></i> Hasaki Clinic - 71 Hoàng Hoa Thám, Tân Bình</div>
+                                </div>
+                                <div class="clinic-appt-actions">
+                                    <button class="order-btn-review">Đánh giá dịch vụ</button>
+                                    <button class="order-btn-primary">Đặt lại</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+        <!-- FOOTER -->
+        <footer class="main-footer section-margin">
+            <div class="footer-top">
+                <div class="container footer-features">
+                    <div class="feature-item">
+                        <i class="fas fa-box-open"></i>
+                        <span>Thanh toán khi nhận hàng</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Giao nhanh miễn phí 2H</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>30 ngày đổi trả miễn phí</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="far fa-check-circle"></i>
+                        <span>Thương hiệu uy tín toàn cầu</span>
+                    </div>
+                    <div class="contact-hotline">
+                        <div>
+                            <i class="fas fa-question-circle"></i> HOTLINE CSKH
+                            <div class="badge">1800 6324</div>
+                        </div>
+                        <div>
+                            <i class="fas fa-map-marker-alt"></i> TÌM CHI NHÁNH
+                            <div class="badge">Hệ thống Hasaki</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="container footer-grid">
+                    <div class="footer-col">
+                        <h4>HỖ TRỢ KHÁCH HÀNG</h4>
+                        <p class="hotline-text">Hotline: <span style="color:#f58220;font-weight:800;">1800 6324</span></p>
+                        <p class="sub-text">(miễn phí , 08-22h kể cả T7, CN)</p>
+                        <ul>
+                            <li><a href="#">Các câu hỏi thường gặp</a></li>
+                            <li><a href="#">Gửi yêu cầu hỗ trợ</a></li>
+                            <li><a href="#">Hướng dẫn đặt hàng</a></li>
+                            <li><a href="#">Phương thức vận chuyển</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>VỀ HASU STORE</h4>
+                        <ul>
+                            <li><a href="#">Giới thiệu HASU Store</a></li>
+                            <li><a href="#">Chính sách bảo mật</a></li>
+                            <li><a href="#">Điều khoản sử dụng</a></li>
+                            <li><a href="cam-nang.html">Hasaki cẩm nang</a></li>
+                            <li><a href="#">Tuyển dụng</a></li>
+                            <li><a href="#">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>HỢP TÁC &amp; LIÊN KẾT</h4>
+                        <ul>
+                            <li><a href="clinic-spa.html">Hasaki Clinic</a></li>
+                            <li><a href="dermahair.html">DermaHair</a></li>
+                        </ul>
+                        <div style="margin-top:14px;">
+                            <a href="#" style="color:white;"><i class="fab fa-facebook" style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-tiktok" style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-instagram" style="font-size:22px;margin-right:10px;"></i></a>
+                        </div>
+                        <h4 style="margin-top:18px;">THANH TOÁN</h4>
+                        <div style="display:flex;gap:8px;margin-top:8px;align-items:center;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/48px-Mastercard-logo.svg.png" alt="Mastercard" style="height:28px;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/VISA_logo.svg/64px-VISA_logo.svg.png" alt="Visa" style="height:22px;background:#1a1f71;padding:2px 6px;border-radius:4px;">
+                            <span style="background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:4px 8px;border-radius:4px;">ATM</span>
+                        </div>
+                    </div>
+                    <div class="footer-col app-col">
+                        <h4>CẬP NHẬT THÔNG TIN KHUYẾN MÃI</h4>
+                        <div style="display:flex;gap:6px;margin-bottom:14px;">
+                            <input type="email" placeholder="Email của bạn" style="flex:1;padding:9px 12px;border:1px solid #4a7c62;border-radius:6px;background:rgba(255,255,255,0.1);color:white;font-size:13px;">
+                            <button style="padding:9px 16px;background:#f58220;color:white;border:none;border-radius:6px;font-weight:700;cursor:pointer;font-size:13px;">Đăng ký</button>
+                        </div>
+                        <div style="display:flex;gap:12px;align-items:center;">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://HASU Store" alt="QR Code" style="width:70px;height:70px;border-radius:8px;">
+                            <div style="display:flex;flex-direction:column;gap:8px;">
+                                <a href="#" style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-apple" style="font-size:18px;"></i>
+                                    <div><div style="font-size:9px;opacity:0.8;">Download on the</div><div style="font-weight:700;">App Store</div></div>
+                                </a>
+                                <a href="#" style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-google-play" style="font-size:16px;color:#34a853;"></i>
+                                    <div><div style="font-size:9px;opacity:0.8;">Get it on</div><div style="font-weight:700;">Google play</div></div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container footer-partners">
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-spa" style="font-size:20px;"></i> HASU MART</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-leaf" style="font-size:20px;"></i> HASU FRESH</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i class="fas fa-sync-alt" style="font-size:20px;"></i> HASU EXPRESS</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;"><i class="fas fa-gem" style="font-size:20px;"></i> HASU Plus</span>
+                </div>
+            </div>
+        </footer>
+
+        <section class="seo-footer">
+            <div class="container seo-footer-container">
+                <div class="seo-left">
+                    <h4>HASU STORE - BÁCH HOÁ TIỆN LỢI - GIÁ TRỊ THẬT</h4>
+                    <p><strong>HASU Store</strong> là hệ thống siêu thị bách hoá tiện lợi chuyên cung cấp các sản phẩm tiêu dùng hàng ngày chính hãng với giá cả phải chăng. Chúng tôi phân phối đa dạng các mặt hàng từ thực phẩm, đồ uống, gia vị, bánh kẹo, đến sản phẩm chăm sóc cá nhân và gia đình.</p>
+                    <p>Với phương châm "Chất lượng thật - Giá trị thật", <strong>HASU Store</strong> luôn nỗ lực không ngừng nhằm mang đến cho khách hàng những sản phẩm chất lượng nhất. Toàn bộ sản phẩm tại cửa hàng đều được cam kết 100% chính hãng, đảm bảo nguồn gốc xuất xứ rõ ràng.</p>
+                    <p>Danh mục sản phẩm phong phú bao gồm: Bánh kẹo & Snack, Đồ uống & Giải khát, Dầu ăn & Gia vị, Gạo & Thực phẩm khô, Sữa & Sản phẩm từ sữa, Thực phẩm đông mát, Chăm sóc cá nhân, Chăm sóc nhà cửa, và Nhà cửa & Đời sống.</p>
+                    <p><strong>HASU Store</strong> sở hữu đa dạng các mặt hàng từ cao cấp đến bình dân, đáp ứng mọi nhu cầu mua sắm hàng ngày của gia đình Việt.</p>
+                </div>
+                <div class="seo-right">
+                    <div class="seo-cert box-margin-bottom">
+                        <h4>Được chứng nhận</h4>
+                        <img src="https://placehold.co/150x50/white/blue?text=Da+Thong+Bao+BCT" alt="Bộ Công Thương" style="border:1px solid #ddd;border-radius:4px;">
+                    </div>
+                    <div class="seo-company-info box-margin-bottom">
+                        <p><strong>Bản quyền © 2024 HASU Store</strong><br>Công Ty HASU STORE</p>
+                        <p class="mt-10">Giấy chứng nhận Đăng ký Kinh doanh số 0313612829 do Sở Kế hoạch và Đầu tư Thành phố Hồ Chí Minh cấp ngày 13/01/2016</p>
+                        <p class="mt-10">Trụ sở: 71 Hoàng Hoa Thám, Phường Tân Bình,<br>Thành phố Hồ Chí Minh</p>
+                    </div>
+                    <div class="seo-tags-block">
+                        <h4>TOP TÌM KIẾM</h4>
+                        <div class="tag-cloud">
+                            <a href="#">Kem Chống Nắng</a><a href="#">Nước Tẩy Trang</a>
+                            <a href="#">Kem Dưỡng Ẩm</a><a href="#">Sữa Rửa Mặt</a>
+                            <a href="#">Bông Tẩy Trang</a><a href="#">Mặt Nạ</a>
+                            <a href="#">LOREAL</a><a href="#">LA ROCHE POSAY</a>
+                            <a href="#">Son</a><a href="#">Obagi</a>
+                            <a href="#">VASELINE</a><a href="#">Carslan</a>
+                            <a href="#">cerave</a><a href="#">olay</a><a href="#">toner klairs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="background:#f0f0f0;padding:30px 0;border-top:1px solid #ddd;">
+            <div class="container">
+                <h4 style="font-size:15px;font-weight:800;color:#326e51;margin-bottom:20px;text-transform:uppercase;">DANH MỤC SẢN PHẨM</h4>
+                <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px;font-size:13px;color:#555;">
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Bánh, Kẹo & Snack</div><div><a href="banh-keo-snack.html" style="color:#555;">Đồ ăn vặt</a> | <a href="banh-keo-snack.html" style="color:#555;">Bánh tươi</a> | <a href="banh-keo-snack.html" style="color:#555;">Kẹo</a> | <a href="banh-keo-snack.html" style="color:#555;">Snack</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Đồ Uống & Giải Khát</div><div><a href="do-uong-giai-khat.html" style="color:#555;">Nước ngọt</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Nước ép</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Trà & Cà phê</a> | <a href="do-uong-giai-khat.html" style="color:#555;">Bia & Rượu</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Dầu Ăn, Nước Chấm & Gia Vị</div><div><a href="gia-vi-do-kho.html" style="color:#555;">Dầu ăn</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Nước mắm</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Gia vị</a> | <a href="gia-vi-do-kho.html" style="color:#555;">Nước tương</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Gạo, Bột & Thực Phẩm Khô</div><div><a href="gao-bot-thuc-pham.html" style="color:#555;">Gạo các loại</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Mì ăn liền</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Lạp xưởng</a> | <a href="gao-bot-thuc-pham.html" style="color:#555;">Bún miến</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Sữa & Sản Phẩm Từ Sữa</div><div><a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa tươi</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa chua</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Sữa đặc</a> | <a href="sua-san-pham-tu-sua.html" style="color:#555;">Phô mai</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Thực Phẩm Đông Mát</div><div><a href="thuc-pham-dong-mat.html" style="color:#555;">Kem</a> | <a href="thuc-pham-dong-mat.html" style="color:#555;">Đông lạnh</a> | <a href="thuc-pham-dong-mat.html" style="color:#555;">Thịt nguội</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Cá Nhân</div><div><a href="cham-soc-ca-nhan.html" style="color:#555;">Sữa tắm</a> | <a href="cham-soc-ca-nhan.html" style="color:#555;">Dầu gội</a> | <a href="cham-soc-ca-nhan.html" style="color:#555;">Chăm sóc răng miệng</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Nhà Cửa</div><div><a href="cham-soc-gia-dinh.html" style="color:#555;">Nước giặt</a> | <a href="cham-soc-gia-dinh.html" style="color:#555;">Nước rửa chén</a> | <a href="cham-soc-gia-dinh.html" style="color:#555;">Nước lau sàn</a></div></div>
+                    <div><div style="font-weight:800;color:#333;margin-bottom:8px;">Nhà Cửa & Đời Sống</div><div><a href="nha-cua-doi-song.html" style="color:#555;">Giấy vệ sinh</a> | <a href="nha-cua-doi-song.html" style="color:#555;">Khăn ướt</a> | <a href="nha-cua-doi-song.html" style="color:#555;">Đồ dùng gia đình</a></div></div>
+                </div>
+            </div>
+        </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js?v=5.1"></script>
+
+<!-- LOGIN MODAL -->
+<div class="login-modal-overlay" id="loginModal" style="display:none;">
+    <div class="login-modal-content">
+        <span class="login-modal-close" onclick="closeLoginModal()"><i class="fas fa-times"></i></span>
+        <div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng nhập với</div>
+        <div class="auth-dropdown-social" style="flex-direction:row; gap:15px; margin-bottom:25px;">
+            <button class="social-btn facebook-btn-dd" style="flex:1; justify-content:center; padding:12px;"><i class="fab fa-facebook-f"></i> <span style="font-size:16px;">Facebook</span></button>
+            <button class="social-btn google-btn-dd" style="flex:1; justify-content:center; padding:12px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span style="font-size:16px;">Đăng nhập bằng Google</span></button>
+        </div>
+        <div class="auth-divider" style="margin:20px 0;">
+            <span style="font-size:16px;">Hoặc đăng nhập với HASU Store</span>
+        </div>
+        <div class="login-form-inputs">
+            <input type="text" placeholder="Nhập email hoặc số điện thoại" class="login-input">
+            <input type="password" placeholder="Nhập password" class="login-input">
+            <div class="login-options">
+                <label style="display:flex; align-items:center; gap:8px; font-size:16px; color:#333; cursor:pointer;"><input type="checkbox" style="width:18px;height:18px;"> Nhớ mật khẩu</label>
+                <a href="#" style="color:#466c54; text-decoration:none; font-size:16px;">Quên mật khẩu</a>
+            </div>
+            <button class="btn-hasaki-login" style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px; margin-top:20px;">Đăng nhập</button>
+        </div>
+        <div class="auth-dropdown-footer" style="text-align:left; font-size:16px; margin-top:15px;">
+            Bạn chưa có tài khoản? <a href="#" onclick="event.preventDefault(); openRegisterModal()" style="color:#466c54;">ĐĂNG KÝ NGAY</a>
+        </div>
+    </div>
+</div>
+
+
+<!-- REGISTER MODAL -->
+<div class="login-modal-overlay" id="registerModal" style="display:none;">
+    <div class="login-modal-content" style="max-height: 90vh; overflow-y: auto;">
+        <span class="login-modal-close" onclick="closeRegisterModal()"><i class="fas fa-times"></i></span>
+        <div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng ký tài khoản</div>
+        <div class="login-form-inputs">
+            <input type="text" placeholder="Nhập email hoặc số điện thoại" class="login-input">
+            
+            <div style="display:flex; gap:10px; margin-bottom:20px;">
+                <input type="text" placeholder="Nhập mã captcha" class="login-input" style="margin-bottom:0; flex:1;">
+                <div class="captcha-display" onclick="generateNewCaptcha()" style="background:#466c54; color:#fff; font-family:serif; font-size:24px; font-style:italic; letter-spacing:5px; padding:10px 20px; border-radius:4px; display:flex; align-items:center; justify-content:center; cursor:pointer;" title="Nhấn để lấy mã mới">6 6 2 h</div>
+            </div>
+            
+            <div style="display:flex; gap:10px; margin-bottom:10px;">
+                <input type="text" placeholder="Nhập mã xác thực 6 số" class="login-input" style="margin-bottom:0; flex:1;">
+                <button style="background:#ccc; color:#fff; border:none; padding:0 20px; border-radius:25px; font-size:14px; font-weight:bold; cursor:pointer;">lấy mã</button>
+            </div>
+            <div style="text-align:right; margin-bottom:20px;">
+                <a href="#" style="color:#3b5998; text-decoration:underline; font-size:13px;">Xem hướng dẫn nhận OTP</a>
+            </div>
+            
+            <input type="password" placeholder="Nhập mật khẩu từ 6 - 32 ký tự" class="login-input">
+            <input type="text" placeholder="Họ tên" class="login-input">
+            
+            <div style="display:flex; gap:20px; margin-bottom:20px; font-size:15px; color:#333;">
+                <label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input type="radio" name="gender" value="nam" style="width:18px;height:18px;accent-color:#466c54;"> Nam</label>
+                <label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input type="radio" name="gender" value="nu" checked style="width:18px;height:18px;accent-color:#466c54;"> Nữ</label>
+            </div>
+            
+            <div style="margin-bottom:20px;">
+                <div style="font-size:15px; color:#333; margin-bottom:10px;">Ngày sinh:</div>
+                <div style="display:flex; gap:10px;">
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Năm</option></select>
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Tháng</option></select>
+                    <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;"><option>Ngày</option></select>
+                </div>
+            </div>
+            
+            <div style="display:flex; flex-direction:column; gap:15px; margin-bottom:20px;">
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Tôi đã đọc và đồng ý với <a href="#" style="color:#3b5998;">Điều kiện giao dịch chung</a> và <a href="#" style="color:#3b5998;">Chính sách bảo mật thông tin</a> của Hasaki</span>
+                </label>
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Nhận thông tin khuyến mãi qua e-mail</span>
+                </label>
+                <label style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                    <input type="checkbox" checked style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                    <span>Tôi đồng ý với <a href="#" style="color:#3b5998;">Chính sách xử lý dữ liệu cá nhân</a> của Hasaki</span>
+                </label>
+            </div>
+            
+            <button class="btn-hasaki-login" style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px;">Đăng ký</button>
+        </div>
+        
+        <div style="margin-top:20px; padding-top:20px; border-top:1px solid #eee;">
+            <div style="font-size:15px; color:#333; margin-bottom:10px;">Bạn đã có tài khoản? <a href="#" onclick="event.preventDefault(); openLoginModal()" style="color:#466c54; font-weight:bold;">ĐĂNG NHẬP</a></div>
+            <div style="font-size:15px; color:#333; margin-bottom:15px;">Hoặc đăng nhập với:</div>
+            
+            <div class="auth-dropdown-social" style="flex-direction:row; gap:15px;">
+                <button class="social-btn facebook-btn-dd" style="flex:1; justify-content:center; padding:10px;"><i class="fab fa-facebook-f"></i> <span style="font-size:15px;">Facebook</span></button>
+                <button class="social-btn google-btn-dd" style="flex:1; justify-content:center; padding:10px;"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg" alt="Google"> <span style="font-size:15px;">Đăng nhập bằng Google</span></button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- ACCOUNT_JS -->
+<script>
+// ==============================================================
+// TAB SWITCHING
+// ==============================================================
+function switchAccountTab(tabId, el) {
+    document.querySelectorAll('.account-tab').forEach(function(t) {
+        t.classList.remove('active');
+    });
+    var target = document.getElementById('tab-' + tabId);
+    if (target) target.classList.add('active');
+    document.querySelectorAll('.account-nav-item').forEach(function(item) {
+        item.classList.remove('active');
+    });
+    if (el) el.classList.add('active');
+}
+
+// ==============================================================
+// ORDER FILTERS & ACTIONS
+// ==============================================================
+document.addEventListener('DOMContentLoaded', function() {
+
+    // --- Filter tabs ---
+    var filterTabs = document.querySelectorAll('.order-filter-tab');
+    var orderCards = document.querySelectorAll('.order-card');
+
+    function normalize(str) {
+        return str.toLowerCase()
+            .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+            .replace(/\u0111/g,'d').replace(/\?/g,'').trim();
+    }
+
+    var keywords = {
+        'tat ca': null,
+        'cho xac nhan': 'cho',
+        'dang giao': 'dang giao',
+        'da giao': 'da giao',
+        'da huy': 'huy'
+    };
+
+    filterTabs.forEach(function(tab) {
+        tab.addEventListener('click', function() {
+            filterTabs.forEach(function(t) { t.classList.remove('active'); });
+            this.classList.add('active');
+            var key = normalize(this.textContent.trim());
+            var kw = keywords[key];
+            orderCards.forEach(function(card) {
+                if (kw === null || kw === undefined) {
+                    card.style.display = '';
+                } else {
+                    var statusEl = card.querySelector('.order-status');
+                    var txt = statusEl ? normalize(statusEl.textContent) : '';
+                    card.style.display = txt.includes(kw) ? '' : 'none';
+                }
+            });
+        });
+    });
+
+    // --- Xem chi tiet ---
+    document.querySelectorAll('.order-btn-secondary').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            var card = this.closest('.order-card');
+            if (!card) return;
+            var id = card.querySelector('.order-id') ? card.querySelector('.order-id').textContent.trim() : '';
+            var total = card.querySelector('.order-total b') ? card.querySelector('.order-total b').textContent.trim() : '';
+            var date = card.querySelector('.order-date') ? card.querySelector('.order-date').textContent.trim() : '';
+            alert('Chi tiet don hang\nMa: ' + id + '\n' + date + '\nTong tien: ' + total);
+        });
+    });
+
+    // --- Huy don ---
+    document.querySelectorAll('.order-btn-cancel').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            var card = this.closest('.order-card');
+            if (!card) return;
+            var id = card.querySelector('.order-id') ? card.querySelector('.order-id').textContent.trim() : '';
+            if (confirm('Huy don hang ' + id + '?')) {
+                var statusEl = card.querySelector('.order-status');
+                if (statusEl) { statusEl.textContent = 'Da huy'; statusEl.className = 'order-status cancelled'; }
+                this.parentNode.removeChild(this);
+            }
+        });
+    });
+
+    // --- Mua lai ---
+    document.querySelectorAll('.order-btn-primary').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            alert('San pham da them vao gio hang!');
+        });
+    });
+
+    // --- Danh gia ---
+    document.querySelectorAll('.order-btn-review').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+            alert('Chuc nang danh gia se som ra mat!');
+        });
+    });
+
+    // --- Style for filter tabs ---
+    var style = document.createElement('style');
+    style.textContent=[
+        '.order-filter-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;}',
+        '.order-filter-tab{cursor:pointer;padding:7px 16px;border:1px solid #ddd;border-radius:20px;background:#fff;font-size:13px;color:#555;transition:all .2s;}',
+        '.order-filter-tab.active,.order-filter-tab:hover{background:#326e51;color:#fff;border-color:#326e51;font-weight:600;}',
+        '.order-status.cancelled{background:#e0e0e0!important;color:#555!important;}'
+    ].join('');
+    document.head.appendChild(style);
+});
+</script>
+<!-- /ACCOUNT_JS -->
+</body>
+</html>

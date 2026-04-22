@@ -1,0 +1,5 @@
+function renderCampaigns() {
+            var cb = document.getElementById('camBodyList');
+            if(!cb) return;
+            
+            cb.innerHTML = camData.map(

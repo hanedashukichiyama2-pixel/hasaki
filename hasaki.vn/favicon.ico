@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#326e51">
+    <meta name="facebook-domain-verification" content="huj1wbc39ou23d4vb3szhjeizrdm9i" />
+    <title>Mua sắm mỹ phẩm chính hãng – Hasaki luôn bán đúng giá | Hasaki.vn</title>
+    <meta name="description" content="Hasaki.vn - Giá Luôn Tốt Mọi Thời Điểm. ✓ +600 Thương Hiệu +5000 Sản Phẩm Chính Hãng ✓ Giao Nhanh 2H" />
+    <meta name="keywords" content="Hasaki.vn, mua mỹ phẩm chính hãng, son môi, chăm sóc da, chăm sóc tóc,trang điểm môi, chăm sóc cơ thể, kem dưỡng da, sữa rửa mặt, xịt khoáng, giá tốt nhất thị trường" />
+    <meta name="robots" content=""/>
+    <meta name="author" content="Công ty cổ phẩn Hasaki Beauty & Clinic">
+    <meta property="og:title" content="Mua sắm mỹ phẩm chính hãng – Hasaki luôn bán đúng giá | Hasaki.vn">
+    <meta property="og:description" content="Hasaki.vn - Giá Luôn Tốt Mọi Thời Điểm. ✓ +600 Thương Hiệu +5000 Sản Phẩm Chính Hãng ✓ Giao Nhanh 2H">
+    <meta property="og:url" content="https://hasaki.vn/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:site_name" content="Hasaki.vn">
+    <meta property="fb:app_id" content="1028207553936734">
+    <meta property="og:image" content="https://media.hasaki.vn/hsk/banner/hasaki_slogan_2020.jpg">
+    <link rel="canonical" href="https://hasaki.vn/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="/wap-static/images/graphics/favicon.ico" />
+    <link rel="shortcut icon" type="image/x-icon" href="/wap-static/images/graphics/favicon.ico" />
+    <link href='https://fonts.googleapis.com/css?family=Roboto:400,300,700,500,900&subset=latin,vietnamese,latin-ext' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" href="/wap-static/font-awesome-4.4.0/css/font-awesome.min.css" media="all" />
+    <link rel="stylesheet" href="/wap-static/css/swiper.min.css" />
+    <link href="/wap-static/zoom/touchnswipe.min.css" rel="stylesheet " media="all">
+    <link rel="stylesheet" href="/wap-static/css/chosen.css" />
+    <link rel="stylesheet" href="/wap-static/css/hasaki.min.css?v=3.1.3" />
+    <!-- <link rel="stylesheet" href="/wap-static/css/wap_hasaki_v2.css"/> -->
+    <!-- <script data-cfasync="false" type="text/javascript">
+        window.dataLayer = window.dataLayer || [];
+    </script> -->
+    <!-- Google Tag Manager -->
+    <script>
+        function deferGoogleJS() {
+            setTimeout(() => {
+                var d = document.createElement("script");
+                d.src = `https://www.googletagmanager.com/gtm.js?id=GTM-PJDVTV`,
+                document.body.appendChild(d)
+            }, 3000);
+        }
+        window.addEventListener ? window.addEventListener("load", deferGoogleJS, !1) : window.attachEvent ? window.attachEvent("onload", deferGoogleJS) : window.onload = deferGoogleJS;
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'GTM-PJDVTV');
+
+    </script>
+    <!-- End Google Tag Manager -->
+    <!-- BEGIN GOOGLE ANALYTICS CODE -->
+    <script>
+        (function(i, s, o, g, r, a, m) {
+            i['GoogleAnalyticsObject'] = r;
+            i[r] = i[r] || function() {
+                (i[r].q = i[r].q || []).push(arguments)
+            }, i[r].l = 1 * new Date();
+            i.initAnalytics = function() {
+                a = s.createElement(o), m = s.getElementsByTagName(o)[0];
+                a.async = 1;
+                a.src = g;
+                m.parentNode.insertBefore(a, m)
+            }
+        })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
+        ga('create', 'UA-79166816-1');
+        ga('send', 'pageview');
+        ga('require', 'ecommerce');
+
+        function atOnload() {
+            setTimeout(() => {
+                initAnalytics();
+            }, 3000);
+        }
+        if (window.addEventListener) window.addEventListener("load", atOnload, false);
+        else if (window.attachEvent) window.attachEvent("onload", atOnload);
+        else window.onload = atOnload;
+    </script>
+    <script>
+        if (typeof ttq === 'undefined') {
+            ! function(w, d, t) {
+                w.TiktokAnalyticsObject = t;
+                var ttq = w[t] = w[t] || [];
+                ttq.methods = ["page", "track", "identify", "instances", "debug", "on", "off", "once", "ready", "alias", "group", "enableCookie", "disableCookie"], ttq.setAndDefer = function(t, e) {
+                    t[e] = function() {
+                        t.push([e].concat(Array.prototype.slice.call(arguments, 0)))
+                    }
+                };
+                for (var i = 0; i < ttq.methods.length; i++) ttq.setAndDefer(ttq, ttq.methods[i]);
+                ttq.instance = function(t) {
+                    for (var e = ttq._i[t] || [], n = 0; n < ttq.methods.length; n++) ttq.setAndDefer(e, ttq.methods[n]);
+                    return e
+                }, ttq.load = function(e, n) {
+                    var i = "https://analytics.tiktok.com/i18n/pixel/events.js";
+                    ttq._i = ttq._i || {}, ttq._i[e] = [], ttq._i[e]._u = i, ttq._t = ttq._t || {}, ttq._t[e] = +new Date, ttq._o = ttq._o || {}, ttq._o[e] = n || {};
+                    var o = document.createElement("script");
+                    o.type = "text/javascript", o.async = !0, o.src = i + "?sdkid=" + e + "&lib=" + t;
+                    var a = document.getElementsByTagName("script")[0];
+                    a.parentNode.insertBefore(o, a)
+                };
+                //part2
+                ttq.load('C6BJ3UMDUP8O9FFUQ110');
+                ttq.page();
+            }(window, document, 'ttq');
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "url": "https://hasaki.vn/",
+            "logo": "https://media.hasaki.vn/hsk/icon/logo-200x200.png"
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "url": "https://hasaki.vn/",
+            "potentialAction": {
+                "@type": "SearchAction",
+                "target": {
+                    "@type": "EntryPoint",
+                    "urlTemplate": "https://hasaki.vn/catalogsearch/result/?q={search_term_string}"
+                },
+                "query-input": "required name=search_term_string"
+            }
+        }
+    </script>
+    <!-- END GOOGLE ANALYTICS CODE -->
+    <!-- Hasaki Pixel Tracking -->
+    <script src="https://cdn-px.hasaki.vn/js/hasaki.pixel.js" async="async"></script>
+    <!--    <script src="https://apis.google.com/js/platform.js?onload=renderOptIn" async defer></script>-->
+</head>
+<script>
+
+</script>
+<body class="">
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PJDVTV" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <div id="react_container">
+        <div data-reactroot="">
+            <div id="wrapper_container" style="
+    height: 500px;
+">
+                <div class="notify_block"></div>
+                <div id="modal_now_free" class="modal" style="display: none;">
+                    <div class="modal-content relative"><span id="close_now_free" class="close-modal">×</span>
+                        <div class="contentModal">
+                            <div><a href="https://hasaki.vn/danh-muc/hasaki-clinic-spa-c331.html"><img src="https://media.hasaki.vn/hsk/1592460412pop-up-mun.jpg"></a></div>
+                        </div>
+                    </div>
+                </div>
+                <div id="now_free_page">
+                    <div class="title_sub_page_detail width_common relative">
+                        <div class="btn_close_subpage"><span><img src="https://hasaki.vn/wap-static/images/graphics/close_200x200(1).svg"></span></div>
+                        <div class="title_check_stock_page text-center">NowFree</div>
+                    </div>
+                    <div class="content_sub_page width_common">
+                        <div class="text-center width_common"><img src="https://hasaki.vn/wap-static/images/graphics/now_free.png" width="180"></div>
+                        <div class="text-center width_common space_bottom_5"><strong>Giao hàng miễn phí 2 giờ</strong></div>
+                        <div class="text-center width_common space_bottom_5">
+                            <!-- react-text: 115 -->Bill từ
+                            <!-- /react-text --><strong>90k</strong><!-- react-text: 117 --> nội thành HCM
+                            <!-- /react-text -->
+                        </div>
+                        <div class="text-center width_common space_bottom_5">Thời gian: Thứ 3 đến Thứ 7 (9h -&gt; 16h)</div>
+                    </div>
+                </div>
+                <div class="container" style=""></div>
+                <div class="clearfix"></div>
+            </div>
+            <div class="mask_menu"></div>
+            <div class="clearfix"></div><a href="#" id="to_top"><i class="fa fa-angle-up"></i></a>
+            <div class="boxchat_site"><a href="javascript:;" class="subiz-expand"><img src="https://hasaki.vn/wap-static/images/graphics/chat2.svg"></a></div>
+        </div>
+
+    </div>
+    </div>
+    <!--<script src="/wap-static/common.min.js?v=-->    <!--"></script>-->
+    <script src="/wap-static/js/jquery-2.1.4.min.js"></script>
+    <script src="/wap-static/js/jquery.cookie.js"></script>
+    <script src="/wap-static/js/chosen.jquery.min.js"></script>
+    <script>
+        var accessToken = "";
+        var cartId = "";
+        var isWebView = "0";
+        var hskUrlWeb = "";
+        var flatForm = "wap";
+        var deviceId = "";
+        var domain = "https://hasaki.vn";
+        var goLangHostsDomain = ["staging.hasaki.vn","staging-v2.hasaki.vn","api.hasaki.vn","hasaki.vn"];
+    </script>
+    <script src="/config.js?v=3.1.3s"></script>
+    <script>
+        HasakiConfig.androidBaseUrl = "hasakiapp-android://hasaki.vn";
+        HasakiConfig.iosBaseUrl = "hasakiapp-ios://hasaki.vn";
+        HasakiConfig.supportUrl = "https://hotro.hasaki.vn/";
+        HasakiConfig.flatForm = flatForm;
+        HasakiConfig.checkoutcss = "0.1.0";
+        HasakiConfig.apiGolang = "https://apis.hasaki.vn";
+        HasakiConfig.apiLog = "https://log.hasaki.vn/";
+        HasakiConfig.timeresend = 600;
+        const goLangHosts = ["staging-v2.hasaki.vn"];
+        if(goLangHosts.includes(window.location.hostname)) {
+            HasakiConfig.serviceBaseUrl = "https://staging-v2.hasaki.vn/";
+            HasakiConfig.baseUrl = "https://staging-v2.hasaki.vn/";
+            HasakiConfig.newBaseUrlR = "https://staging-v2.hasaki.vn/";
+            HasakiConfig.newBaseUrl = "https://staging-v2.hasaki.vn/wap/v2";
+        }
+    </script>
+    <script async src="https://maps.google.com/maps/api/js?key=AIzaSyBOIHsLrw-9XmVOyaNOf6lQQtXi5KTqpQw&libraries=places&region=vn&language=vi&callback=initMap"></script>
+    <script>
+        function gmNoop() { return false; }
+        window.initMap = gmNoop;
+    </script>
+    <script src="/wap-static/js/common.js?v=3.0" type="text/javascript"></script>
+    <script src="/wap-static/js/libs.js?v=3.0" language="javascript" type="text/javascript"></script>
+    <script src="/wap-static/js/jquery-ui.min.js"></script>
+    <script src="/wap-static/js/jquery.barrating.js"></script>
+    <script src="/wap-static/js/gtm-hasaki.js?v=3.0.23"></script>
+    <script src="/wap-static/js/fb-pixel.js?v=3.9.8"></script>
+    <script src="/wap-static/js/log.js?v=0.1.9"></script>
+    <script src="/dist/bundle.e30937afba9626f64c71.js"></script>
+    <script src="/dist/vendors~bundle.17f77cecbb0ffb0b3ab2.js"></script>
+            <div id="fb-root"></div>
+        <script type="text/javascript">
+            if (typeof fbq === 'undefined') {
+                ! function(f, b, e, v, n, t, s) {
+                    if (f.fbq) return;
+                    n = f.fbq = function() {
+                        n.callMethod ?
+                            n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+                    };
+                    if (!f._fbq) f._fbq = n;
+                    n.push = n;
+                    n.loaded = !0;
+                    n.version = '2.0';
+                    n.queue = [];
+                    t = b.createElement(e);
+                    t.async = !0;
+                    t.src = v;
+                    s = b.getElementsByTagName(e)[0];
+                    s.parentNode.insertBefore(t, s)
+                }(window,
+                    document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+                fbq('init', '218885021318770');
+            }
+        </script>
+        <script>
+            $(document).ready(function() {
+                window.fbAsyncInit = function() {
+                    FB.init({
+                        appId: HasakiConfig.appId,
+                        autoLogAppEvents: true,
+                        xfbml: true,
+                        version: 'v2.11'
+                    });
+
+                    // Broadcast an event when FB object is ready
+                    var fbInitEvent = new Event('FBObjectReady');
+                    document.dispatchEvent(fbInitEvent);
+                };
+                (function(d, s, id) {
+                    var js, fjs = d.getElementsByTagName(s)[0];
+                    if (d.getElementById(id)) return;
+                    js = d.createElement(s);
+                    js.id = id;
+                    js.src = "//connect.facebook.net/vi_VN/sdk.js#xfbml=1&version=v3.1&appId=" + HasakiConfig.appId;
+                    fjs.parentNode.insertBefore(js, fjs);
+                }(document, 'script', 'facebook-jssdk'));
+            });
+        </script>
+        <div class="block_chat_fb">
+            <a href="javascript:;" class="btn_close_chat"><i class="fa fa-close"></i> </a>
+            <div class="title_block_chat_fb">Chat với chúng tôi</div>
+            <div class="fb-page" data-href="https://www.facebook.com/Hasaki.vn/" data-tabs="messages" data-height="400" data-small-header="true" data-adapt-container-width="true" data-hide-cover="false" data-show-facepile="false">
+                <blockquote cite="https://www.facebook.com/Hasaki.vn/" class="fb-xfbml-parse-ignore">
+                    <a href="https://www.facebook.com/Hasaki.vn/">Hasaki Beauty &amp; Spa</a>
+                </blockquote>
+            </div>
+        </div>
+    </body>
+
+</html>

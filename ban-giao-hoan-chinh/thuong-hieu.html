@@ -1,0 +1,2346 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thương Hiệu Mỹ Phẩm Chính Hãng - Hasaki.vn</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f1f2f6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+    </style>
+    <link rel="stylesheet" href="assets/css/style.css?v=4.2">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* ---- THUONG HIEU PAGE ---- */
+        .th-hero {
+            background: linear-gradient(135deg, #326e51 0%, #1a4a33 60%, #0d2e1f 100%);
+            padding: 30px 0;
+            margin-bottom: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .th-hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 400px;
+            height: 400px;
+            background: rgba(255, 255, 255, 0.04);
+            border-radius: 50%;
+        }
+
+        .th-hero-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
+
+        .th-hero-text {
+            color: white;
+        }
+
+        .th-hero-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+            font-size: 11px;
+            font-weight: bold;
+            padding: 4px 14px;
+            border-radius: 20px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        .th-hero-title {
+            font-size: 38px;
+            font-weight: 900;
+            margin-bottom: 8px;
+        }
+
+        .th-hero-title span {
+            color: #f0c040;
+        }
+
+        .th-hero-sub {
+            font-size: 15px;
+            opacity: 0.85;
+            margin-bottom: 20px;
+        }
+
+        .th-hero-stats {
+            display: flex;
+            gap: 30px;
+        }
+
+        .th-hero-stat {
+            text-align: center;
+        }
+
+        .th-hero-stat-num {
+            font-size: 28px;
+            font-weight: 900;
+            color: #f0c040;
+        }
+
+        .th-hero-stat-label {
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        .th-hero-logos {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            max-width: 400px;
+        }
+
+        .th-hero-logo-item {
+            background: white;
+            border-radius: 10px;
+            width: 90px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: bold;
+            color: #333;
+            padding: 6px;
+            text-align: center;
+        }
+
+        /* Featured Brands */
+        .th-featured {
+            background: white;
+            padding: 25px 0 30px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .th-featured-title {
+            font-size: 20px;
+            font-weight: 800;
+            color: #222;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .th-featured-title i {
+            color: #326e51;
+        }
+
+        .th-featured-sub {
+            font-size: 13px;
+            color: #888;
+            margin-bottom: 20px;
+        }
+
+        .th-featured-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 16px;
+        }
+
+        .th-featured-card {
+            border: 2px solid #eee;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: all 0.25s;
+            cursor: pointer;
+            background: white;
+        }
+
+        .th-featured-card:hover {
+            border-color: #326e51;
+            box-shadow: 0 4px 16px rgba(50, 110, 81, 0.15);
+            transform: translateY(-2px);
+        }
+
+        .th-featured-card-img {
+            height: 110px;
+            background: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .th-featured-card-img img {
+            max-height: 80px;
+            object-fit: contain;
+            margin: 0 auto;
+        }
+
+        .th-featured-card-body {
+            padding: 12px 14px;
+        }
+
+        .th-featured-card-name {
+            font-weight: 700;
+            font-size: 14px;
+            color: #222;
+        }
+
+        .th-featured-card-origin {
+            font-size: 12px;
+            color: #888;
+            margin: 3px 0;
+        }
+
+        .th-featured-card-count {
+            font-size: 12px;
+            color: #326e51;
+            font-weight: 600;
+        }
+
+        /* Search & Filter Bar */
+        .th-filter-bar {
+            background: white;
+            padding: 20px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid #eee;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+        }
+
+        .th-filter-inner {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .th-search-box {
+            flex: 1;
+            min-width: 250px;
+            position: relative;
+        }
+
+        .th-search-box input {
+            width: 100%;
+            padding: 10px 40px 10px 16px;
+            border: 2px solid #eee;
+            border-radius: 25px;
+            font-size: 14px;
+            outline: none;
+            transition: border-color 0.2s;
+        }
+
+        .th-search-box input:focus {
+            border-color: #326e51;
+        }
+
+        .th-search-box button {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #888;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .th-alpha-filter {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .th-alpha-btn {
+            width: 34px;
+            height: 34px;
+            border: 1.5px solid #ddd;
+            border-radius: 6px;
+            background: white;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            color: #555;
+        }
+
+        .th-alpha-btn:hover,
+        .th-alpha-btn.active {
+            background: #326e51;
+            border-color: #326e51;
+            color: white;
+        }
+
+        /* Category Tabs */
+        .th-cat-tabs {
+            background: white;
+            padding: 0 0 0;
+            border-bottom: 2px solid #eee;
+        }
+
+        .th-cat-tab-list {
+            display: flex;
+            gap: 0;
+            overflow-x: auto;
+        }
+
+        .th-cat-tab {
+            padding: 14px 22px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #555;
+            cursor: pointer;
+            white-space: nowrap;
+            border-bottom: 3px solid transparent;
+            transition: all 0.2s;
+        }
+
+        .th-cat-tab:hover {
+            color: #326e51;
+        }
+
+        .th-cat-tab.active {
+            color: #326e51;
+            border-bottom-color: #326e51;
+        }
+
+        /* Brands Grid */
+        .th-brands-section {
+            padding: 25px 0;
+        }
+
+        .th-section-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 18px;
+        }
+
+        .th-section-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #222;
+        }
+
+        .th-section-count {
+            font-size: 13px;
+            color: #888;
+        }
+
+        .th-brands-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 14px;
+        }
+
+        .th-brand-card {
+            background: white;
+            border-radius: 10px;
+            border: 1.5px solid #eee;
+            overflow: hidden;
+            transition: all 0.2s;
+            cursor: pointer;
+        }
+
+        .th-brand-card:hover {
+            border-color: #326e51;
+            box-shadow: 0 3px 12px rgba(50, 110, 81, 0.12);
+            transform: translateY(-2px);
+        }
+
+        .th-brand-img {
+            height: 90px;
+            background: #f8f9fa;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+        }
+
+        .th-brand-img img {
+            max-height: 60px;
+            object-fit: contain;
+            margin: 0 auto;
+        }
+
+        .th-brand-info {
+            padding: 10px 12px;
+            border-top: 1px solid #f0f0f0;
+        }
+
+        .th-brand-name {
+            font-size: 13px;
+            font-weight: 700;
+            color: #222;
+            margin-bottom: 3px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .th-brand-origin {
+            font-size: 11px;
+            color: #888;
+        }
+
+        .th-brand-count {
+            font-size: 11px;
+            color: #326e51;
+            font-weight: 600;
+            margin-top: 3px;
+        }
+
+        /* Alphabet Section Header */
+        .th-alpha-section-title {
+            background: #f0f4f1;
+            border-left: 4px solid #326e51;
+            padding: 8px 14px;
+            font-size: 16px;
+            font-weight: 800;
+            color: #326e51;
+            margin: 24px 0 14px;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .th-no-result {
+            text-align: center;
+            padding: 60px 0;
+            color: #888;
+        }
+
+        .th-no-result i {
+            font-size: 48px;
+            color: #ccc;
+            margin-bottom: 12px;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- TOP PROMOTION TIMELINE -->
+                    <div class="top-promo-timeline">
+                        <div class="container timeline-container">
+                            <div class="timeline-left">
+                                <div class="sale-month-text">
+                                    <i class="fas fa-star" style="font-size:24px;margin-right:5px;"></i>
+                                    <div style="text-align:center;">LỊCH<br>SĂN SALE</div>
+                                    <div class="month-big">THÁNG 4</div>
+                                </div>
+                                <div class="sale-slogan">Ở ĐÂU RẺ<br>HASAKI RẺ HƠN</div>
+                            </div>
+                            <div class="timeline-right">
+                                <div class="timeline-box">
+                                    <div class="date">1.4</div>
+                                    <div class="desc">GIẢM<br>ĐẾN 70%</div>
+                                </div>
+                                <div class="timeline-box">
+                                    <div class="date">4.4</div>
+                                    <div class="desc">Ở ĐÂU RẺ<br>HASAKI RẺ HƠN</div>
+                                </div>
+                                <div class="timeline-box">
+                                    <div class="date">15.4</div>
+                                    <div class="desc">DEAL ĐỈNH<br>GIỮA THÁNG</div>
+                                </div>
+                                <div class="timeline-box">
+                                    <div class="date">25.4</div>
+                                    <div class="desc">SIÊU DEAL<br>MỪNG ĐẠI LỄ</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+            </div>
+        </div>
+
+        <!-- MAIN HEADER -->
+        <header class="main-header">
+            <div class="container header-container">
+                <div class="logo">
+                    <a href="index.html">
+                        <h2><i class="fas fa-h-square" style="font-size:28px;margin-right:5px;"></i> HASAKI.VN</h2>
+                        <span class="logo-slogan">Chất lượng thật - Giá trị thật!</span>
+                    </a>
+                </div>
+                <div class="search-box">
+                    <div class="suggested-keywords">
+                        <a href="tim-kiem.html?q=Kem+Chống+Nắng">Kem Chống Nắng</a>
+                        <a href="tim-kiem.html?q=Tẩy+Trang">Tẩy Trang</a>
+                        <a href="tim-kiem.html?q=Sữa+Rửa+Mặt">Sữa Rửa Mặt</a>
+                        <a href="tim-kiem.html?q=Tẩy+tế+bào+chết">Tẩy tế bào chết</a>
+                        <a href="tim-kiem.html?q=Obagi">Obagi</a>
+                        <a href="tim-kiem.html?q=Makeup">Makeup</a>
+                    </div>
+                    <form action="tim-kiem.html" method="get">
+                        <input type="text" name="q" placeholder="Tìm sản phẩm, thương hiệu bạn mong muốn...">
+                        <button type="submit"><i class="fas fa-search" style="font-size: 20px;"></i></button>
+                    </form>
+                </div>
+                <div class="header-actions">
+                    <div class="action-item has-dropdown"
+                        style="text-decoration:none;color:inherit; position:relative; cursor:pointer;">
+                        <a href="javascript:void(0)" onclick="toggleAuthDropdown(event)"
+                            style="text-decoration:none;color:inherit; display:flex; align-items:center; gap:8px;">
+                            <div class="icon-circle"><i class="far fa-user"></i></div>
+                            <div class="action-text">
+                                <span>Đăng nhập / Đăng ký</span>
+                                <b>Tài khoản <i class="fas fa-caret-down"></i></b>
+                            </div>
+                        </a>
+                        <div class="auth-dropdown">
+                            <div class="auth-dropdown-header">Đăng nhập với</div>
+                            <div class="auth-dropdown-social">
+                                <button class="social-btn facebook-btn-dd"><i class="fab fa-facebook-f"></i>
+                                    <span>Facebook</span></button>
+                                <button class="social-btn google-btn-dd"><img
+                                        src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                                        alt="Google"> <span>Đăng nhập bằng Google</span></button>
+                            </div>
+                            <div class="auth-divider">
+                                <span>Hoặc đăng nhập với Hasaki.vn</span>
+                            </div>
+                            <button class="btn-hasaki-login" onclick="event.preventDefault(); openLoginModal()"
+                                style="border:none; cursor:pointer;">Đăng nhập</button>
+                            <div class="auth-dropdown-footer">
+                                Bạn chưa có tài khoản? <a href="#"
+                                    onclick="event.preventDefault(); openRegisterModal()">ĐĂNG KÝ NGAY</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="https://hotro.hasaki.vn/he-thong-cua-hang.html?is_spa=0&is_dermahair=0&district_id=0&province_id=0"
+                        target="_blank" class="action-item" style="text-decoration:none;color:inherit;">
+                        <div class="icon-circle"><i class="fas fa-store"></i></div>
+                        <div class="action-text"><span>Hệ thống</span><b>cửa hàng</b></div>
+                    </a>
+                    <div class="action-item">
+                        <div class="icon-circle"><i class="fas fa-shield-alt"></i></div>
+                        <div class="action-text"><span>Bảo</span><b>hành</b></div>
+                    </div>
+                    <div class="action-item">
+                        <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                        <div class="action-text"><span>Hỗ trợ</span><b>khách hàng</b></div>
+                    </div>
+                    <a href="gio-hang.html" class="action-item cart-item" style="text-decoration:none;color:inherit;">
+                        <div class="icon-circle"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </header>
+
+        <!-- NAVIGATION BAR -->
+        <nav class="main-nav">
+            <div class="container nav-container">
+                <div class="nav-left">
+                    <ul class="nav-links">
+                        <li class="mega-menu-trigger">
+                            <div class="all-categories"><i class="fas fa-bars"
+                                    style="font-size:18px;margin-right:5px;"></i> DANH MỤC</div>
+                            <div class="mega-menu-panel">
+                                <div class="mega-sidebar">
+                                    <div class="mega-sidebar-item section-label">Sức Khỏe - Làm Đẹp</div>
+                                    <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('csdm')">Chăm Sóc Da
+                                        Mặt <i class="fas fa-chevron-right"></i></div>
+                                    <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('td')">Trang Điểm <i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('cstdd')">Chăm Sóc Tóc
+                                        Và Da Đầu <i class="fas fa-chevron-right"></i></div>
+                                    <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('csct')">Chăm Sóc Cơ
+                                        Thể <i class="fas fa-chevron-right"></i></div>
+                                    <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('cscn')">Chăm Sóc Cá
+                                        Nhân <i class="fas fa-chevron-right"></i></div>
+                                    <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('nuochoa')">Nước Hoa <i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('tpcn')">Thực Phẩm Chức
+                                        Năng <i class="fas fa-chevron-right"></i></div>
+                                    <div class="mega-sidebar-item" onmouseenter="showMegaSubmenu('clinic')"
+                                        style="font-weight:bold;">Hasaki Clinic &amp; Spa <i
+                                            class="fas fa-chevron-right"></i></div>
+                                    <div class="mega-sidebar-item" style="font-weight:bold;">DermaHair</div>
+                                </div>
+                                <div class="mega-submenu active" id="mega-csdm">
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Làm Sạch Da</div>
+                                        <a href="#">Tẩy Trang Mặt</a><a href="#">Sữa Rửa Mặt</a>
+                                        <a href="#">Tẩy Tế Bào Chết Da Mặt</a><a href="#">Toner / Nước Cân Bằng Da</a>
+                                        <a href="#" class="bold-link">Đặc Trị</a>
+                                        <a href="#">Serum / Tinh Chất</a>
+                                        <a href="#" class="bold-link">Dưỡng Ẩm</a>
+                                        <a href="#">Kem / Gel / Dầu Dưỡng</a>
+                                    </div>
+                                    <div class="mega-col">
+                                        <a href="#" class="bold-link">Chống Nắng Da Mặt</a>
+                                        <a href="#" class="bold-link">Dưỡng Mặt</a>
+                                        <a href="#" class="bold-link">Mặt Nạ</a>
+                                        <a href="#" class="bold-link">Vấn Đề Về Da</a>
+                                        <a href="#">Da Dầu / Lỗ Chân Lông To</a>
+                                        <a href="#">Da Khô / Mất Nước</a>
+                                        <a href="#">Da Lão Hóa</a><a href="#">Da Mụn</a>
+                                        <a href="#" class="bold-link">Dụng Cụ / Phụ Kiện CSDA</a>
+                                    </div>
+                                    <div class="mega-promo-img"><img
+                                            src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"
+                                            alt="Promo"></div>
+                                </div>
+                                <div class="mega-submenu" id="mega-td">
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Trang Điểm Mặt</div>
+                                        <a href="#">Kem Lót</a><a href="#">Kem Nền</a>
+                                        <a href="#">Phấn Nước Cushion</a><a href="#">Má Hồng</a>
+                                        <a href="#" class="bold-link">Trang Điểm Mắt</a>
+                                        <a href="#">Kẻ Mắt</a><a href="#">Mascara</a>
+                                    </div>
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Trang Điểm Môi</div>
+                                        <a href="#">Son Dưỡng Môi</a><a href="#">Son Kem / Tint</a>
+                                        <a href="#">Son Thỏi</a>
+                                        <a href="#" class="bold-link">Dụng Cụ Trang Điểm</a>
+                                    </div>
+                                    <div class="mega-promo-img"><img
+                                            src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"
+                                            alt="Promo"></div>
+                                </div>
+                                <div class="mega-submenu" id="mega-cstdd">
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Dầu Gội Và Dầu Xả</div>
+                                        <a href="#">Dầu Gội</a><a href="#">Dầu Xả</a>
+                                        <a href="#" class="bold-link">Dưỡng Tóc</a>
+                                    </div>
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Top Thương Hiệu</div>
+                                        <a href="#">Cocoon</a><a href="#">Tsubaki</a><a href="#">OGX</a>
+                                    </div>
+                                    <div class="mega-promo-img"><img
+                                            src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"
+                                            alt="Promo"></div>
+                                </div>
+                                <div class="mega-submenu" id="mega-csct">
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Sản Phẩm Nổi Bật</div>
+                                        <a href="#" class="bold-link">Sữa Tắm</a>
+                                        <a href="#" class="bold-link">Dưỡng Thể</a>
+                                        <a href="#" class="bold-link">Khử Mùi</a>
+                                    </div>
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Top Thương Hiệu</div>
+                                        <a href="#">Dove</a><a href="#">Vaseline</a><a href="#">Nivea</a>
+                                    </div>
+                                    <div class="mega-promo-img"><img
+                                            src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"
+                                            alt="Promo"></div>
+                                </div>
+                                <div class="mega-submenu" id="mega-cscn">
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Chăm Sóc Cá Nhân</div>
+                                        <a href="#">Băng Vệ Sinh</a><a href="#">Dung Dịch Vệ Sinh</a>
+                                        <a href="#" class="bold-link">Chăm Sóc Răng Miệng</a>
+                                    </div>
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Sức Khỏe</div>
+                                        <a href="#">Khẩu Trang</a><a href="#">Nước Rửa Tay</a>
+                                    </div>
+                                    <div class="mega-promo-img"><img
+                                            src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"
+                                            alt="Promo"></div>
+                                </div>
+                                <div class="mega-submenu" id="mega-nuochoa">
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Nước Hoa Hàng Hiệu</div>
+                                        <a href="#">Calvin Klein</a><a href="#">Lancôme</a><a href="#">Versace</a>
+                                    </div>
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Nước Hoa Giá Mềm</div>
+                                        <a href="#">Armaf</a><a href="#">Tommy</a>
+                                    </div>
+                                    <div class="mega-promo-img"><img
+                                            src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"
+                                            alt="Promo"></div>
+                                </div>
+                                <div class="mega-submenu" id="mega-tpcn">
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Hỗ Trợ Làm Đẹp</div>
+                                        <a href="#">Làm Đẹp Da</a><a href="#">Làm Đẹp Tóc</a>
+                                    </div>
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Top Thương Hiệu</div>
+                                        <a href="#">DHC</a><a href="#">Rohto</a><a href="#">Blackmores</a>
+                                    </div>
+                                    <div class="mega-promo-img"><img
+                                            src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"
+                                            alt="Promo"></div>
+                                </div>
+                                <div class="mega-submenu" id="mega-clinic">
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Dịch Vụ Phòng Khám</div>
+                                        <a href="#">Điều Trị Mụn</a><a href="#">Trị Nám/Tàn Nhang</a>
+                                        <a href="#">Nâng cơ - Xóa nhăn</a>
+                                    </div>
+                                    <div class="mega-col">
+                                        <div class="mega-col-title">Chăm Sóc & Thư Giãn</div>
+                                        <a href="#">Chăm Sóc Da Mặt</a><a href="#">Thư Giãn Toàn Thân</a>
+                                    </div>
+                                    <div class="mega-promo-img"><img
+                                            src="https://media.hcdn.vn/hsk/1712134568_brand_sieu-hoi-thuong-hieu.jpg"
+                                            alt="Promo Clinic"></div>
+                                </div>
+                            </div>
+                        </li>
+                        <li class="nav-separator">|</li>
+                        <li><a href="hasaki_deals.html">HASAKI DEALS</a></li>
+                        <li><a href="hot_deals.html">HOT DEALS</a></li>
+                        <li><a href="thuong-hieu.html" style="color:#f58220;font-weight:800;">THƯƠNG HIỆU</a></li>
+                        <li><a href="hang-moi-ve.html">HÀNG MỚI VỀ</a></li>
+                        <li><a href="ban-chay.html">BÁN CHẠY</a></li>
+                        <li><a href="clinic-spa.html">CLINIC &amp; SPA</a></li>
+                        <li><a href="dermahair.html">DERMAHAIR</a></li>
+                    </ul>
+                </div>
+                <div class="nav-right">
+                    <a href="#" class="app-download-link">Tải ứng dụng</a> |
+                    <a href="#" class="location-picker"><i class="fas fa-map-marker-alt"></i> Chọn khu vực của bạn</a>
+                </div>
+            </div>
+        </nav>
+
+        <main style="background:#f7f7f7;min-height:60vh;">
+            <div class="container" style="padding:20px 0 50px;">
+
+                <!-- BREADCRUMB -->
+                <div style="font-size:13px;color:#888;margin-bottom:16px;">
+                    <a href="index.html" style="color:#888;">Trang chủ</a>
+                    <i class="fas fa-chevron-right" style="font-size:9px;margin:0 6px;"></i>
+                    <span style="color:#326e51;font-weight:500;">Thương hiệu</span>
+                </div>
+
+                <!-- COUNT -->
+                <div style="font-size:16px;font-weight:700;color:#333;margin-bottom:16px;">
+                    Xem 92 thương hiệu
+                </div>
+
+                <!-- ALPHABET NAV -->
+                <div
+                    style="background:white;border-radius:8px;padding:10px 12px;margin-bottom:24px;display:flex;flex-wrap:wrap;gap:2px;align-items:center;">
+                    <a href="#brand-0-9"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">0-9</a>
+                    <a href="#brand-A"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">A</a>
+                    <a href="#brand-B"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">B</a>
+                    <a href="#brand-C"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">C</a>
+                    <a href="#brand-D"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">D</a>
+                    <a href="#brand-E"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">E</a>
+                    <a href="#brand-G"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">G</a>
+                    <a href="#brand-H"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">H</a>
+                    <a href="#brand-I"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">I</a>
+                    <a href="#brand-J"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">J</a>
+                    <a href="#brand-K"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">K</a>
+                    <a href="#brand-L"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">L</a>
+                    <a href="#brand-M"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">M</a>
+                    <a href="#brand-N"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">N</a>
+                    <a href="#brand-O"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">O</a>
+                    <a href="#brand-P"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">P</a>
+                    <a href="#brand-R"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">R</a>
+                    <a href="#brand-S"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">S</a>
+                    <a href="#brand-T"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">T</a>
+                    <a href="#brand-U"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">U</a>
+                    <a href="#brand-V"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">V</a>
+                    <a href="#brand-W"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">W</a>
+                    <a href="#brand-X"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">X</a>
+                    <a href="#brand-Y"
+                        style="display:inline-block;padding:6px 12px;border-radius:6px;font-size:14px;font-weight:600;color:#326e51;text-decoration:none;transition:background .15s;"
+                        onmouseover="this.style.background='#e8f5e9'"
+                        onmouseout="this.style.background='transparent'">Y</a>
+                </div>
+
+                <!-- BRAND SECTIONS BY LETTER -->
+
+                <!-- 0-9 -->
+                <div id="brand-0-9" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        0-9</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f0f8f0/326e51?text=16plain" alt="16plain"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">16plain</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/ffe0ec/c0392b?text=3CE" alt="3CE"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">3CE</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff8e1/e67e22?text=50+Megumi" alt="50 Megumi"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">50 Megumi</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f4fd/2980b9?text=82X" alt="82X"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">82X</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f0f0ff/6c3483?text=9Wishes" alt="9Wishes"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">9Wishes</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- A -->
+                <div id="brand-A" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        A</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/ffe0f0/c0392b?text=A+Bonne" alt="A Bonne"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">A Bonne</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f8e8/27ae60?text=A-Derma" alt="A-Derma"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">A-Derma</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fdf0e8/e67e22?text=AGE+20s" alt="AGE 20's"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">AGE 20's</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/2ecc71?text=Acnes" alt="Acnes"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Acnes</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff9e6/f39c12?text=ADIVA" alt="ADIVA"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">ADIVA</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f0fe/3a5bd9?text=AlcoFree" alt="AlcoFree"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">AlcoFree</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/27ae60?text=Ambi+Pur" alt="Ambi Pur"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Ambi Pur</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/c2185b?text=AMORE" alt="AMORE PACIFIC"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">AMORE PACIFIC</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f3e5f5/7b1fa2?text=Amortals" alt="Amortals"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Amortals</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff8e1/f57f17?text=Anessa" alt="Anessa"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Anessa</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/1565c0?text=Angels" alt="Angel's Liquid"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Angel's Liquid</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/388e3c?text=Aromatica" alt="Aromatica"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Aromatica</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fafafa/333?text=Armaf" alt="Armaf"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Armaf</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=Avene" alt="Avène"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Avène</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f1f8e9/558b2f?text=AXIS-Y" alt="AXIS-Y"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">AXIS-Y</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- B -->
+                <div id="brand-B" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        B</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=Bioderma" alt="Bioderma"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Bioderma</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff8e1/e65100?text=Blackmores" alt="Blackmores"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Blackmores</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/880e4f?text=Blossomy" alt="Blossomy"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Blossomy</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f3e5f5/6a1b9a?text=BNBG" alt="BNBG"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">BNBG</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f4fd/1976d2?text=Biore" alt="Bioré"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Bioré</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fafafa/444?text=B.O.M" alt="B.O.M"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">B.O.M</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- C -->
+                <div id="brand-C" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        C</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/c62828?text=Carslan" alt="Carslan"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Carslan</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/1565c0?text=CeraVe" alt="CeraVe"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">CeraVe</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/2e7d32?text=Cetaphil" alt="Cetaphil"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Cetaphil</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/33691e?text=Cocoon" alt="Cocoon"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Cocoon</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/ffebee/b71c1c?text=Colgate" alt="Colgate"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Colgate</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f5f5f5/333?text=Cosrx" alt="Cosrx"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Cosrx</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0288d1?text=Curel" alt="Curél"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Curél</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f8bbd0/880e4f?text=Celimax" alt="Celimax"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Celimax</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- D -->
+                <div id="brand-D" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        D</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/1b5e20?text=Decumar" alt="Decumar"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Decumar</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff9c4/f9a825?text=DHC" alt="DHC"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">DHC</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f3e5f5/6a1b9a?text=Dove" alt="Dove"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Dove</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- E -->
+                <div id="brand-E" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        E</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/880e4f?text=Elixir" alt="Elixir"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Elixir</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8eaf6/283593?text=EtiaXil" alt="EtiaXil"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">EtiaXil</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/01579b?text=Eucerin" alt="Eucerin"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Eucerin</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- G -->
+                <div id="brand-G" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        G</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f1f8e9/33691e?text=Garnier" alt="Garnier"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Garnier</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/2e7d32?text=Gookin" alt="Gookin"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Gookin</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- H -->
+                <div id="brand-H" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        H</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=Hada+Labo" alt="Hada Labo"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Hada Labo</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff8e1/e65100?text=Hatomugi" alt="Hatomugi"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Hatomugi</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/2e7d32?text=Hazeline" alt="Hazeline"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Hazeline</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff3e0/e65100?text=Heliocare" alt="Heliocare"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Heliocare</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- I -->
+                <div id="brand-I" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        I</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/1b5e20?text=Innisfree" alt="Innisfree"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Innisfree</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- J -->
+                <div id="brand-J" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        J</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff8e1/f57f17?text=Johnsons" alt="Johnson's"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Johnson's</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/c62828?text=JMsolution" alt="JMsolution"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">JMsolution</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/880e4f?text=Judydoll" alt="Judydoll"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Judydoll</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- K -->
+                <div id="brand-K" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        K</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f5f5f5/444?text=Klairs" alt="Klairs"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Klairs</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/c62828?text=Kutieskin" alt="Kutieskin"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Kutieskin</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- L -->
+                <div id="brand-L" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        L</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=La+Roche" alt="La Roche-Posay"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">La Roche-Posay</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/c62828?text=Lactacyd" alt="Lactacyd"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Lactacyd</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/1565c0?text=Laneige" alt="Laneige"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Laneige</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/ffebee/b71c1c?text=Lifebuoy" alt="Lifebuoy"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Lifebuoy</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fafafa/333?text=LOreal" alt="L'Oreal"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">L'Oreal</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- M -->
+                <div id="brand-M" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        M</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8eaf6/1a237e?text=Marvis" alt="Marvis"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Marvis</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=Martiderm" alt="Martiderm"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Martiderm</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff9c4/f57f17?text=Maybelline" alt="Maybelline"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Maybelline</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/2e7d32?text=Mediheal" alt="Mediheal"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Mediheal</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- N -->
+                <div id="brand-N" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        N</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/880e4f?text=Naris" alt="Naris Cosmetics"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Naris Cosmetics</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/1b5e20?text=Naruko" alt="Naruko"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Naruko</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/2e7d32?text=Nerman" alt="Nerman"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Nerman</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff8e1/e65100?text=Neutrogena" alt="Neutrogena"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Neutrogena</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=Nivea" alt="Nivea"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Nivea</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/388e3c?text=Nucos" alt="Nucos"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Nucos</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- O -->
+                <div id="brand-O" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        O</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8eaf6/1a237e?text=Obagi" alt="Obagi"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Obagi</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fafafa/444?text=OGX" alt="OGX"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">OGX</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff9c4/f57f17?text=Olay" alt="Olay"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Olay</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- P -->
+                <div id="brand-P" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        P</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fafafa/444?text=Paulas+Choice"
+                                    alt="Paula's Choice"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Paula's Choice</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/2e7d32?text=Palmolive" alt="Palmolive"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Palmolive</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- R -->
+                <div id="brand-R" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        R</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/ffebee/b71c1c?text=Rohto" alt="Rohto"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Rohto</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=Romano" alt="Romano"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Romano</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8f5e9/2e7d32?text=Round+Lab" alt="Round Lab"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Round Lab</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- S -->
+                <div id="brand-S" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        S</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/1565c0?text=Selsun" alt="Selsun"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Selsun</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/880e4f?text=Senka" alt="Senka"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Senka</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/ffebee/b71c1c?text=Shiseido" alt="Shiseido"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Shiseido</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/f1f8e9/558b2f?text=Simple" alt="Simple"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Simple</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fafafa/444?text=Skin1004" alt="Skin1004"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Skin1004</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff3e0/bf360c?text=Some+By+Mi" alt="Some By Mi"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Some By Mi</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fff8e1/f57f17?text=Sunplay" alt="Sunplay"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Sunplay</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8eaf6/283593?text=SVR" alt="SVR"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">SVR</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- T -->
+                <div id="brand-T" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        T</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fafafa/444?text=Timeless" alt="Timeless"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Timeless</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/880e4f?text=Tsubaki" alt="Tsubaki"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Tsubaki</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- U -->
+                <div id="brand-U" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        U</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=Unilever" alt="Unilever"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Unilever</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- V -->
+                <div id="brand-V" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        V</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/c62828?text=Vacosi" alt="Vacosi"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Vacosi</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/1565c0?text=Vaseline" alt="Vaseline"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Vaseline</div>
+                        </a>
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e3f2fd/0d47a1?text=Vichy" alt="Vichy"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Vichy</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- W -->
+                <div id="brand-W" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        W</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fce4ec/880e4f?text=Weilaiya" alt="Weilaiya"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">Weilaiya</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- X -->
+                <div id="brand-X" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        X</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/e8eaf6/1a237e?text=X-Men" alt="X-Men"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">X-Men</div>
+                        </a>
+                    </div>
+                </div>
+                <!-- Y -->
+                <div id="brand-Y" style="margin-bottom:32px;">
+                    <h3
+                        style="font-size:18px;font-weight:800;color:#333;margin-bottom:16px;padding-bottom:8px;border-bottom:2px solid #e8f5e9;">
+                        Y</h3>
+                    <div style="display:grid;grid-template-columns:repeat(6,1fr);gap:16px;">
+                        <a href="danh-muc.html" style="display:block;text-decoration:none;text-align:center;">
+                            <div style="border:1px solid #eee;border-radius:8px;overflow:hidden;background:white;transition:box-shadow .2s;"
+                                onmouseover="this.style.boxShadow='0 4px 12px rgba(0,0,0,0.12)'"
+                                onmouseout="this.style.boxShadow='none'">
+                                <img src="https://placehold.co/160x160/fafafa/111?text=YSL" alt="YSL"
+                                    style="width:100%;height:160px;object-fit:cover;display:block;">
+                            </div>
+                            <div style="margin-top:8px;font-size:13px;color:#333;font-weight:500;">YSL</div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- MAIN FOOTER -->
+
+        <!-- FOOTER -->
+        <footer class="main-footer section-margin">
+            <div class="footer-top">
+                <div class="container footer-features">
+                    <div class="feature-item">
+                        <i class="fas fa-box-open"></i>
+                        <span>Thanh toán khi nhận hàng</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-shipping-fast"></i>
+                        <span>Giao nhanh miễn phí 2H</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-sync-alt"></i>
+                        <span>30 ngày đổi trả miễn phí</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="far fa-check-circle"></i>
+                        <span>Thương hiệu uy tín toàn cầu</span>
+                    </div>
+                    <div class="contact-hotline">
+                        <div>
+                            <i class="fas fa-question-circle"></i> HOTLINE CSKH
+                            <div class="badge">1800 6324</div>
+                        </div>
+                        <div>
+                            <i class="fas fa-map-marker-alt"></i> TÌM CHI NHÁNH
+                            <div class="badge">Hệ thống Hasaki</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="container footer-grid">
+                    <div class="footer-col">
+                        <h4>HỖ TRỢ KHÁCH HÀNG</h4>
+                        <p class="hotline-text">Hotline: <span style="color:#f58220;font-weight:800;">1800 6324</span>
+                        </p>
+                        <p class="sub-text">(miễn phí , 08-22h kể cả T7, CN)</p>
+                        <ul>
+                            <li><a href="#">Các câu hỏi thường gặp</a></li>
+                            <li><a href="#">Gửi yêu cầu hỗ trợ</a></li>
+                            <li><a href="#">Hướng dẫn đặt hàng</a></li>
+                            <li><a href="#">Phương thức vận chuyển</a></li>
+                            <li><a href="#">Chính sách đổi trả</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>VỀ HASAKI.VN</h4>
+                        <ul>
+                            <li><a href="#">Giới thiệu Hasaki.vn</a></li>
+                            <li><a href="#">Chính sách bảo mật</a></li>
+                            <li><a href="#">Điều khoản sử dụng</a></li>
+                            <li><a href="cam-nang.html">Hasaki cẩm nang</a></li>
+                            <li><a href="#">Tuyển dụng</a></li>
+                            <li><a href="#">Liên hệ</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>HỢP TÁC &amp; LIÊN KẾT</h4>
+                        <ul>
+                            <li><a href="clinic-spa.html">Hasaki Clinic</a></li>
+                            <li><a href="dermahair.html">DermaHair</a></li>
+                        </ul>
+                        <div style="margin-top:14px;">
+                            <a href="#" style="color:white;"><i class="fab fa-facebook"
+                                    style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-tiktok"
+                                    style="font-size:22px;margin-right:10px;"></i></a>
+                            <a href="#" style="color:white;"><i class="fab fa-instagram"
+                                    style="font-size:22px;margin-right:10px;"></i></a>
+                        </div>
+                        <h4 style="margin-top:18px;">THANH TOÁN</h4>
+                        <div style="display:flex;gap:8px;margin-top:8px;align-items:center;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Mastercard-logo.svg/48px-Mastercard-logo.svg.png"
+                                alt="Mastercard" style="height:28px;">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/VISA_logo.svg/64px-VISA_logo.svg.png"
+                                alt="Visa" style="height:22px;background:#1a1f71;padding:2px 6px;border-radius:4px;">
+                            <span
+                                style="background:#e74c3c;color:white;font-size:11px;font-weight:800;padding:4px 8px;border-radius:4px;">ATM</span>
+                        </div>
+                    </div>
+                    <div class="footer-col app-col">
+                        <h4>CẬP NHẬT THÔNG TIN KHUYẾN MÃI</h4>
+                        <div style="display:flex;gap:6px;margin-bottom:14px;">
+                            <input type="email" placeholder="Email của bạn"
+                                style="flex:1;padding:9px 12px;border:1px solid #4a7c62;border-radius:6px;background:rgba(255,255,255,0.1);color:white;font-size:13px;">
+                            <button
+                                style="padding:9px 16px;background:#f58220;color:white;border:none;border-radius:6px;font-weight:700;cursor:pointer;font-size:13px;">Đăng
+                                ký</button>
+                        </div>
+                        <div style="display:flex;gap:12px;align-items:center;">
+                            <img src="https://api.qrserver.com/v1/create-qr-code/?size=80x80&data=https://hasaki.vn"
+                                alt="QR Code" style="width:70px;height:70px;border-radius:8px;">
+                            <div style="display:flex;flex-direction:column;gap:8px;">
+                                <a href="#"
+                                    style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-apple" style="font-size:18px;"></i>
+                                    <div>
+                                        <div style="font-size:9px;opacity:0.8;">Download on the</div>
+                                        <div style="font-weight:700;">App Store</div>
+                                    </div>
+                                </a>
+                                <a href="#"
+                                    style="display:flex;align-items:center;gap:6px;background:#111;color:white;padding:6px 12px;border-radius:8px;text-decoration:none;font-size:12px;">
+                                    <i class="fab fa-google-play" style="font-size:16px;color:#34a853;"></i>
+                                    <div>
+                                        <div style="font-size:9px;opacity:0.8;">Get it on</div>
+                                        <div style="font-weight:700;">Google play</div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="container footer-partners">
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i
+                            class="fas fa-spa" style="font-size:20px;"></i> HASAKI CLINIC</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i
+                            class="fas fa-leaf" style="font-size:20px;"></i> DermaHair CENTER</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;margin-right:30px;"><i
+                            class="fas fa-sync-alt" style="font-size:20px;"></i> SYNCTIVES</span>
+                    <span style="display:inline-flex;align-items:center;gap:6px;"><i class="fas fa-gem"
+                            style="font-size:20px;"></i> Mastige</span>
+                </div>
+            </div>
+        </footer>
+
+        <section class="seo-footer">
+            <div class="container seo-footer-container">
+                <div class="seo-left">
+                    <h4>HASAKI.VN - CHẤT LƯỢNG THẬT - GIÁ TRỊ THẬT</h4>
+                    <p><strong>Hasaki.vn</strong> là hệ thống cửa hàng mỹ phẩm chính hãng và dịch vụ chăm sóc sắc đẹp
+                        chuyên sâu với hệ thống cửa hàng trải dài trên toàn quốc; và hiện đang là đối tác phân phối
+                        chiến lược tại thị trường Việt Nam của hàng loạt thương hiệu lớn như: La Roche-Posay, Eucerin,
+                        L'oreal, Bioderma, Klairs, Naris Cosmetics, Maybelline, Vichy, Skin1004, Cocoon, Australis,
+                        Cetaphil, Anessa, SVR, Paula's Choice, Some By Mi, B.O.M, Vaseline, Sunplay, Hada Labo, Selsun,
+                        Blossomy, Acnes, Rohto, Silky Girl, Lancôme, Narciso Rodriguez, Senka, Naruko, Angel's Liquid,
+                        DHC, Simple, Bio-essence, Tsubaki, 3CE, BNBG, Laneige, Vacosi, Lemonade, Hatomugi, Avène,
+                        Silcot, Neutrogena, Garnier, Mediheal, Timeless, Curél, Cerave, Ysl, Cỏ mềm, Secret, Lactacyd,
+                        Black rouge, Lifebuoy, Obagi, Nerman, Shiseido, Sunsilk, Dove, Sensodyne, Martiderm, Laurier,
+                        Carslan, Romano, Weilaiya, Colgate, Hazeline, Cosrx, Elixir, Marvis, Armaf, Nivea, Caryophy,
+                        JMsolution, Judydoll, innisfree, EtiaXil, Gookin, Celimax, Round Lab, Amortals, Kutieskin,
+                        Menow, AXIS-Y ...</p>
+                    <p>Với phương châm "Chất lượng thật - Giá trị thật", <strong>Hasaki.vn</strong> luôn nỗ lực không
+                        ngừng nhằm nâng cao chất lượng sản phẩm &amp; dịch vụ để khách hàng có được những trải nghiệm
+                        mua sắm tốt nhất. Toàn bộ sản phẩm có ở <strong>Hasaki.vn</strong> đều được cam kết 100% chính
+                        hãng, đảm bảo nguồn gốc xuất xứ, có đầy đủ hóa đơn mua hàng VAT và tem phụ Tiếng Việt, với mức
+                        giá luôn tốt hàng đầu thị trường trong mọi thời điểm. Ngoài ra, <strong>Hasaki.vn</strong> và
+                        nhãn hàng cam kết bảo vệ hai lớp với mức đền bù 200% nếu phát hiện hàng giả, trong đó 100% từ
+                        Hasaki và 100% từ nhà phân phối, văn phòng đại diện hãng tại Việt Nam.</p>
+                    <p><strong>Hasaki.vn</strong> sở hữu đa dạng các mặt hàng từ cao cấp đến bình dân, đáp ứng mọi nhu
+                        cầu của khách hàng. Đặc biệt, tại <strong>Hasaki.vn</strong> luôn có đầy đủ mẫu thử của mỗi sản
+                        phẩm và nhân viên tư vấn, giúp khách hàng dễ dàng chọn lựa và tăng trải nghiệm mua sắm.</p>
+                    <p>Đối với khách hàng online, <strong>Hasaki.vn</strong> áp dụng GIAO NHANH 2H MIỄN PHÍ cho
+                        <strong><em>đơn hàng từ 90.000đ</em></strong> tại các khu vực: Hồ Chí Minh - Cần Thơ.
+                        <strong><em>Đơn hàng từ 249.000đ</em></strong>, <strong>Hasaki.vn</strong> giao MIỄN PHÍ TOÀN
+                        QUỐC.</p>
+                    <p>Ngoài ra, <strong>Hasaki.vn</strong> còn có app Hasaki cung cấp cho khách hàng trải nghiệm mua
+                        sắm online nhanh chóng, tiện lợi cùng nhiều khuyến mãi hấp dẫn. Không chỉ vậy, khách hàng còn
+                        được giảm ngay <strong>10%</strong> khi nhập mã <strong>HASAKIAPP</strong> cho đơn hàng đầu tiên
+                        trên ứng dụng. Tải ngay <strong>APP Hasaki</strong> cho hệ điều hành IOS <strong><a href="#">tại
+                                đây</a></strong>, phiên bản cho hệ điều hành Android <strong><a href="#">tại
+                                đây</a></strong>.</p>
+                </div>
+                <div class="seo-right">
+                    <div class="seo-cert box-margin-bottom">
+                        <h4>Được chứng nhận</h4>
+                        <img src="https://placehold.co/150x50/white/blue?text=Da+Thong+Bao+BCT" alt="Bộ Công Thương"
+                            style="border:1px solid #ddd;border-radius:4px;">
+                    </div>
+                    <div class="seo-company-info box-margin-bottom">
+                        <p><strong>Bản quyền © 2016 Hasaki.vn</strong><br>Công Ty cổ phần HASAKI BEAUTY &amp; CLINIC</p>
+                        <p class="mt-10">Giấy chứng nhận Đăng ký Kinh doanh số 0313612829 do Sở Kế hoạch và Đầu tư Thành
+                            phố Hồ Chí Minh cấp ngày 13/01/2016</p>
+                        <p class="mt-10">Trụ sở: 71 Hoàng Hoa Thám, Phường Tân Bình,<br>Thành phố Hồ Chí Minh</p>
+                    </div>
+                    <div class="seo-tags-block">
+                        <h4>TOP TÌM KIẾM</h4>
+                        <div class="tag-cloud">
+                            <a href="#">Kem Chống Nắng</a><a href="#">Nước Tẩy Trang</a>
+                            <a href="#">Kem Dưỡng Ẩm</a><a href="#">Sữa Rửa Mặt</a>
+                            <a href="#">Bông Tẩy Trang</a><a href="#">Mặt Nạ</a>
+                            <a href="#">LOREAL</a><a href="#">LA ROCHE POSAY</a>
+                            <a href="#">Son</a><a href="#">Obagi</a>
+                            <a href="#">VASELINE</a><a href="#">Carslan</a>
+                            <a href="#">cerave</a><a href="#">olay</a><a href="#">toner klairs</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section style="background:#f0f0f0;padding:30px 0;border-top:1px solid #ddd;">
+            <div class="container">
+                <h4 style="font-size:15px;font-weight:800;color:#326e51;margin-bottom:20px;text-transform:uppercase;">
+                    DANH MỤC SẢN PHẨM</h4>
+                <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;font-size:13px;color:#555;">
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Mỹ Phẩm High-End</div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Nước Hoa</div>
+                        <div><a href="#" style="color:#555;">Nước Hoa Nữ</a> | <a href="#" style="color:#555;">Nước Hoa
+                                Nam</a> | <a href="#" style="color:#555;">Xịt Thơm Toàn Thân</a> | <a href="#"
+                                style="color:#555;">Nước Hoa Cao Cấp</a> | <a href="#" style="color:#555;">Nước Hoa Vùng
+                                Kín</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Răng Miệng</div>
+                        <div><a href="#" style="color:#555;">Bàn Chải Đánh Răng</a> | <a href="#"
+                                style="color:#555;">Kem Đánh Răng</a> | <a href="#" style="color:#555;">Nước Súc
+                                Miệng</a> | <a href="#" style="color:#555;">Tăm Nước / Chỉ Nha Khoa</a> | <a href="#"
+                                style="color:#555;">Xịt Thơm Miệng</a> | <a href="#" style="color:#555;">Bàn Chải
+                                Điện</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Thực Phẩm Chức Năng</div>
+                        <div><a href="#" style="color:#555;">Hỗ Trợ Tiêu Hoá</a> | <a href="#" style="color:#555;">Hỗ
+                                Trợ Tim Mạch</a> | <a href="#" style="color:#555;">Bổ Gan / Giải Rượu</a> | <a href="#"
+                                style="color:#555;">Dầu Cá / Bổ Mắt</a> | <a href="#" style="color:#555;">Hoạt Huyết
+                                Dưỡng Não</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Cá Nhân</div>
+                        <div><a href="#" style="color:#555;">Băng Vệ Sinh</a> | <a href="#" style="color:#555;">Khăn
+                                Giấy / Khăn Ướt</a> | <a href="#" style="color:#555;">Dao Cạo Râu</a> | <a href="#"
+                                style="color:#555;">Miếng Dán Nóng</a> | <a href="#" style="color:#555;">Nước Rửa Tay /
+                                Diệt Khuẩn</a> | <a href="#" style="color:#555;">Bông / Mút Trang Điểm</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Da Mặt</div>
+                        <div><a href="#" style="color:#555;">Tẩy Trang Mặt</a> | <a href="#" style="color:#555;">Sữa Rửa
+                                Mặt</a> | <a href="#" style="color:#555;">Tẩy Tế Bào Chết Da Mặt</a> | <a href="#"
+                                style="color:#555;">Toner / Nước Cân Bằng Da</a> | <a href="#" style="color:#555;">Serum
+                                / Tinh Chất</a> | <a href="#" style="color:#555;">Xịt Khoáng</a> | <a href="#"
+                                style="color:#555;">Kem / Gel / Dầu Dưỡng</a> | <a href="#" style="color:#555;">Chống
+                                Nắng Da Mặt</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Trang Điểm</div>
+                        <div><a href="#" style="color:#555;">Kem Lót</a> | <a href="#" style="color:#555;">Kem Nền</a> |
+                            <a href="#" style="color:#555;">Phấn Nước Cushion</a> | <a href="#" style="color:#555;">Má
+                                Hồng</a> | <a href="#" style="color:#555;">Kẻ Mắt</a> | <a href="#"
+                                style="color:#555;">Mascara</a> | <a href="#" style="color:#555;">Son Dưỡng Môi</a> | <a
+                                href="#" style="color:#555;">Son Kem / Tint</a> | <a href="#" style="color:#555;">Son
+                                Thỏi</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Tóc Và Da Đầu</div>
+                        <div><a href="#" style="color:#555;">Dầu Gội</a> | <a href="#" style="color:#555;">Dầu Xả</a> |
+                            <a href="#" style="color:#555;">Dầu Gội Khô</a> | <a href="#" style="color:#555;">Bộ Gội
+                                Xả</a> | <a href="#" style="color:#555;">Tẩy Tế Bào Chết Da Đầu</a> | <a href="#"
+                                style="color:#555;">Mặt Nạ / Kem Ủ Tóc</a> | <a href="#" style="color:#555;">Serum / Dầu
+                                Dưỡng Tóc</a> | <a href="#" style="color:#555;">Xịt Dưỡng Tóc</a> | <a href="#"
+                                style="color:#555;">Thuốc Nhuộm Tóc</a> | <a href="#" style="color:#555;">Bộ Chăm Sóc
+                                Tóc</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Cơ Thể</div>
+                        <div><a href="#" style="color:#555;">Sữa Tắm</a> | <a href="#" style="color:#555;">Xà Phòng</a>
+                            | <a href="#" style="color:#555;">Tẩy Tế Bào Chết Body</a> | <a href="#"
+                                style="color:#555;">Dưỡng Thể</a> | <a href="#" style="color:#555;">Dưỡng Da Tay /
+                                Chân</a> | <a href="#" style="color:#555;">Chống Nắng Cơ Thể</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Chăm Sóc Sức Khỏe</div>
+                        <div><a href="#" style="color:#555;">Băng Dán Cá Nhân</a> | <a href="#"
+                                style="color:#555;">Chống Muỗi</a> | <a href="#" style="color:#555;">Khẩu Trang</a> | <a
+                                href="#" style="color:#555;">Máy Massage</a> | <a href="#" style="color:#555;">Mặt Nạ
+                                Xông Hơi</a> | <a href="#" style="color:#555;">Nước Rửa Tay / Diệt Khuẩn</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Vấn Đề Về Da</div>
+                        <div><a href="#" style="color:#555;">Da Dầu / Lỗ Chân Lông To</a> | <a href="#"
+                                style="color:#555;">Da Khô / Mất Nước</a> | <a href="#" style="color:#555;">Da Lão
+                                Hóa</a> | <a href="#" style="color:#555;">Da Mụn</a> | <a href="#"
+                                style="color:#555;">Da Nhạy Cảm / Kích Ứng</a> | <a href="#" style="color:#555;">Da Xỉn
+                                Màu</a> | <a href="#" style="color:#555;">Thâm / Nám / Tàn Nhang</a> | <a href="#"
+                                style="color:#555;">Sẹo</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Hỗ Trợ Làm Đẹp</div>
+                        <div><a href="#" style="color:#555;">Làm Đẹp Da</a> | <a href="#" style="color:#555;">Làm Đẹp
+                                Tóc</a> | <a href="#" style="color:#555;">Hỗ Trợ Giảm Cân</a> | <a href="#"
+                                style="color:#555;">Vitamin / Khoáng Chất</a> | <a href="#" style="color:#555;">Bông /
+                                Mút Trang Điểm</a> | <a href="#" style="color:#555;">Cọ Trang Điểm</a> | <a href="#"
+                                style="color:#555;">Giấy Thấm Dầu</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Gia Dụng &amp; Đời Sống</div>
+                        <div><a href="#" style="color:#555;">Khăn Tắm</a> | <a href="#" style="color:#555;">Bông Tắm /
+                                Phụ Kiện Tắm</a> | <a href="#" style="color:#555;">Phụ Kiện Điện Thoại</a> | <a href="#"
+                                style="color:#555;">Quạt Cầm Tay / Quạt Mini</a> | <a href="#" style="color:#555;">Nước
+                                Giặt</a> | <a href="#" style="color:#555;">Nước Xả</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Thời Trang Nữ</div>
+                        <div><a href="#" style="color:#555;">Áo Crop Top Nữ</a> | <a href="#" style="color:#555;">Áo Hai
+                                Dây Nữ</a> | <a href="#" style="color:#555;">Áo Polo Nữ</a> | <a href="#"
+                                style="color:#555;">Áo Thun Nữ</a> | <a href="#" style="color:#555;">Áo Tank Top Nữ</a>
+                            | <a href="#" style="color:#555;">Quần Short Nữ</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Thời Trang Nam</div>
+                        <div><a href="#" style="color:#555;">Áo Polo Nam</a> | <a href="#" style="color:#555;">Áo Thun
+                                Nam</a> | <a href="#" style="color:#555;">Áo Tank Top Nam</a> | <a href="#"
+                                style="color:#555;">Quần Lót Nam</a> | <a href="#" style="color:#555;">Quần Short
+                                Nam</a></div>
+                    </div>
+                    <div>
+                        <div style="font-weight:800;color:#333;margin-bottom:8px;">Thời Trang Trẻ Em</div>
+                        <div><a href="#" style="color:#555;">Áo Dây Trẻ Em</a> | <a href="#" style="color:#555;">Áo Thun
+                                Trẻ Em</a> | <a href="#" style="color:#555;">Áo Sát Nách Trẻ Em</a> | <a href="#"
+                                style="color:#555;">Quần Short Trẻ Em</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+        <script src="assets/js/main.js?v=3.0"></script>
+
+        <!-- LOGIN MODAL -->
+        <div class="login-modal-overlay" id="loginModal" style="display:none;">
+            <div class="login-modal-content">
+                <span class="login-modal-close" onclick="closeLoginModal()"><i class="fas fa-times"></i></span>
+                <div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng nhập với</div>
+                <div class="auth-dropdown-social" style="flex-direction:row; gap:15px; margin-bottom:25px;">
+                    <button class="social-btn facebook-btn-dd" style="flex:1; justify-content:center; padding:12px;"><i
+                            class="fab fa-facebook-f"></i> <span style="font-size:16px;">Facebook</span></button>
+                    <button class="social-btn google-btn-dd" style="flex:1; justify-content:center; padding:12px;"><img
+                            src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                            alt="Google"> <span style="font-size:16px;">Đăng nhập bằng Google</span></button>
+                </div>
+                <div class="auth-divider" style="margin:20px 0;">
+                    <span style="font-size:16px;">Hoặc đăng nhập với Hasaki.vn</span>
+                </div>
+                <div class="login-form-inputs">
+                    <input type="text" placeholder="Nhập email hoặc số điện thoại" class="login-input">
+                    <input type="password" placeholder="Nhập password" class="login-input">
+                    <div class="login-options">
+                        <label
+                            style="display:flex; align-items:center; gap:8px; font-size:16px; color:#333; cursor:pointer;"><input
+                                type="checkbox" style="width:18px;height:18px;"> Nhớ mật khẩu</label>
+                        <a href="#" style="color:#466c54; text-decoration:none; font-size:16px;">Quên mật khẩu</a>
+                    </div>
+                    <button class="btn-hasaki-login"
+                        style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px; margin-top:20px;">Đăng
+                        nhập</button>
+                </div>
+                <div class="auth-dropdown-footer" style="text-align:left; font-size:16px; margin-top:15px;">
+                    Bạn chưa có tài khoản? <a href="#" onclick="event.preventDefault(); openRegisterModal()"
+                        style="color:#466c54;">ĐĂNG KÝ NGAY</a>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- REGISTER MODAL -->
+        <div class="login-modal-overlay" id="registerModal" style="display:none;">
+            <div class="login-modal-content" style="max-height: 90vh; overflow-y: auto;">
+                <span class="login-modal-close" onclick="closeRegisterModal()"><i class="fas fa-times"></i></span>
+                <div class="auth-dropdown-header" style="margin-bottom:20px; font-size:16px;">Đăng ký tài khoản</div>
+                <div class="login-form-inputs">
+                    <input type="text" placeholder="Nhập email hoặc số điện thoại" class="login-input">
+
+                    <div style="display:flex; gap:10px; margin-bottom:20px;">
+                        <input type="text" placeholder="Nhập mã captcha" class="login-input"
+                            style="margin-bottom:0; flex:1;">
+                        <div class="captcha-display" onclick="generateNewCaptcha()"
+                            style="background:#466c54; color:#fff; font-family:serif; font-size:24px; font-style:italic; letter-spacing:5px; padding:10px 20px; border-radius:4px; display:flex; align-items:center; justify-content:center; cursor:pointer;"
+                            title="Nhấn để lấy mã mới">6 6 2 h</div>
+                    </div>
+
+                    <div style="display:flex; gap:10px; margin-bottom:10px;">
+                        <input type="text" placeholder="Nhập mã xác thực 6 số" class="login-input"
+                            style="margin-bottom:0; flex:1;">
+                        <button
+                            style="background:#ccc; color:#fff; border:none; padding:0 20px; border-radius:25px; font-size:14px; font-weight:bold; cursor:pointer;">lấy
+                            mã</button>
+                    </div>
+                    <div style="text-align:right; margin-bottom:20px;">
+                        <a href="#" style="color:#3b5998; text-decoration:underline; font-size:13px;">Xem hướng dẫn nhận
+                            OTP</a>
+                    </div>
+
+                    <input type="password" placeholder="Nhập mật khẩu từ 6 - 32 ký tự" class="login-input">
+                    <input type="text" placeholder="Họ tên" class="login-input">
+
+                    <div style="display:flex; gap:20px; margin-bottom:20px; font-size:15px; color:#333;">
+                        <label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input type="radio"
+                                name="gender" value="nam" style="width:18px;height:18px;accent-color:#466c54;">
+                            Nam</label>
+                        <label style="display:flex; align-items:center; gap:8px; cursor:pointer;"><input type="radio"
+                                name="gender" value="nu" checked style="width:18px;height:18px;accent-color:#466c54;">
+                            Nữ</label>
+                    </div>
+
+                    <div style="margin-bottom:20px;">
+                        <div style="font-size:15px; color:#333; margin-bottom:10px;">Ngày sinh:</div>
+                        <div style="display:flex; gap:10px;">
+                            <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;">
+                                <option>Năm</option>
+                            </select>
+                            <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;">
+                                <option>Tháng</option>
+                            </select>
+                            <select class="login-input" style="margin-bottom:0; flex:1; padding:12px 20px; color:#333;">
+                                <option>Ngày</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div style="display:flex; flex-direction:column; gap:15px; margin-bottom:20px;">
+                        <label
+                            style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                            <input type="checkbox" checked
+                                style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                            <span>Tôi đã đọc và đồng ý với <a href="#" style="color:#3b5998;">Điều kiện giao dịch
+                                    chung</a> và <a href="#" style="color:#3b5998;">Chính sách bảo mật thông tin</a> của
+                                Hasaki</span>
+                        </label>
+                        <label
+                            style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                            <input type="checkbox" checked
+                                style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                            <span>Nhận thông tin khuyến mãi qua e-mail</span>
+                        </label>
+                        <label
+                            style="display:flex; align-items:flex-start; gap:10px; font-size:14px; color:#333; cursor:pointer; line-height:1.4;">
+                            <input type="checkbox" checked
+                                style="margin-top:3px; width:16px; height:16px; accent-color:#466c54; flex-shrink:0;">
+                            <span>Tôi đồng ý với <a href="#" style="color:#3b5998;">Chính sách xử lý dữ liệu cá nhân</a>
+                                của Hasaki</span>
+                        </label>
+                    </div>
+
+                    <button class="btn-hasaki-login"
+                        style="width:100%; border:none; cursor:pointer; font-size:18px; padding:15px;">Đăng ký</button>
+                </div>
+
+                <div style="margin-top:20px; padding-top:20px; border-top:1px solid #eee;">
+                    <div style="font-size:15px; color:#333; margin-bottom:10px;">Bạn đã có tài khoản? <a href="#"
+                            onclick="event.preventDefault(); openLoginModal()"
+                            style="color:#466c54; font-weight:bold;">ĐĂNG NHẬP</a></div>
+                    <div style="font-size:15px; color:#333; margin-bottom:15px;">Hoặc đăng nhập với:</div>
+
+                    <div class="auth-dropdown-social" style="flex-direction:row; gap:15px;">
+                        <button class="social-btn facebook-btn-dd"
+                            style="flex:1; justify-content:center; padding:10px;"><i class="fab fa-facebook-f"></i>
+                            <span style="font-size:15px;">Facebook</span></button>
+                        <button class="social-btn google-btn-dd"
+                            style="flex:1; justify-content:center; padding:10px;"><img
+                                src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_%22G%22_logo.svg"
+                                alt="Google"> <span style="font-size:15px;">Đăng nhập bằng Google</span></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+</body>
+
+</html>

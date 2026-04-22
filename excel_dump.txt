@@ -1,0 +1,36 @@
+{
+  "columns": [
+    "Mã hàng",
+    "Mã vạch",
+    "Tên hàng",
+    "Giá bán",
+    "Giá vốn",
+    "Tồn kho",
+    "KH đặt",
+    "Tồn nhỏ nhất",
+    "Tồn lớn nhất",
+    "ĐVT",
+    "Mã ĐVT Cơ bản",
+    "Quy đổi",
+    "Thuộc tính",
+    "Mã HH Liên quan",
+    "Hình ảnh (url1,url2...)"
+  ],
+  "first_row": {
+    "Mã hàng": 10000878,
+    "Mã vạch": 8936079561925,
+    "Tên hàng": "Dầu dừa tinh luyện Vietcoco 2L",
+    "Giá bán": 125000,
+    "Giá vốn": 120785.0,
+    "Tồn kho": 6,
+    "KH đặt": 0,
+    "Tồn nhỏ nhất": 0,
+    "Tồn lớn nhất": 999999999,
+    "ĐVT": "Can",
+    "Mã ĐVT Cơ bản": NaN,
+    "Quy đổi": 1,
+    "Thuộc tính": NaN,
+    "Mã HH Liên quan": NaN,
+    "Hình ảnh (url1,url2...)": "https://cdn2-retail-images.kiotviet.vn/2026/03/07/bachhoabn/b657508e73b94a7fa8bd49415bc34787.jpeg"
+  }
+}

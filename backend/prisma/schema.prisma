@@ -1,0 +1,97 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model User {
+  id           String   @id @default(uuid())
+  username     String   @unique
+  passwordHash String
+  role         String   @default("Staff") // "Admin", "Manager", "Accountant"
+  createdAt    DateTime @default(now())
+
+  campaigns Campaign[]
+}
+
+model KolTier {
+  id            Int     @id @default(autoincrement())
+  name          String  @unique // Vàng, Bạc, Đồng
+  minEngagement Float   @default(0)
+  colorCode     String
+
+  kols Kol[]
+}
+
+model Kol {
+  id         String   @id @default(uuid())
+  tierId     Int?
+  fullName   String
+  avatarUrl  String?
+  platform   String   @default("Tiktok")
+  followers  Int      @default(0)
+  erRate     Float    @default(0)
+  status     String   @default("Active")
+  createdAt  DateTime @default(now())
+
+  tier      KolTier?       @relation(fields: [tierId], references: [id])
+  campaigns CampaignKol[]
+}
+
+model Campaign {
+  id              String   @id @default(uuid())
+  creatorId       String
+  name            String
+  budgetAllocated Float    @default(0)
+  targetRevenue   Float    @default(0)
+  timeStart       DateTime
+  timeEnd         DateTime
+  status          String   @default("Sắp tới")
+  guidelines      String?
+  createdAt       DateTime @default(now())
+
+  creator User          @relation(fields: [creatorId], references: [id])
+  kols    CampaignKol[]
+}
+
+model CampaignKol {
+  id                 String   @id @default(uuid())
+  kolId              String
+  campaignId         String
+  commissionRate     Float    @default(0)
+  customBookingPrice Float    @default(0)
+  postUrl            String?
+  specificKpiTarget  Int      @default(0)
+
+  kol      Kol      @relation(fields: [kolId], references: [id])
+  campaign Campaign @relation(fields: [campaignId], references: [id])
+
+  transactions Transaction[]
+  metrics      Metric[]
+}
+
+model Transaction {
+  id             String      @id @default(uuid())
+  txCode         String      @unique
+  campaignKolId  String
+  amount         Float
+  type           String      // Booking, Affiliate
+  status         String      @default("Chờ đối soát")
+  paymentDate    DateTime?
+  createdAt      DateTime    @default(now())
+
+  campaignKol CampaignKol @relation(fields: [campaignKolId], references: [id])
+}
+
+model Metric {
+  id            String      @id @default(uuid())
+  campaignKolId String
+  clicks        Int         @default(0)
+  conversions   Int         @default(0)
+  gmvGenerated  Float       @default(0)
+  recordedDate  DateTime    @default(now())
+
+  campaignKol CampaignKol @relation(fields: [campaignKolId], references: [id])
+}
